@@ -21,6 +21,9 @@
       "onFail": "download"
     }
   },
+  "pnpm": {
+    "onlyBuiltDependencies": ["esbuild", "better-sqlite3"]
+  },
   "type": "module",
   "dependencies": {
     "@tanstack/react-query": "^5.108.5",
