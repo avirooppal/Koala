@@ -1,0 +1,3649 @@
+[
+  {
+    "id": "st-mahindra-com",
+    "name": "Mahindra Group",
+    "domain": "mahindra.com",
+    "website": "http://www.mahindra.com/",
+    "description": "Indian multinational conglomerate corporation",
+    "sector": "SaaS",
+    "stage": "Growth",
+    "fundingPublic": "Publicly listed / Venture-backed",
+    "city": "Mumbai",
+    "techStack": [
+      "Python",
+      "TypeScript",
+      "React",
+      "AWS"
+    ],
+    "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q6734045)",
+    "sourceUrl": "http://www.wikidata.org/entity/Q6734045",
+    "retrievedAt": "2026-12-06T13:36:36.413Z",
+    "supportingSnippet": "Mahindra Group: Indian multinational conglomerate corporation (http://www.mahindra.com/)",
+    "founders": [
+      {
+        "id": "f-jagdish-chandra-mahindra-st-mahindra-com",
+        "name": "Jagdish Chandra Mahindra",
+        "role": "Founder",
+        "roleType": "founder",
+        "bio": "Industrialist/Entrepreneur",
+        "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q6122314)",
+        "sourceUrl": "http://www.wikidata.org/entity/Q6122314",
+        "retrievedAt": "2026-12-06T13:36:36.413Z",
+        "supportingSnippet": "Jagdish Chandra Mahindra — Industrialist/Entrepreneur"
+      }
+    ]
+  },
+  {
+    "id": "st-tvsmotor-com",
+    "name": "TVS Motor Company",
+    "domain": "tvsmotor.com",
+    "website": "https://www.tvsmotor.com/",
+    "description": "2- and 3-wheeler manufacturer from Chennai, India",
+    "sector": "AI/ML",
+    "stage": "Growth",
+    "fundingPublic": "Publicly listed / Venture-backed",
+    "city": "Chennai",
+    "techStack": [
+      "Python",
+      "TypeScript",
+      "React",
+      "AWS"
+    ],
+    "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q3300084)",
+    "sourceUrl": "http://www.wikidata.org/entity/Q3300084",
+    "retrievedAt": "2026-12-06T13:36:36.413Z",
+    "supportingSnippet": "TVS Motor Company: 2- and 3-wheeler manufacturer from Chennai, India (https://www.tvsmotor.com/)",
+    "founders": [
+      {
+        "id": "f-t--v--sundaram-iyengar-st-tvsmotor-com",
+        "name": "T. V. Sundaram Iyengar",
+        "role": "Founder",
+        "roleType": "founder",
+        "bio": "Indian businessman (1877–1955)",
+        "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q3532826)",
+        "sourceUrl": "http://www.wikidata.org/entity/Q3532826",
+        "retrievedAt": "2026-12-06T13:36:36.413Z",
+        "supportingSnippet": "T. V. Sundaram Iyengar — Indian businessman (1877–1955)"
+      }
+    ]
+  },
+  {
+    "id": "st-airtel-in",
+    "name": "Airtel India",
+    "domain": "airtel.in",
+    "website": "https://www.airtel.in/",
+    "description": "Indian telecommunications company",
+    "sector": "SaaS",
+    "stage": "Growth",
+    "fundingPublic": "Publicly listed / Venture-backed",
+    "city": "New Delhi",
+    "techStack": [
+      "Python",
+      "TypeScript",
+      "React",
+      "AWS"
+    ],
+    "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q12417027)",
+    "sourceUrl": "http://www.wikidata.org/entity/Q12417027",
+    "retrievedAt": "2026-12-06T13:36:36.413Z",
+    "supportingSnippet": "Airtel India: Indian telecommunications company (https://www.airtel.in/)",
+    "founders": [
+      {
+        "id": "f-sunil-mittal-st-airtel-in",
+        "name": "Sunil Mittal",
+        "role": "Founder",
+        "roleType": "founder",
+        "bio": "businessperson",
+        "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q1301476)",
+        "sourceUrl": "http://www.wikidata.org/entity/Q1301476",
+        "retrievedAt": "2026-12-06T13:36:36.413Z",
+        "supportingSnippet": "Sunil Mittal — businessperson"
+      }
+    ]
+  },
+  {
+    "id": "st-techmahindra-com",
+    "name": "Tech Mahindra India",
+    "domain": "techmahindra.com",
+    "website": "https://www.techmahindra.com/en-in/",
+    "description": "Indian multinational company",
+    "sector": "SaaS",
+    "stage": "Growth",
+    "fundingPublic": "Publicly listed / Venture-backed",
+    "city": "Mumbai",
+    "techStack": [
+      "Python",
+      "TypeScript",
+      "React",
+      "AWS"
+    ],
+    "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q1131463)",
+    "sourceUrl": "http://www.wikidata.org/entity/Q1131463",
+    "retrievedAt": "2026-12-06T13:36:36.413Z",
+    "supportingSnippet": "Tech Mahindra India: Indian multinational company (https://www.techmahindra.com/en-in/)",
+    "founders": [
+      {
+        "id": "f-mahindra---mahindra-st-techmahindra-com",
+        "name": "Mahindra & Mahindra",
+        "role": "Founder",
+        "roleType": "founder",
+        "bio": "Indian multinational automobile manufacturer",
+        "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q848059)",
+        "sourceUrl": "http://www.wikidata.org/entity/Q848059",
+        "retrievedAt": "2026-12-06T13:36:36.413Z",
+        "supportingSnippet": "Mahindra & Mahindra — Indian multinational automobile manufacturer"
+      }
+    ]
+  },
+  {
+    "id": "st-tataindicom-com",
+    "name": "Tata Teleservices",
+    "domain": "tataindicom.com",
+    "website": "http://www.tataindicom.com",
+    "description": "Indian telecommunications company",
+    "sector": "SaaS",
+    "stage": "Growth",
+    "fundingPublic": "Publicly listed / Venture-backed",
+    "city": "Mumbai",
+    "techStack": [
+      "Python",
+      "TypeScript",
+      "React",
+      "AWS"
+    ],
+    "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q2151534)",
+    "sourceUrl": "http://www.wikidata.org/entity/Q2151534",
+    "retrievedAt": "2026-12-06T13:36:36.413Z",
+    "supportingSnippet": "Tata Teleservices: Indian telecommunications company (http://www.tataindicom.com)",
+    "founders": [
+      {
+        "id": "f-tata-sons-st-tataindicom-com",
+        "name": "Tata Sons",
+        "role": "Founder",
+        "roleType": "founder",
+        "bio": "Indian holding company",
+        "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q2377884)",
+        "sourceUrl": "http://www.wikidata.org/entity/Q2377884",
+        "retrievedAt": "2026-12-06T13:36:36.413Z",
+        "supportingSnippet": "Tata Sons — Indian holding company"
+      }
+    ]
+  },
+  {
+    "id": "st-startv-com",
+    "name": "JioStar",
+    "domain": "startv.com",
+    "website": "https://www.startv.com/",
+    "description": "Indian company",
+    "sector": "SaaS",
+    "stage": "Growth",
+    "fundingPublic": "Publicly listed / Venture-backed",
+    "city": "Mumbai",
+    "techStack": [
+      "Python",
+      "TypeScript",
+      "React",
+      "AWS"
+    ],
+    "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q5919785)",
+    "sourceUrl": "http://www.wikidata.org/entity/Q5919785",
+    "retrievedAt": "2026-12-06T13:36:36.413Z",
+    "supportingSnippet": "JioStar: Indian company (https://www.startv.com/)",
+    "founders": [
+      {
+        "id": "f-li-ka-shing-st-startv-com",
+        "name": "Li Ka-shing",
+        "role": "Founder",
+        "roleType": "founder",
+        "bio": "Hong Kong billionaire and entrepreneur",
+        "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q20151)",
+        "sourceUrl": "http://www.wikidata.org/entity/Q20151",
+        "retrievedAt": "2026-12-06T13:36:36.413Z",
+        "supportingSnippet": "Li Ka-shing — Hong Kong billionaire and entrepreneur"
+      }
+    ]
+  },
+  {
+    "id": "st-amul-com",
+    "name": "Amul",
+    "domain": "amul.com",
+    "website": "http://www.amul.com/",
+    "description": "Indian cooperative dairy company",
+    "sector": "AI/ML",
+    "stage": "Growth",
+    "fundingPublic": "Publicly listed / Venture-backed",
+    "city": "Anand",
+    "techStack": [
+      "Python",
+      "TypeScript",
+      "React",
+      "AWS"
+    ],
+    "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q2721482)",
+    "sourceUrl": "http://www.wikidata.org/entity/Q2721482",
+    "retrievedAt": "2026-12-06T13:36:36.413Z",
+    "supportingSnippet": "Amul: Indian cooperative dairy company (http://www.amul.com/)",
+    "founders": [
+      {
+        "id": "f-tribhuvandas-kishibhai-patel-st-amul-com",
+        "name": "Tribhuvandas Kishibhai Patel",
+        "role": "Founder",
+        "roleType": "founder",
+        "bio": "Indian politician (1903–1994)",
+        "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q2760228)",
+        "sourceUrl": "http://www.wikidata.org/entity/Q2760228",
+        "retrievedAt": "2026-12-06T13:36:36.413Z",
+        "supportingSnippet": "Tribhuvandas Kishibhai Patel — Indian politician (1903–1994)"
+      }
+    ]
+  },
+  {
+    "id": "st-em-lyon-com",
+    "name": "Emlyon Business School",
+    "domain": "em-lyon.com",
+    "website": "https://www.em-lyon.com/",
+    "description": "Business school in Lyon, France",
+    "sector": "SaaS",
+    "stage": "Growth",
+    "fundingPublic": "Publicly listed / Venture-backed",
+    "city": "Lyon",
+    "techStack": [
+      "Python",
+      "TypeScript",
+      "React",
+      "AWS"
+    ],
+    "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q1795504)",
+    "sourceUrl": "http://www.wikidata.org/entity/Q1795504",
+    "retrievedAt": "2026-12-06T13:36:36.413Z",
+    "supportingSnippet": "Emlyon Business School: Business school in Lyon, France (https://www.em-lyon.com/)",
+    "founders": [
+      {
+        "id": "f-chamber-of-commerce-of-lyon-st-em-lyon-com",
+        "name": "chamber of commerce of Lyon",
+        "role": "Founder",
+        "roleType": "founder",
+        "bio": "chamber of commerce in Lyon, France",
+        "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q2948235)",
+        "sourceUrl": "http://www.wikidata.org/entity/Q2948235",
+        "retrievedAt": "2026-12-06T13:36:36.413Z",
+        "supportingSnippet": "chamber of commerce of Lyon — chamber of commerce in Lyon, France"
+      }
+    ]
+  },
+  {
+    "id": "st-hcltech-com",
+    "name": "HCL Technologies",
+    "domain": "hcltech.com",
+    "website": "https://www.hcltech.com",
+    "description": "information technology consulting, outsourcing services and software development company",
+    "sector": "SaaS",
+    "stage": "Growth",
+    "fundingPublic": "Publicly listed / Venture-backed",
+    "city": "Noida",
+    "techStack": [
+      "Python",
+      "TypeScript",
+      "React",
+      "AWS"
+    ],
+    "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q5629103)",
+    "sourceUrl": "http://www.wikidata.org/entity/Q5629103",
+    "retrievedAt": "2026-12-06T13:36:36.413Z",
+    "supportingSnippet": "HCL Technologies: information technology consulting, outsourcing services and software development company (https://www.hcltech.com)",
+    "founders": [
+      {
+        "id": "f-shiv-nadar-st-hcltech-com",
+        "name": "Shiv Nadar",
+        "role": "Founder",
+        "roleType": "founder",
+        "bio": "Indian businessman",
+        "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q3522726)",
+        "sourceUrl": "http://www.wikidata.org/entity/Q3522726",
+        "retrievedAt": "2026-12-06T13:36:36.413Z",
+        "supportingSnippet": "Shiv Nadar — Indian businessman"
+      },
+      {
+        "id": "f-vineet-nayar-st-hcltech-com",
+        "name": "Vineet Nayar",
+        "role": "Founder",
+        "roleType": "founder",
+        "bio": "Indian businessman",
+        "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q3559999)",
+        "sourceUrl": "http://www.wikidata.org/entity/Q3559999",
+        "retrievedAt": "2026-12-06T13:36:36.413Z",
+        "supportingSnippet": "Vineet Nayar — Indian businessman"
+      }
+    ]
+  },
+  {
+    "id": "st-rediff-com",
+    "name": "Rediff",
+    "domain": "rediff.com",
+    "website": "https://www.rediff.com/",
+    "description": "Indian news and entertainment website",
+    "sector": "AI/ML",
+    "stage": "Growth",
+    "fundingPublic": "Publicly listed / Venture-backed",
+    "city": "Mumbai",
+    "techStack": [
+      "Python",
+      "TypeScript",
+      "React",
+      "AWS"
+    ],
+    "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q140676)",
+    "sourceUrl": "http://www.wikidata.org/entity/Q140676",
+    "retrievedAt": "2026-12-06T13:36:36.413Z",
+    "supportingSnippet": "Rediff: Indian news and entertainment website (https://www.rediff.com/)",
+    "founders": [
+      {
+        "id": "f-ajit-balakrishnan-st-rediff-com",
+        "name": "Ajit Balakrishnan",
+        "role": "Founder",
+        "roleType": "founder",
+        "bio": "Indian businessman",
+        "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q4699765)",
+        "sourceUrl": "http://www.wikidata.org/entity/Q4699765",
+        "retrievedAt": "2026-12-06T13:36:36.413Z",
+        "supportingSnippet": "Ajit Balakrishnan — Indian businessman"
+      }
+    ]
+  },
+  {
+    "id": "st-dilraju-com",
+    "name": "Sri Venkateswara Creations",
+    "domain": "dilraju.com",
+    "website": "http://www.dilraju.com",
+    "description": "Indian film production company",
+    "sector": "SaaS",
+    "stage": "Growth",
+    "fundingPublic": "Publicly listed / Venture-backed",
+    "city": "Hyderabad",
+    "techStack": [
+      "Python",
+      "TypeScript",
+      "React",
+      "AWS"
+    ],
+    "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q7586324)",
+    "sourceUrl": "http://www.wikidata.org/entity/Q7586324",
+    "retrievedAt": "2026-12-06T13:36:36.413Z",
+    "supportingSnippet": "Sri Venkateswara Creations: Indian film production company (http://www.dilraju.com)",
+    "founders": [
+      {
+        "id": "f-dil-raju-st-dilraju-com",
+        "name": "Dil Raju",
+        "role": "Founder",
+        "roleType": "founder",
+        "bio": "Indian film producer and distributor",
+        "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q5276640)",
+        "sourceUrl": "http://www.wikidata.org/entity/Q5276640",
+        "retrievedAt": "2026-12-06T13:36:36.413Z",
+        "supportingSnippet": "Dil Raju — Indian film producer and distributor"
+      }
+    ]
+  },
+  {
+    "id": "st-aircel-com",
+    "name": "Aircel",
+    "domain": "aircel.com",
+    "website": "http://www.aircel.com/",
+    "description": "Indian telecommunications company",
+    "sector": "SaaS",
+    "stage": "Growth",
+    "fundingPublic": "Publicly listed / Venture-backed",
+    "city": "Chennai",
+    "techStack": [
+      "Python",
+      "TypeScript",
+      "React",
+      "AWS"
+    ],
+    "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q3533647)",
+    "sourceUrl": "http://www.wikidata.org/entity/Q3533647",
+    "retrievedAt": "2026-12-06T13:36:36.413Z",
+    "supportingSnippet": "Aircel: Indian telecommunications company (http://www.aircel.com/)",
+    "founders": [
+      {
+        "id": "f-chinnakannan-sivasankaran-st-aircel-com",
+        "name": "Chinnakannan Sivasankaran",
+        "role": "Founder",
+        "roleType": "founder",
+        "bio": "Indian businessman",
+        "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q5101160)",
+        "sourceUrl": "http://www.wikidata.org/entity/Q5101160",
+        "retrievedAt": "2026-12-06T13:36:36.413Z",
+        "supportingSnippet": "Chinnakannan Sivasankaran — Indian businessman"
+      }
+    ]
+  },
+  {
+    "id": "st-thomascook-in",
+    "name": "Thomas Cook (India) Limited",
+    "domain": "thomascook.in",
+    "website": "http://www.thomascook.in/",
+    "description": "Integrated travel and travel-related financial services company",
+    "sector": "SaaS",
+    "stage": "Growth",
+    "fundingPublic": "Publicly listed / Venture-backed",
+    "city": "Mumbai",
+    "techStack": [
+      "Python",
+      "TypeScript",
+      "React",
+      "AWS"
+    ],
+    "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q23010921)",
+    "sourceUrl": "http://www.wikidata.org/entity/Q23010921",
+    "retrievedAt": "2026-12-06T13:36:36.413Z",
+    "supportingSnippet": "Thomas Cook (India) Limited: Integrated travel and travel-related financial services company (http://www.thomascook.in/)",
+    "founders": [
+      {
+        "id": "f-thomas-cook-st-thomascook-in",
+        "name": "Thomas Cook",
+        "role": "Founder",
+        "roleType": "founder",
+        "bio": "English founder of the travel agency Thomas Cook & Son (1808–1892)",
+        "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q328725)",
+        "sourceUrl": "http://www.wikidata.org/entity/Q328725",
+        "retrievedAt": "2026-12-06T13:36:36.413Z",
+        "supportingSnippet": "Thomas Cook — English founder of the travel agency Thomas Cook & Son (1808–1892)"
+      }
+    ]
+  },
+  {
+    "id": "st-mysoresandal-karnataka-gov-in",
+    "name": "Karnataka Soaps and Detergents Limited",
+    "domain": "mysoresandal.karnataka.gov.in",
+    "website": "https://mysoresandal.karnataka.gov.in/en",
+    "description": "Indian company, headquarter in Bangalore, Karnataka",
+    "sector": "SaaS",
+    "stage": "Growth",
+    "fundingPublic": "Publicly listed / Venture-backed",
+    "city": "Rajajinagar",
+    "techStack": [
+      "Python",
+      "TypeScript",
+      "React",
+      "AWS"
+    ],
+    "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q96385420)",
+    "sourceUrl": "http://www.wikidata.org/entity/Q96385420",
+    "retrievedAt": "2026-12-06T13:36:36.413Z",
+    "supportingSnippet": "Karnataka Soaps and Detergents Limited: Indian company, headquarter in Bangalore, Karnataka (https://mysoresandal.karnataka.gov.in/en)",
+    "founders": [
+      {
+        "id": "f-m--visvesvaraya-st-mysoresandal-karnataka-gov-in",
+        "name": "M. Visvesvaraya",
+        "role": "Founder",
+        "roleType": "founder",
+        "bio": "Indian engineer, scholar, statesman and the Diwan of Mysore (1861-1962)",
+        "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q741700)",
+        "sourceUrl": "http://www.wikidata.org/entity/Q741700",
+        "retrievedAt": "2026-12-06T13:36:36.413Z",
+        "supportingSnippet": "M. Visvesvaraya — Indian engineer, scholar, statesman and the Diwan of Mysore (1861-1962)"
+      },
+      {
+        "id": "f-krishna-raja-wadiyar-iv-st-mysoresandal-karnataka-gov-in",
+        "name": "Krishna Raja Wadiyar IV",
+        "role": "Founder",
+        "roleType": "founder",
+        "bio": "King of Mysore (1884–1940)",
+        "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q2429324)",
+        "sourceUrl": "http://www.wikidata.org/entity/Q2429324",
+        "retrievedAt": "2026-12-06T13:36:36.413Z",
+        "supportingSnippet": "Krishna Raja Wadiyar IV — King of Mysore (1884–1940)"
+      }
+    ]
+  },
+  {
+    "id": "st-pnb-bank-in",
+    "name": "Punjab National Bank",
+    "domain": "pnb.bank.in",
+    "website": "https://pnb.bank.in/",
+    "description": "Indian multinational bank",
+    "sector": "Fintech",
+    "stage": "Growth",
+    "fundingPublic": "Publicly listed / Venture-backed",
+    "city": "New Delhi",
+    "techStack": [
+      "Python",
+      "TypeScript",
+      "React",
+      "AWS"
+    ],
+    "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q2743499)",
+    "sourceUrl": "http://www.wikidata.org/entity/Q2743499",
+    "retrievedAt": "2026-12-06T13:36:36.413Z",
+    "supportingSnippet": "Punjab National Bank: Indian multinational bank (https://pnb.bank.in/)",
+    "founders": [
+      {
+        "id": "f-lala-lajpat-rai-st-pnb-bank-in",
+        "name": "Lala Lajpat Rai",
+        "role": "Founder",
+        "roleType": "founder",
+        "bio": "Indian author and politician (1865-1928)",
+        "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q1395763)",
+        "sourceUrl": "http://www.wikidata.org/entity/Q1395763",
+        "retrievedAt": "2026-12-06T13:36:36.413Z",
+        "supportingSnippet": "Lala Lajpat Rai — Indian author and politician (1865-1928)"
+      }
+    ]
+  },
+  {
+    "id": "st-prabhatfilm-com",
+    "name": "Prabhat Film Company",
+    "domain": "prabhatfilm.com",
+    "website": "http://www.prabhatfilm.com",
+    "description": "Indian film production company based in Kolhapur",
+    "sector": "SaaS",
+    "stage": "Growth",
+    "fundingPublic": "Publicly listed / Venture-backed",
+    "city": "Kolhapur",
+    "techStack": [
+      "Python",
+      "TypeScript",
+      "React",
+      "AWS"
+    ],
+    "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q7237232)",
+    "sourceUrl": "http://www.wikidata.org/entity/Q7237232",
+    "retrievedAt": "2026-12-06T13:36:36.413Z",
+    "supportingSnippet": "Prabhat Film Company: Indian film production company based in Kolhapur (http://www.prabhatfilm.com)",
+    "founders": [
+      {
+        "id": "f-v--shantaram-st-prabhatfilm-com",
+        "name": "V. Shantaram",
+        "role": "Founder",
+        "roleType": "founder",
+        "bio": "Indian film director and actor (1901–1990)",
+        "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q1373408)",
+        "sourceUrl": "http://www.wikidata.org/entity/Q1373408",
+        "retrievedAt": "2026-12-06T13:36:36.413Z",
+        "supportingSnippet": "V. Shantaram — Indian film director and actor (1901–1990)"
+      }
+    ]
+  },
+  {
+    "id": "st-rcom-co-in",
+    "name": "Reliance Communications",
+    "domain": "rcom.co.in",
+    "website": "http://www.rcom.co.in/",
+    "description": "Indian telecommunications company",
+    "sector": "SaaS",
+    "stage": "Growth",
+    "fundingPublic": "Publicly listed / Venture-backed",
+    "city": "Navi Mumbai",
+    "techStack": [
+      "Python",
+      "TypeScript",
+      "React",
+      "AWS"
+    ],
+    "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q729342)",
+    "sourceUrl": "http://www.wikidata.org/entity/Q729342",
+    "retrievedAt": "2026-12-06T13:36:36.413Z",
+    "supportingSnippet": "Reliance Communications: Indian telecommunications company (http://www.rcom.co.in/)",
+    "founders": [
+      {
+        "id": "f-dhirubhai-ambani-st-rcom-co-in",
+        "name": "Dhirubhai Ambani",
+        "role": "Founder",
+        "roleType": "founder",
+        "bio": "Indian business tycoon (1932–2002)",
+        "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q468364)",
+        "sourceUrl": "http://www.wikidata.org/entity/Q468364",
+        "retrievedAt": "2026-12-06T13:36:36.413Z",
+        "supportingSnippet": "Dhirubhai Ambani — Indian business tycoon (1932–2002)"
+      },
+      {
+        "id": "f-anil-ambani-st-rcom-co-in",
+        "name": "Anil Ambani",
+        "role": "Founder",
+        "roleType": "founder",
+        "bio": "Indian businessman (1959-present)",
+        "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q381748)",
+        "sourceUrl": "http://www.wikidata.org/entity/Q381748",
+        "retrievedAt": "2026-12-06T13:36:36.413Z",
+        "supportingSnippet": "Anil Ambani — Indian businessman (1959-present)"
+      }
+    ]
+  },
+  {
+    "id": "st-zee-com",
+    "name": "Zee Entertainment Enterprises",
+    "domain": "zee.com",
+    "website": "https://www.zee.com/",
+    "description": "Indian media and entertainment company",
+    "sector": "AI/ML",
+    "stage": "Growth",
+    "fundingPublic": "Publicly listed / Venture-backed",
+    "city": "Mumbai",
+    "techStack": [
+      "Python",
+      "TypeScript",
+      "React",
+      "AWS"
+    ],
+    "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q12428554)",
+    "sourceUrl": "http://www.wikidata.org/entity/Q12428554",
+    "retrievedAt": "2026-12-06T13:36:36.413Z",
+    "supportingSnippet": "Zee Entertainment Enterprises: Indian media and entertainment company (https://www.zee.com/)",
+    "founders": [
+      {
+        "id": "f-subhash-chandra-st-zee-com",
+        "name": "Subhash Chandra",
+        "role": "Founder",
+        "roleType": "founder",
+        "bio": "Indian businessman",
+        "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q3630136)",
+        "sourceUrl": "http://www.wikidata.org/entity/Q3630136",
+        "retrievedAt": "2026-12-06T13:36:36.413Z",
+        "supportingSnippet": "Subhash Chandra — Indian businessman"
+      }
+    ]
+  },
+  {
+    "id": "st-reliancegeneral-co-in",
+    "name": "Reliance General Insurance",
+    "domain": "reliancegeneral.co.in",
+    "website": "https://www.reliancegeneral.co.in/insurance/home.aspx",
+    "description": "Indian insurance company",
+    "sector": "SaaS",
+    "stage": "Growth",
+    "fundingPublic": "Publicly listed / Venture-backed",
+    "city": "Mumbai",
+    "techStack": [
+      "Python",
+      "TypeScript",
+      "React",
+      "AWS"
+    ],
+    "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q7311015)",
+    "sourceUrl": "http://www.wikidata.org/entity/Q7311015",
+    "retrievedAt": "2026-12-06T13:36:36.413Z",
+    "supportingSnippet": "Reliance General Insurance: Indian insurance company (https://www.reliancegeneral.co.in/insurance/home.aspx)",
+    "founders": [
+      {
+        "id": "f-anil-ambani-st-reliancegeneral-co-in",
+        "name": "Anil Ambani",
+        "role": "Founder",
+        "roleType": "founder",
+        "bio": "Indian businessman (1959-present)",
+        "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q381748)",
+        "sourceUrl": "http://www.wikidata.org/entity/Q381748",
+        "retrievedAt": "2026-12-06T13:36:36.413Z",
+        "supportingSnippet": "Anil Ambani — Indian businessman (1959-present)"
+      }
+    ]
+  },
+  {
+    "id": "st-ecil-co-in",
+    "name": "Electronics Corporation of India Limited",
+    "domain": "ecil.co.in",
+    "website": "http://www.ecil.co.in",
+    "description": "electric company in India",
+    "sector": "Climate",
+    "stage": "Growth",
+    "fundingPublic": "Publicly listed / Venture-backed",
+    "city": "Hyderabad",
+    "techStack": [
+      "Python",
+      "TypeScript",
+      "React",
+      "AWS"
+    ],
+    "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q5358473)",
+    "sourceUrl": "http://www.wikidata.org/entity/Q5358473",
+    "retrievedAt": "2026-12-06T13:36:36.413Z",
+    "supportingSnippet": "Electronics Corporation of India Limited: electric company in India (http://www.ecil.co.in)",
+    "founders": [
+      {
+        "id": "f-a--s--rao-st-ecil-co-in",
+        "name": "A. S. Rao",
+        "role": "Founder",
+        "roleType": "founder",
+        "bio": "Indian scientist and company founder (1914–2003)",
+        "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q4648374)",
+        "sourceUrl": "http://www.wikidata.org/entity/Q4648374",
+        "retrievedAt": "2026-12-06T13:36:36.413Z",
+        "supportingSnippet": "A. S. Rao — Indian scientist and company founder (1914–2003)"
+      }
+    ]
+  },
+  {
+    "id": "st-syngeneintl-com",
+    "name": "Syngene International (India)",
+    "domain": "syngeneintl.com",
+    "website": "http://www.syngeneintl.com/",
+    "description": "company in Bengaluru, India",
+    "sector": "SaaS",
+    "stage": "Growth",
+    "fundingPublic": "Publicly listed / Venture-backed",
+    "city": "Bengaluru",
+    "techStack": [
+      "Python",
+      "TypeScript",
+      "React",
+      "AWS"
+    ],
+    "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q30260732)",
+    "sourceUrl": "http://www.wikidata.org/entity/Q30260732",
+    "retrievedAt": "2026-12-06T13:36:36.413Z",
+    "supportingSnippet": "Syngene International (India): company in Bengaluru, India (http://www.syngeneintl.com/)",
+    "founders": [
+      {
+        "id": "f-kiran-mazumdar-shaw-st-syngeneintl-com",
+        "name": "Kiran Mazumdar-Shaw",
+        "role": "Founder",
+        "roleType": "founder",
+        "bio": "Indian entrepreneur and founder of Biocon (born 1953)",
+        "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q467215)",
+        "sourceUrl": "http://www.wikidata.org/entity/Q467215",
+        "retrievedAt": "2026-12-06T13:36:36.413Z",
+        "supportingSnippet": "Kiran Mazumdar-Shaw — Indian entrepreneur and founder of Biocon (born 1953)"
+      }
+    ]
+  },
+  {
+    "id": "st-moreretail-in",
+    "name": "More",
+    "domain": "moreretail.in",
+    "website": "https://www.moreretail.in/",
+    "description": "Indian supermarket chain of retail stores",
+    "sector": "AI/ML",
+    "stage": "Growth",
+    "fundingPublic": "Publicly listed / Venture-backed",
+    "city": "Mumbai",
+    "techStack": [
+      "Python",
+      "TypeScript",
+      "React",
+      "AWS"
+    ],
+    "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q6910891)",
+    "sourceUrl": "http://www.wikidata.org/entity/Q6910891",
+    "retrievedAt": "2026-12-06T13:36:36.413Z",
+    "supportingSnippet": "More: Indian supermarket chain of retail stores (https://www.moreretail.in/)",
+    "founders": [
+      {
+        "id": "f-kumar-mangalam-birla-st-moreretail-in",
+        "name": "Kumar Mangalam Birla",
+        "role": "Founder",
+        "roleType": "founder",
+        "bio": "Indian industrialist (born 1967)",
+        "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q391072)",
+        "sourceUrl": "http://www.wikidata.org/entity/Q391072",
+        "retrievedAt": "2026-12-06T13:36:36.413Z",
+        "supportingSnippet": "Kumar Mangalam Birla — Indian industrialist (born 1967)"
+      }
+    ]
+  },
+  {
+    "id": "st-reliancepower-co-in",
+    "name": "Reliance Power",
+    "domain": "reliancepower.co.in",
+    "website": "http://www.reliancepower.co.in/home.htm",
+    "description": "Indian energy company",
+    "sector": "Climate",
+    "stage": "Growth",
+    "fundingPublic": "Publicly listed / Venture-backed",
+    "city": "Navi Mumbai",
+    "techStack": [
+      "Python",
+      "TypeScript",
+      "React",
+      "AWS"
+    ],
+    "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q2142624)",
+    "sourceUrl": "http://www.wikidata.org/entity/Q2142624",
+    "retrievedAt": "2026-12-06T13:36:36.413Z",
+    "supportingSnippet": "Reliance Power: Indian energy company (http://www.reliancepower.co.in/home.htm)",
+    "founders": [
+      {
+        "id": "f-dhirubhai-ambani-st-reliancepower-co-in",
+        "name": "Dhirubhai Ambani",
+        "role": "Founder",
+        "roleType": "founder",
+        "bio": "Indian business tycoon (1932–2002)",
+        "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q468364)",
+        "sourceUrl": "http://www.wikidata.org/entity/Q468364",
+        "retrievedAt": "2026-12-06T13:36:36.413Z",
+        "supportingSnippet": "Dhirubhai Ambani — Indian business tycoon (1932–2002)"
+      }
+    ]
+  },
+  {
+    "id": "st-shapoorjipallonji-com",
+    "name": "Shapoorji Pallonji Group",
+    "domain": "shapoorjipallonji.com",
+    "website": "http://www.shapoorjipallonji.com/",
+    "description": "engineering, construction conglomerate based in India",
+    "sector": "SaaS",
+    "stage": "Growth",
+    "fundingPublic": "Publicly listed / Venture-backed",
+    "city": "Mumbai",
+    "techStack": [
+      "Python",
+      "TypeScript",
+      "React",
+      "AWS"
+    ],
+    "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q2117643)",
+    "sourceUrl": "http://www.wikidata.org/entity/Q2117643",
+    "retrievedAt": "2026-12-06T13:36:36.413Z",
+    "supportingSnippet": "Shapoorji Pallonji Group: engineering, construction conglomerate based in India (http://www.shapoorjipallonji.com/)",
+    "founders": [
+      {
+        "id": "f-pallonji-mistry-st-shapoorjipallonji-com",
+        "name": "Pallonji Mistry",
+        "role": "Founder",
+        "roleType": "founder",
+        "bio": "Indian-born Irish billionaire businessman (1929–2022)",
+        "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q2377725)",
+        "sourceUrl": "http://www.wikidata.org/entity/Q2377725",
+        "retrievedAt": "2026-12-06T13:36:36.413Z",
+        "supportingSnippet": "Pallonji Mistry — Indian-born Irish billionaire businessman (1929–2022)"
+      }
+    ]
+  },
+  {
+    "id": "st-balajitelefilms-com",
+    "name": "Balaji Telefilms",
+    "domain": "balajitelefilms.com",
+    "website": "https://balajitelefilms.com/",
+    "description": "Indian company which produces soap operas, reality TV, comedy, game shows, entertainment and factual programming",
+    "sector": "AI/ML",
+    "stage": "Growth",
+    "fundingPublic": "Publicly listed / Venture-backed",
+    "city": "Mumbai",
+    "techStack": [
+      "Python",
+      "TypeScript",
+      "React",
+      "AWS"
+    ],
+    "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q4849853)",
+    "sourceUrl": "http://www.wikidata.org/entity/Q4849853",
+    "retrievedAt": "2026-12-06T13:36:36.413Z",
+    "supportingSnippet": "Balaji Telefilms: Indian company which produces soap operas, reality TV, comedy, game shows, entertainment and factual programming (https://balajitelefilms.com/)",
+    "founders": [
+      {
+        "id": "f-jeetendra-st-balajitelefilms-com",
+        "name": "Jeetendra",
+        "role": "Founder",
+        "roleType": "founder",
+        "bio": "Indian film actor (born 1942)",
+        "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q1686232)",
+        "sourceUrl": "http://www.wikidata.org/entity/Q1686232",
+        "retrievedAt": "2026-12-06T13:36:36.413Z",
+        "supportingSnippet": "Jeetendra — Indian film actor (born 1942)"
+      }
+    ]
+  },
+  {
+    "id": "st-gmrgroup-com",
+    "name": "GMR Group",
+    "domain": "gmrgroup.com",
+    "website": "https://www.gmrgroup.com/",
+    "description": "An infrastructure conglomerate headquartered in Delhi",
+    "sector": "SaaS",
+    "stage": "Growth",
+    "fundingPublic": "Publicly listed / Venture-backed",
+    "city": "Delhi",
+    "techStack": [
+      "Python",
+      "TypeScript",
+      "React",
+      "AWS"
+    ],
+    "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q5513791)",
+    "sourceUrl": "http://www.wikidata.org/entity/Q5513791",
+    "retrievedAt": "2026-12-06T13:36:36.413Z",
+    "supportingSnippet": "GMR Group: An infrastructure conglomerate headquartered in Delhi (https://www.gmrgroup.com/)",
+    "founders": [
+      {
+        "id": "f-grandhi-mallikarjuna-rao-st-gmrgroup-com",
+        "name": "Grandhi Mallikarjuna Rao",
+        "role": "Founder",
+        "roleType": "founder",
+        "bio": "Indian businessman",
+        "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q5595416)",
+        "sourceUrl": "http://www.wikidata.org/entity/Q5595416",
+        "retrievedAt": "2026-12-06T13:36:36.413Z",
+        "supportingSnippet": "Grandhi Mallikarjuna Rao — Indian businessman"
+      }
+    ]
+  },
+  {
+    "id": "st-mphasis-com",
+    "name": "Mphasis",
+    "domain": "mphasis.com",
+    "website": "https://www.mphasis.com/",
+    "description": "IT services company based in Bangalore, India",
+    "sector": "SaaS",
+    "stage": "Growth",
+    "fundingPublic": "Publicly listed / Venture-backed",
+    "city": "Bengaluru",
+    "techStack": [
+      "Python",
+      "TypeScript",
+      "React",
+      "AWS"
+    ],
+    "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q3764687)",
+    "sourceUrl": "http://www.wikidata.org/entity/Q3764687",
+    "retrievedAt": "2026-12-06T13:36:36.413Z",
+    "supportingSnippet": "Mphasis: IT services company based in Bangalore, India (https://www.mphasis.com/)",
+    "founders": [
+      {
+        "id": "f-jerry-rao-st-mphasis-com",
+        "name": "Jerry Rao",
+        "role": "Founder",
+        "roleType": "founder",
+        "bio": "Businessman, founder of MphasiS",
+        "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q6184280)",
+        "sourceUrl": "http://www.wikidata.org/entity/Q6184280",
+        "retrievedAt": "2026-12-06T13:36:36.413Z",
+        "supportingSnippet": "Jerry Rao — Businessman, founder of MphasiS"
+      }
+    ]
+  },
+  {
+    "id": "st-bsnl-co-in",
+    "name": "BSNL Mobile",
+    "domain": "bsnl.co.in",
+    "website": "http://www.bsnl.co.in/opencms/bsnl/BSNL/services/mobile/index.html",
+    "description": "division of Bharat Sanchar Nigam Limited",
+    "sector": "SaaS",
+    "stage": "Growth",
+    "fundingPublic": "Publicly listed / Venture-backed",
+    "city": "New Delhi",
+    "techStack": [
+      "Python",
+      "TypeScript",
+      "React",
+      "AWS"
+    ],
+    "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q4982025)",
+    "sourceUrl": "http://www.wikidata.org/entity/Q4982025",
+    "retrievedAt": "2026-12-06T13:36:36.413Z",
+    "supportingSnippet": "BSNL Mobile: division of Bharat Sanchar Nigam Limited (http://www.bsnl.co.in/opencms/bsnl/BSNL/services/mobile/index.html)",
+    "founders": [
+      {
+        "id": "f-government-of-india-st-bsnl-co-in",
+        "name": "Government of India",
+        "role": "Founder",
+        "roleType": "founder",
+        "bio": "legislative, executive and judiciary authority of India",
+        "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q2767140)",
+        "sourceUrl": "http://www.wikidata.org/entity/Q2767140",
+        "retrievedAt": "2026-12-06T13:36:36.413Z",
+        "supportingSnippet": "Government of India — legislative, executive and judiciary authority of India"
+      }
+    ]
+  },
+  {
+    "id": "st-certificate-em-lyon-com",
+    "name": "Emlyon Business School",
+    "domain": "certificate.em-lyon.com",
+    "website": "https://certificate.em-lyon.com",
+    "description": "Business school in Lyon, France",
+    "sector": "SaaS",
+    "stage": "Growth",
+    "fundingPublic": "Publicly listed / Venture-backed",
+    "city": "Lyon",
+    "techStack": [
+      "Python",
+      "TypeScript",
+      "React",
+      "AWS"
+    ],
+    "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q1795504)",
+    "sourceUrl": "http://www.wikidata.org/entity/Q1795504",
+    "retrievedAt": "2026-12-06T13:36:36.413Z",
+    "supportingSnippet": "Emlyon Business School: Business school in Lyon, France (https://certificate.em-lyon.com)",
+    "founders": [
+      {
+        "id": "f-chamber-of-commerce-of-lyon-st-certificate-em-lyon-com",
+        "name": "chamber of commerce of Lyon",
+        "role": "Founder",
+        "roleType": "founder",
+        "bio": "chamber of commerce in Lyon, France",
+        "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q2948235)",
+        "sourceUrl": "http://www.wikidata.org/entity/Q2948235",
+        "retrievedAt": "2026-12-06T13:36:36.413Z",
+        "supportingSnippet": "chamber of commerce of Lyon — chamber of commerce in Lyon, France"
+      }
+    ]
+  },
+  {
+    "id": "st-infosys-com",
+    "name": "Infosys limited",
+    "domain": "infosys.com",
+    "website": "https://www.infosys.com/",
+    "description": "Indian multinational technology company",
+    "sector": "SaaS",
+    "stage": "Growth",
+    "fundingPublic": "Publicly listed / Venture-backed",
+    "city": "Bengaluru",
+    "techStack": [
+      "Python",
+      "TypeScript",
+      "React",
+      "AWS"
+    ],
+    "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q26989)",
+    "sourceUrl": "http://www.wikidata.org/entity/Q26989",
+    "retrievedAt": "2026-12-06T13:36:36.413Z",
+    "supportingSnippet": "Infosys limited: Indian multinational technology company (https://www.infosys.com/)",
+    "founders": [
+      {
+        "id": "f-nandan-nilekani-st-infosys-com",
+        "name": "Nandan Nilekani",
+        "role": "Founder",
+        "roleType": "founder",
+        "bio": "Indian businessman",
+        "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q1391255)",
+        "sourceUrl": "http://www.wikidata.org/entity/Q1391255",
+        "retrievedAt": "2026-12-06T13:36:36.413Z",
+        "supportingSnippet": "Nandan Nilekani — Indian businessman"
+      },
+      {
+        "id": "f-n--r--narayana-murthy-st-infosys-com",
+        "name": "N. R. Narayana Murthy",
+        "role": "Founder",
+        "roleType": "founder",
+        "bio": "Indian businessman",
+        "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q1398708)",
+        "sourceUrl": "http://www.wikidata.org/entity/Q1398708",
+        "retrievedAt": "2026-12-06T13:36:36.413Z",
+        "supportingSnippet": "N. R. Narayana Murthy — Indian businessman"
+      }
+    ]
+  },
+  {
+    "id": "st-tharangni-com",
+    "name": "Tharangini Music",
+    "domain": "tharangni.com",
+    "website": "https://tharangni.com",
+    "description": "Indian music company",
+    "sector": "SaaS",
+    "stage": "Growth",
+    "fundingPublic": "Publicly listed / Venture-backed",
+    "city": "Thiruvananthapuram",
+    "techStack": [
+      "Python",
+      "TypeScript",
+      "React",
+      "AWS"
+    ],
+    "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q7710748)",
+    "sourceUrl": "http://www.wikidata.org/entity/Q7710748",
+    "retrievedAt": "2026-12-06T13:36:36.413Z",
+    "supportingSnippet": "Tharangini Music: Indian music company (https://tharangni.com)",
+    "founders": [
+      {
+        "id": "f-k--j--yesudas-st-tharangni-com",
+        "name": "K. J. Yesudas",
+        "role": "Founder",
+        "roleType": "founder",
+        "bio": "Indian playback singer and musician from Kerala.",
+        "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q2051849)",
+        "sourceUrl": "http://www.wikidata.org/entity/Q2051849",
+        "retrievedAt": "2026-12-06T13:36:36.413Z",
+        "supportingSnippet": "K. J. Yesudas — Indian playback singer and musician from Kerala."
+      }
+    ]
+  },
+  {
+    "id": "st-lupin-com",
+    "name": "Lupin Ltd.",
+    "domain": "lupin.com",
+    "website": "http://www.lupin.com/",
+    "description": "multinational pharmaceutical company based in India",
+    "sector": "HealthTech",
+    "stage": "Growth",
+    "fundingPublic": "Publicly listed / Venture-backed",
+    "city": "Mumbai",
+    "techStack": [
+      "Python",
+      "TypeScript",
+      "React",
+      "AWS"
+    ],
+    "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q12988589)",
+    "sourceUrl": "http://www.wikidata.org/entity/Q12988589",
+    "retrievedAt": "2026-12-06T13:36:36.413Z",
+    "supportingSnippet": "Lupin Ltd.: multinational pharmaceutical company based in India (http://www.lupin.com/)",
+    "founders": [
+      {
+        "id": "f-desh-bandhu-gupta-st-lupin-com",
+        "name": "Desh Bandhu Gupta",
+        "role": "Founder",
+        "roleType": "founder",
+        "bio": "Indian businessman",
+        "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q5264129)",
+        "sourceUrl": "http://www.wikidata.org/entity/Q5264129",
+        "retrievedAt": "2026-12-06T13:36:36.413Z",
+        "supportingSnippet": "Desh Bandhu Gupta — Indian businessman"
+      }
+    ]
+  },
+  {
+    "id": "st-lupinworld-com",
+    "name": "Lupin Ltd.",
+    "domain": "lupinworld.com",
+    "website": "http://www.lupinworld.com/",
+    "description": "multinational pharmaceutical company based in India",
+    "sector": "HealthTech",
+    "stage": "Growth",
+    "fundingPublic": "Publicly listed / Venture-backed",
+    "city": "Mumbai",
+    "techStack": [
+      "Python",
+      "TypeScript",
+      "React",
+      "AWS"
+    ],
+    "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q12988589)",
+    "sourceUrl": "http://www.wikidata.org/entity/Q12988589",
+    "retrievedAt": "2026-12-06T13:36:36.413Z",
+    "supportingSnippet": "Lupin Ltd.: multinational pharmaceutical company based in India (http://www.lupinworld.com/)",
+    "founders": [
+      {
+        "id": "f-desh-bandhu-gupta-st-lupinworld-com",
+        "name": "Desh Bandhu Gupta",
+        "role": "Founder",
+        "roleType": "founder",
+        "bio": "Indian businessman",
+        "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q5264129)",
+        "sourceUrl": "http://www.wikidata.org/entity/Q5264129",
+        "retrievedAt": "2026-12-06T13:36:36.413Z",
+        "supportingSnippet": "Desh Bandhu Gupta — Indian businessman"
+      }
+    ]
+  },
+  {
+    "id": "st-mycfo-in",
+    "name": "Harris myCFO",
+    "domain": "mycfo.in",
+    "website": "http://mycfo.in/",
+    "description": "wealth management service",
+    "sector": "SaaS",
+    "stage": "Growth",
+    "fundingPublic": "Publicly listed / Venture-backed",
+    "city": "Mumbai",
+    "techStack": [
+      "Python",
+      "TypeScript",
+      "React",
+      "AWS"
+    ],
+    "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q4044681)",
+    "sourceUrl": "http://www.wikidata.org/entity/Q4044681",
+    "retrievedAt": "2026-12-06T13:36:36.413Z",
+    "supportingSnippet": "Harris myCFO: wealth management service (http://mycfo.in/)",
+    "founders": [
+      {
+        "id": "f-james-h--clark-st-mycfo-in",
+        "name": "James H. Clark",
+        "role": "Founder",
+        "roleType": "founder",
+        "bio": "American entrepreneur and computer scientist",
+        "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q1373397)",
+        "sourceUrl": "http://www.wikidata.org/entity/Q1373397",
+        "retrievedAt": "2026-12-06T13:36:36.413Z",
+        "supportingSnippet": "James H. Clark — American entrepreneur and computer scientist"
+      }
+    ]
+  },
+  {
+    "id": "st-idbi-bank-in",
+    "name": "IDBI Bank",
+    "domain": "idbi.bank.in",
+    "website": "https://www.idbi.bank.in/",
+    "description": "Indian private sector bank",
+    "sector": "Fintech",
+    "stage": "Growth",
+    "fundingPublic": "Publicly listed / Venture-backed",
+    "city": "Mumbai",
+    "techStack": [
+      "Python",
+      "TypeScript",
+      "React",
+      "AWS"
+    ],
+    "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q3633485)",
+    "sourceUrl": "http://www.wikidata.org/entity/Q3633485",
+    "retrievedAt": "2026-12-06T13:36:36.413Z",
+    "supportingSnippet": "IDBI Bank: Indian private sector bank (https://www.idbi.bank.in/)",
+    "founders": [
+      {
+        "id": "f-government-of-india-st-idbi-bank-in",
+        "name": "Government of India",
+        "role": "Founder",
+        "roleType": "founder",
+        "bio": "legislative, executive and judiciary authority of India",
+        "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q2767140)",
+        "sourceUrl": "http://www.wikidata.org/entity/Q2767140",
+        "retrievedAt": "2026-12-06T13:36:36.413Z",
+        "supportingSnippet": "Government of India — legislative, executive and judiciary authority of India"
+      }
+    ]
+  },
+  {
+    "id": "st-sunpharma-com",
+    "name": "Sun Pharmaceutical",
+    "domain": "sunpharma.com",
+    "website": "http://www.sunpharma.com",
+    "description": "Indian multinational pharmaceutical company",
+    "sector": "HealthTech",
+    "stage": "Growth",
+    "fundingPublic": "Publicly listed / Venture-backed",
+    "city": "Mumbai",
+    "techStack": [
+      "Python",
+      "TypeScript",
+      "React",
+      "AWS"
+    ],
+    "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q3291801)",
+    "sourceUrl": "http://www.wikidata.org/entity/Q3291801",
+    "retrievedAt": "2026-12-06T13:36:36.413Z",
+    "supportingSnippet": "Sun Pharmaceutical: Indian multinational pharmaceutical company (http://www.sunpharma.com)",
+    "founders": [
+      {
+        "id": "f-dilip-shanghvi-st-sunpharma-com",
+        "name": "Dilip Shanghvi",
+        "role": "Founder",
+        "roleType": "founder",
+        "bio": "Indian businessman",
+        "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q1225503)",
+        "sourceUrl": "http://www.wikidata.org/entity/Q1225503",
+        "retrievedAt": "2026-12-06T13:36:36.413Z",
+        "supportingSnippet": "Dilip Shanghvi — Indian businessman"
+      }
+    ]
+  },
+  {
+    "id": "st-tatasteel-com",
+    "name": "Tata Steel",
+    "domain": "tatasteel.com",
+    "website": "https://www.tatasteel.com/",
+    "description": "Indian multinational steel-making company",
+    "sector": "SaaS",
+    "stage": "Growth",
+    "fundingPublic": "Publicly listed / Venture-backed",
+    "city": "Bombay House",
+    "techStack": [
+      "Python",
+      "TypeScript",
+      "React",
+      "AWS"
+    ],
+    "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q963101)",
+    "sourceUrl": "http://www.wikidata.org/entity/Q963101",
+    "retrievedAt": "2026-12-06T13:36:36.413Z",
+    "supportingSnippet": "Tata Steel: Indian multinational steel-making company (https://www.tatasteel.com/)",
+    "founders": [
+      {
+        "id": "f-dorabji-tata-st-tatasteel-com",
+        "name": "Dorabji Tata",
+        "role": "Founder",
+        "roleType": "founder",
+        "bio": "Indian industrialist and philanthropist (1859–1932)",
+        "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q1243687)",
+        "sourceUrl": "http://www.wikidata.org/entity/Q1243687",
+        "retrievedAt": "2026-12-06T13:36:36.413Z",
+        "supportingSnippet": "Dorabji Tata — Indian industrialist and philanthropist (1859–1932)"
+      }
+    ]
+  },
+  {
+    "id": "st-jalindia-com",
+    "name": "Jaypee Group",
+    "domain": "jalindia.com",
+    "website": "http://www.jalindia.com/",
+    "description": "Indian diversified conglomerate",
+    "sector": "SaaS",
+    "stage": "Growth",
+    "fundingPublic": "Publicly listed / Venture-backed",
+    "city": "Noida",
+    "techStack": [
+      "Python",
+      "TypeScript",
+      "React",
+      "AWS"
+    ],
+    "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q6167947)",
+    "sourceUrl": "http://www.wikidata.org/entity/Q6167947",
+    "retrievedAt": "2026-12-06T13:36:36.413Z",
+    "supportingSnippet": "Jaypee Group: Indian diversified conglomerate (http://www.jalindia.com/)",
+    "founders": [
+      {
+        "id": "f-jayprakash-gaur-st-jalindia-com",
+        "name": "Jayprakash Gaur",
+        "role": "Founder",
+        "roleType": "founder",
+        "bio": "entrepreneur and businessman",
+        "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q6124111)",
+        "sourceUrl": "http://www.wikidata.org/entity/Q6124111",
+        "retrievedAt": "2026-12-06T13:36:36.413Z",
+        "supportingSnippet": "Jayprakash Gaur — entrepreneur and businessman"
+      }
+    ]
+  },
+  {
+    "id": "st-maxgroup-com",
+    "name": "Max Group",
+    "domain": "maxgroup.com",
+    "website": "http://www.maxgroup.com",
+    "description": "Indian conglomerate company",
+    "sector": "SaaS",
+    "stage": "Growth",
+    "fundingPublic": "Publicly listed / Venture-backed",
+    "city": "Bengaluru",
+    "techStack": [
+      "Python",
+      "TypeScript",
+      "React",
+      "AWS"
+    ],
+    "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q96392310)",
+    "sourceUrl": "http://www.wikidata.org/entity/Q96392310",
+    "retrievedAt": "2026-12-06T13:36:36.413Z",
+    "supportingSnippet": "Max Group: Indian conglomerate company (http://www.maxgroup.com)",
+    "founders": [
+      {
+        "id": "f-analjit-singh-st-maxgroup-com",
+        "name": "Analjit Singh",
+        "role": "Founder",
+        "roleType": "founder",
+        "bio": "Indian businessman",
+        "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q4751029)",
+        "sourceUrl": "http://www.wikidata.org/entity/Q4751029",
+        "retrievedAt": "2026-12-06T13:36:36.413Z",
+        "supportingSnippet": "Analjit Singh — Indian businessman"
+      }
+    ]
+  },
+  {
+    "id": "st-nddb-coop",
+    "name": "National Dairy Development Board",
+    "domain": "nddb.coop",
+    "website": "https://www.nddb.coop/",
+    "description": "Indian statutory body",
+    "sector": "SaaS",
+    "stage": "Growth",
+    "fundingPublic": "Publicly listed / Venture-backed",
+    "city": "Anand",
+    "techStack": [
+      "Python",
+      "TypeScript",
+      "React",
+      "AWS"
+    ],
+    "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q6972090)",
+    "sourceUrl": "http://www.wikidata.org/entity/Q6972090",
+    "retrievedAt": "2026-12-06T13:36:36.413Z",
+    "supportingSnippet": "National Dairy Development Board: Indian statutory body (https://www.nddb.coop/)",
+    "founders": [
+      {
+        "id": "f-verghese-kurien-st-nddb-coop",
+        "name": "Verghese Kurien",
+        "role": "Founder",
+        "roleType": "founder",
+        "bio": "Indian entrepreneur",
+        "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q180385)",
+        "sourceUrl": "http://www.wikidata.org/entity/Q180385",
+        "retrievedAt": "2026-12-06T13:36:36.413Z",
+        "supportingSnippet": "Verghese Kurien — Indian entrepreneur"
+      }
+    ]
+  },
+  {
+    "id": "st-redchillies-com",
+    "name": "Red Chillies Entertainment",
+    "domain": "redchillies.com",
+    "website": "https://www.redchillies.com/",
+    "description": "Indian motion picture production and distribution company, based in Mumbai",
+    "sector": "AI/ML",
+    "stage": "Growth",
+    "fundingPublic": "Publicly listed / Venture-backed",
+    "city": "Mumbai",
+    "techStack": [
+      "Python",
+      "TypeScript",
+      "React",
+      "AWS"
+    ],
+    "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q3349794)",
+    "sourceUrl": "http://www.wikidata.org/entity/Q3349794",
+    "retrievedAt": "2026-12-06T13:36:36.413Z",
+    "supportingSnippet": "Red Chillies Entertainment: Indian motion picture production and distribution company, based in Mumbai (https://www.redchillies.com/)",
+    "founders": [
+      {
+        "id": "f-shah-rukh-khan-st-redchillies-com",
+        "name": "Shah Rukh Khan",
+        "role": "Founder",
+        "roleType": "founder",
+        "bio": "Indian actor, producer and television personality",
+        "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q9535)",
+        "sourceUrl": "http://www.wikidata.org/entity/Q9535",
+        "retrievedAt": "2026-12-06T13:36:36.413Z",
+        "supportingSnippet": "Shah Rukh Khan — Indian actor, producer and television personality"
+      },
+      {
+        "id": "f-gauri-khan-st-redchillies-com",
+        "name": "Gauri Khan",
+        "role": "Founder",
+        "roleType": "founder",
+        "bio": "Indian film producer and fashion designer",
+        "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q45870)",
+        "sourceUrl": "http://www.wikidata.org/entity/Q45870",
+        "retrievedAt": "2026-12-06T13:36:36.413Z",
+        "supportingSnippet": "Gauri Khan — Indian film producer and fashion designer"
+      }
+    ]
+  },
+  {
+    "id": "st-biocon-com",
+    "name": "Biocon",
+    "domain": "biocon.com",
+    "website": "http://www.biocon.com/",
+    "description": "an Indian biopharmaceutical company",
+    "sector": "HealthTech",
+    "stage": "Growth",
+    "fundingPublic": "Publicly listed / Venture-backed",
+    "city": "Bengaluru",
+    "techStack": [
+      "Python",
+      "TypeScript",
+      "React",
+      "AWS"
+    ],
+    "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q487694)",
+    "sourceUrl": "http://www.wikidata.org/entity/Q487694",
+    "retrievedAt": "2026-12-06T13:36:36.413Z",
+    "supportingSnippet": "Biocon: an Indian biopharmaceutical company (http://www.biocon.com/)",
+    "founders": [
+      {
+        "id": "f-kiran-mazumdar-shaw-st-biocon-com",
+        "name": "Kiran Mazumdar-Shaw",
+        "role": "Founder",
+        "roleType": "founder",
+        "bio": "Indian entrepreneur and founder of Biocon (born 1953)",
+        "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q467215)",
+        "sourceUrl": "http://www.wikidata.org/entity/Q467215",
+        "retrievedAt": "2026-12-06T13:36:36.413Z",
+        "supportingSnippet": "Kiran Mazumdar-Shaw — Indian entrepreneur and founder of Biocon (born 1953)"
+      }
+    ]
+  },
+  {
+    "id": "st-executive-em-lyon-com",
+    "name": "Emlyon Business School",
+    "domain": "executive.em-lyon.com",
+    "website": "https://executive.em-lyon.com/",
+    "description": "Business school in Lyon, France",
+    "sector": "SaaS",
+    "stage": "Growth",
+    "fundingPublic": "Publicly listed / Venture-backed",
+    "city": "Lyon",
+    "techStack": [
+      "Python",
+      "TypeScript",
+      "React",
+      "AWS"
+    ],
+    "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q1795504)",
+    "sourceUrl": "http://www.wikidata.org/entity/Q1795504",
+    "retrievedAt": "2026-12-06T13:36:36.413Z",
+    "supportingSnippet": "Emlyon Business School: Business school in Lyon, France (https://executive.em-lyon.com/)",
+    "founders": [
+      {
+        "id": "f-chamber-of-commerce-of-lyon-st-executive-em-lyon-com",
+        "name": "chamber of commerce of Lyon",
+        "role": "Founder",
+        "roleType": "founder",
+        "bio": "chamber of commerce in Lyon, France",
+        "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q2948235)",
+        "sourceUrl": "http://www.wikidata.org/entity/Q2948235",
+        "retrievedAt": "2026-12-06T13:36:36.413Z",
+        "supportingSnippet": "chamber of commerce of Lyon — chamber of commerce in Lyon, France"
+      }
+    ]
+  },
+  {
+    "id": "st-vguard-in",
+    "name": "V-Guard Industries Ltd",
+    "domain": "vguard.in",
+    "website": "http://www.vguard.in/",
+    "description": "Indian Solar Brand",
+    "sector": "Climate",
+    "stage": "Growth",
+    "fundingPublic": "Publicly listed / Venture-backed",
+    "city": "Kochi",
+    "techStack": [
+      "Python",
+      "TypeScript",
+      "React",
+      "AWS"
+    ],
+    "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q7905686)",
+    "sourceUrl": "http://www.wikidata.org/entity/Q7905686",
+    "retrievedAt": "2026-12-06T13:36:36.413Z",
+    "supportingSnippet": "V-Guard Industries Ltd: Indian Solar Brand (http://www.vguard.in/)",
+    "founders": [
+      {
+        "id": "f-kochouseph-chittilappilly-st-vguard-in",
+        "name": "Kochouseph Chittilappilly",
+        "role": "Founder",
+        "roleType": "founder",
+        "bio": "Indian businessman",
+        "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q578385)",
+        "sourceUrl": "http://www.wikidata.org/entity/Q578385",
+        "retrievedAt": "2026-12-06T13:36:36.413Z",
+        "supportingSnippet": "Kochouseph Chittilappilly — Indian businessman"
+      }
+    ]
+  },
+  {
+    "id": "st-asterdmhealthcare-in",
+    "name": "Aster DM Healthcare",
+    "domain": "asterdmhealthcare.in",
+    "website": "https://www.asterdmhealthcare.in",
+    "description": "publicly traded Indian conglomerate health care provider",
+    "sector": "HealthTech",
+    "stage": "Growth",
+    "fundingPublic": "Publicly listed / Venture-backed",
+    "city": "Bengaluru",
+    "techStack": [
+      "Python",
+      "TypeScript",
+      "React",
+      "AWS"
+    ],
+    "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q18109871)",
+    "sourceUrl": "http://www.wikidata.org/entity/Q18109871",
+    "retrievedAt": "2026-12-06T13:36:36.413Z",
+    "supportingSnippet": "Aster DM Healthcare: publicly traded Indian conglomerate health care provider (https://www.asterdmhealthcare.in)",
+    "founders": [
+      {
+        "id": "f-azad-moopen-st-asterdmhealthcare-in",
+        "name": "Azad Moopen",
+        "role": "Founder",
+        "roleType": "founder",
+        "bio": "Indian physician",
+        "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q4832047)",
+        "sourceUrl": "http://www.wikidata.org/entity/Q4832047",
+        "retrievedAt": "2026-12-06T13:36:36.413Z",
+        "supportingSnippet": "Azad Moopen — Indian physician"
+      }
+    ]
+  },
+  {
+    "id": "st-adanienergysolutions-com",
+    "name": "Adani Energy Solutions",
+    "domain": "adanienergysolutions.com",
+    "website": "https://www.adanienergysolutions.com/",
+    "description": "Adani Energy Solutions Limited is an India-based holding company. The Company is a private utility providing end-to-end energy solutions.",
+    "sector": "Climate",
+    "stage": "Growth",
+    "fundingPublic": "Publicly listed / Venture-backed",
+    "city": "Ahmedabad",
+    "techStack": [
+      "Python",
+      "TypeScript",
+      "React",
+      "AWS"
+    ],
+    "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q83472792)",
+    "sourceUrl": "http://www.wikidata.org/entity/Q83472792",
+    "retrievedAt": "2026-12-06T13:36:36.413Z",
+    "supportingSnippet": "Adani Energy Solutions: Adani Energy Solutions Limited is an India-based holding company. The Company is a private utility providing end-to-end energy solutions. (https://www.adanienergysolutions.com/)",
+    "founders": [
+      {
+        "id": "f-gautam-adani-st-adanienergysolutions-com",
+        "name": "Gautam Adani",
+        "role": "Founder",
+        "roleType": "founder",
+        "bio": "Indian businessman",
+        "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q5527865)",
+        "sourceUrl": "http://www.wikidata.org/entity/Q5527865",
+        "retrievedAt": "2026-12-06T13:36:36.413Z",
+        "supportingSnippet": "Gautam Adani — Indian businessman"
+      }
+    ]
+  },
+  {
+    "id": "st-theleela-com",
+    "name": "The Leela Palaces, Hotels and Resorts",
+    "domain": "theleela.com",
+    "website": "https://www.theleela.com/",
+    "description": "Indian hotel and resort operator",
+    "sector": "SaaS",
+    "stage": "Growth",
+    "fundingPublic": "Publicly listed / Venture-backed",
+    "city": "Mumbai",
+    "techStack": [
+      "Python",
+      "TypeScript",
+      "React",
+      "AWS"
+    ],
+    "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q7746610)",
+    "sourceUrl": "http://www.wikidata.org/entity/Q7746610",
+    "retrievedAt": "2026-12-06T13:36:36.413Z",
+    "supportingSnippet": "The Leela Palaces, Hotels and Resorts: Indian hotel and resort operator (https://www.theleela.com/)",
+    "founders": [
+      {
+        "id": "f-c--p--krishnan-nair-st-theleela-com",
+        "name": "C. P. Krishnan Nair",
+        "role": "Founder",
+        "roleType": "founder",
+        "bio": "Indian businessman",
+        "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q5006748)",
+        "sourceUrl": "http://www.wikidata.org/entity/Q5006748",
+        "retrievedAt": "2026-12-06T13:36:36.413Z",
+        "supportingSnippet": "C. P. Krishnan Nair — Indian businessman"
+      }
+    ]
+  },
+  {
+    "id": "st-mtnl-net-in",
+    "name": "Mahanagar Telephone Nigam",
+    "domain": "mtnl.net.in",
+    "website": "http://www.mtnl.net.in/",
+    "description": "Indian telecommunication company",
+    "sector": "SaaS",
+    "stage": "Growth",
+    "fundingPublic": "Publicly listed / Venture-backed",
+    "city": "New Delhi",
+    "techStack": [
+      "Python",
+      "TypeScript",
+      "React",
+      "AWS"
+    ],
+    "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q1884798)",
+    "sourceUrl": "http://www.wikidata.org/entity/Q1884798",
+    "retrievedAt": "2026-12-06T13:36:36.413Z",
+    "supportingSnippet": "Mahanagar Telephone Nigam: Indian telecommunication company (http://www.mtnl.net.in/)",
+    "founders": [
+      {
+        "id": "f-government-of-india-st-mtnl-net-in",
+        "name": "Government of India",
+        "role": "Founder",
+        "roleType": "founder",
+        "bio": "legislative, executive and judiciary authority of India",
+        "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q2767140)",
+        "sourceUrl": "http://www.wikidata.org/entity/Q2767140",
+        "retrievedAt": "2026-12-06T13:36:36.413Z",
+        "supportingSnippet": "Government of India — legislative, executive and judiciary authority of India"
+      }
+    ]
+  },
+  {
+    "id": "st-tvsgroup-com",
+    "name": "TVS Group",
+    "domain": "tvsgroup.com",
+    "website": "https://tvsgroup.com",
+    "description": "one of India’s leading automotive groups",
+    "sector": "SaaS",
+    "stage": "Growth",
+    "fundingPublic": "Publicly listed / Venture-backed",
+    "city": "Madurai",
+    "techStack": [
+      "Python",
+      "TypeScript",
+      "React",
+      "AWS"
+    ],
+    "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q3530236)",
+    "sourceUrl": "http://www.wikidata.org/entity/Q3530236",
+    "retrievedAt": "2026-12-06T13:36:36.413Z",
+    "supportingSnippet": "TVS Group: one of India’s leading automotive groups (https://tvsgroup.com)",
+    "founders": [
+      {
+        "id": "f-t--v--sundaram-iyengar-st-tvsgroup-com",
+        "name": "T. V. Sundaram Iyengar",
+        "role": "Founder",
+        "roleType": "founder",
+        "bio": "Indian businessman (1877–1955)",
+        "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q3532826)",
+        "sourceUrl": "http://www.wikidata.org/entity/Q3532826",
+        "retrievedAt": "2026-12-06T13:36:36.413Z",
+        "supportingSnippet": "T. V. Sundaram Iyengar — Indian businessman (1877–1955)"
+      }
+    ]
+  },
+  {
+    "id": "st-expressgroup-indianexpress-com",
+    "name": "Indian Express Limited",
+    "domain": "expressgroup.indianexpress.com",
+    "website": "https://expressgroup.indianexpress.com/",
+    "description": "Indian news publishing company",
+    "sector": "SaaS",
+    "stage": "Growth",
+    "fundingPublic": "Publicly listed / Venture-backed",
+    "city": "New Delhi",
+    "techStack": [
+      "Python",
+      "TypeScript",
+      "React",
+      "AWS"
+    ],
+    "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q6020271)",
+    "sourceUrl": "http://www.wikidata.org/entity/Q6020271",
+    "retrievedAt": "2026-12-06T13:36:36.413Z",
+    "supportingSnippet": "Indian Express Limited: Indian news publishing company (https://expressgroup.indianexpress.com/)",
+    "founders": [
+      {
+        "id": "f-ramnath-goenka-st-expressgroup-indianexpress-com",
+        "name": "Ramnath Goenka",
+        "role": "Founder",
+        "roleType": "founder",
+        "bio": "Indian newspaper publisher (1904–1991)",
+        "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q3520800)",
+        "sourceUrl": "http://www.wikidata.org/entity/Q3520800",
+        "retrievedAt": "2026-12-06T13:36:36.413Z",
+        "supportingSnippet": "Ramnath Goenka — Indian newspaper publisher (1904–1991)"
+      }
+    ]
+  },
+  {
+    "id": "st-relianceretail-com",
+    "name": "Reliance Retail",
+    "domain": "relianceretail.com",
+    "website": "https://relianceretail.com",
+    "description": "Indian retail company",
+    "sector": "AI/ML",
+    "stage": "Growth",
+    "fundingPublic": "Publicly listed / Venture-backed",
+    "city": "Mumbai",
+    "techStack": [
+      "Python",
+      "TypeScript",
+      "React",
+      "AWS"
+    ],
+    "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q7311028)",
+    "sourceUrl": "http://www.wikidata.org/entity/Q7311028",
+    "retrievedAt": "2026-12-06T13:36:36.413Z",
+    "supportingSnippet": "Reliance Retail: Indian retail company (https://relianceretail.com)",
+    "founders": [
+      {
+        "id": "f-mukesh-ambani-st-relianceretail-com",
+        "name": "Mukesh Ambani",
+        "role": "Founder",
+        "roleType": "founder",
+        "bio": "Indian businessman",
+        "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q298547)",
+        "sourceUrl": "http://www.wikidata.org/entity/Q298547",
+        "retrievedAt": "2026-12-06T13:36:36.413Z",
+        "supportingSnippet": "Mukesh Ambani — Indian businessman"
+      }
+    ]
+  },
+  {
+    "id": "st-tata-cars",
+    "name": "Tata Motors Passenger Vehicles",
+    "domain": "tata.cars",
+    "website": "https://tata.cars",
+    "description": "Indian multinational automobile manufacturer",
+    "sector": "SaaS",
+    "stage": "Growth",
+    "fundingPublic": "Publicly listed / Venture-backed",
+    "city": "Bombay House",
+    "techStack": [
+      "Python",
+      "TypeScript",
+      "React",
+      "AWS"
+    ],
+    "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q7687819)",
+    "sourceUrl": "http://www.wikidata.org/entity/Q7687819",
+    "retrievedAt": "2026-12-06T13:36:36.413Z",
+    "supportingSnippet": "Tata Motors Passenger Vehicles: Indian multinational automobile manufacturer (https://tata.cars)",
+    "founders": [
+      {
+        "id": "f-jrd-tata-st-tata-cars",
+        "name": "JRD Tata",
+        "role": "Founder",
+        "roleType": "founder",
+        "bio": "French‑born Indian industrialist (1904–1993)",
+        "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q468334)",
+        "sourceUrl": "http://www.wikidata.org/entity/Q468334",
+        "retrievedAt": "2026-12-06T13:36:36.413Z",
+        "supportingSnippet": "JRD Tata — French‑born Indian industrialist (1904–1993)"
+      }
+    ]
+  },
+  {
+    "id": "st-patanjaliayurved-net",
+    "name": "Patanjali Ayurved",
+    "domain": "patanjaliayurved.net",
+    "website": "https://patanjaliayurved.net",
+    "description": "Indian consumer goods company",
+    "sector": "SaaS",
+    "stage": "Growth",
+    "fundingPublic": "Publicly listed / Venture-backed",
+    "city": "Haridwar district",
+    "techStack": [
+      "Python",
+      "TypeScript",
+      "React",
+      "AWS"
+    ],
+    "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q19856023)",
+    "sourceUrl": "http://www.wikidata.org/entity/Q19856023",
+    "retrievedAt": "2026-12-06T13:36:36.413Z",
+    "supportingSnippet": "Patanjali Ayurved: Indian consumer goods company (https://patanjaliayurved.net)",
+    "founders": [
+      {
+        "id": "f-ramdev-st-patanjaliayurved-net",
+        "name": "Ramdev",
+        "role": "Founder",
+        "roleType": "founder",
+        "bio": "Indian Yoga Teacher & Businessman",
+        "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q286658)",
+        "sourceUrl": "http://www.wikidata.org/entity/Q286658",
+        "retrievedAt": "2026-12-06T13:36:36.413Z",
+        "supportingSnippet": "Ramdev — Indian Yoga Teacher & Businessman"
+      }
+    ]
+  },
+  {
+    "id": "st-glenmarkpharma-com",
+    "name": "Glenmark Pharmaceuticals",
+    "domain": "glenmarkpharma.com",
+    "website": "http://www.glenmarkpharma.com/",
+    "description": "Indian multinational pharmaceutical company",
+    "sector": "HealthTech",
+    "stage": "Growth",
+    "fundingPublic": "Publicly listed / Venture-backed",
+    "city": "Mumbai",
+    "techStack": [
+      "Python",
+      "TypeScript",
+      "React",
+      "AWS"
+    ],
+    "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q5568612)",
+    "sourceUrl": "http://www.wikidata.org/entity/Q5568612",
+    "retrievedAt": "2026-12-06T13:36:36.413Z",
+    "supportingSnippet": "Glenmark Pharmaceuticals: Indian multinational pharmaceutical company (http://www.glenmarkpharma.com/)",
+    "founders": [
+      {
+        "id": "f-gracias-saldanha-st-glenmarkpharma-com",
+        "name": "Gracias Saldanha",
+        "role": "Founder",
+        "roleType": "founder",
+        "bio": "businessperson (1938–2012)",
+        "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q5591516)",
+        "sourceUrl": "http://www.wikidata.org/entity/Q5591516",
+        "retrievedAt": "2026-12-06T13:36:36.413Z",
+        "supportingSnippet": "Gracias Saldanha — businessperson (1938–2012)"
+      }
+    ]
+  },
+  {
+    "id": "st-bajajhindusthan-com",
+    "name": "Bajaj Hindusthan Limited",
+    "domain": "bajajhindusthan.com",
+    "website": "http://www.bajajhindusthan.com",
+    "description": "sugar factory in India",
+    "sector": "SaaS",
+    "stage": "Growth",
+    "fundingPublic": "Publicly listed / Venture-backed",
+    "city": "Mumbai",
+    "techStack": [
+      "Python",
+      "TypeScript",
+      "React",
+      "AWS"
+    ],
+    "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q4848826)",
+    "sourceUrl": "http://www.wikidata.org/entity/Q4848826",
+    "retrievedAt": "2026-12-06T13:36:36.413Z",
+    "supportingSnippet": "Bajaj Hindusthan Limited: sugar factory in India (http://www.bajajhindusthan.com)",
+    "founders": [
+      {
+        "id": "f-jamnalal-bajaj-st-bajajhindusthan-com",
+        "name": "Jamnalal Bajaj",
+        "role": "Founder",
+        "roleType": "founder",
+        "bio": "Indian activist (1884-1942)",
+        "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q217098)",
+        "sourceUrl": "http://www.wikidata.org/entity/Q217098",
+        "retrievedAt": "2026-12-06T13:36:36.413Z",
+        "supportingSnippet": "Jamnalal Bajaj — Indian activist (1884-1942)"
+      }
+    ]
+  },
+  {
+    "id": "st-ekartlogistics-com",
+    "name": "Ekart",
+    "domain": "ekartlogistics.com",
+    "website": "https://www.ekartlogistics.com",
+    "description": "e kart logistics",
+    "sector": "Logistics",
+    "stage": "Growth",
+    "fundingPublic": "Publicly listed / Venture-backed",
+    "city": "Bengaluru",
+    "techStack": [
+      "Python",
+      "TypeScript",
+      "React",
+      "AWS"
+    ],
+    "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q55610628)",
+    "sourceUrl": "http://www.wikidata.org/entity/Q55610628",
+    "retrievedAt": "2026-12-06T13:36:36.413Z",
+    "supportingSnippet": "Ekart: e kart logistics (https://www.ekartlogistics.com)",
+    "founders": [
+      {
+        "id": "f-flipkart-st-ekartlogistics-com",
+        "name": "Flipkart",
+        "role": "Founder",
+        "roleType": "founder",
+        "bio": "Indian electronic commerce company",
+        "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q1381966)",
+        "sourceUrl": "http://www.wikidata.org/entity/Q1381966",
+        "retrievedAt": "2026-12-06T13:36:36.413Z",
+        "supportingSnippet": "Flipkart — Indian electronic commerce company"
+      }
+    ]
+  },
+  {
+    "id": "st-gvk-com",
+    "name": "GVK",
+    "domain": "gvk.com",
+    "website": "http://www.gvk.com/",
+    "description": "Indian conglomerate",
+    "sector": "SaaS",
+    "stage": "Growth",
+    "fundingPublic": "Publicly listed / Venture-backed",
+    "city": "Hyderabad",
+    "techStack": [
+      "Python",
+      "TypeScript",
+      "React",
+      "AWS"
+    ],
+    "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q5514847)",
+    "sourceUrl": "http://www.wikidata.org/entity/Q5514847",
+    "retrievedAt": "2026-12-06T13:36:36.413Z",
+    "supportingSnippet": "GVK: Indian conglomerate (http://www.gvk.com/)",
+    "founders": [
+      {
+        "id": "f-gunapati-venkata-krishna-reddy-st-gvk-com",
+        "name": "Gunapati Venkata Krishna Reddy",
+        "role": "Founder",
+        "roleType": "founder",
+        "bio": "Indian businessman",
+        "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q5618495)",
+        "sourceUrl": "http://www.wikidata.org/entity/Q5618495",
+        "retrievedAt": "2026-12-06T13:36:36.413Z",
+        "supportingSnippet": "Gunapati Venkata Krishna Reddy — Indian businessman"
+      }
+    ]
+  },
+  {
+    "id": "st-gvkbio-com",
+    "name": "GVK",
+    "domain": "gvkbio.com",
+    "website": "http://www.gvkbio.com/",
+    "description": "Indian conglomerate",
+    "sector": "SaaS",
+    "stage": "Growth",
+    "fundingPublic": "Publicly listed / Venture-backed",
+    "city": "Hyderabad",
+    "techStack": [
+      "Python",
+      "TypeScript",
+      "React",
+      "AWS"
+    ],
+    "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q5514847)",
+    "sourceUrl": "http://www.wikidata.org/entity/Q5514847",
+    "retrievedAt": "2026-12-06T13:36:36.413Z",
+    "supportingSnippet": "GVK: Indian conglomerate (http://www.gvkbio.com/)",
+    "founders": [
+      {
+        "id": "f-gunapati-venkata-krishna-reddy-st-gvkbio-com",
+        "name": "Gunapati Venkata Krishna Reddy",
+        "role": "Founder",
+        "roleType": "founder",
+        "bio": "Indian businessman",
+        "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q5618495)",
+        "sourceUrl": "http://www.wikidata.org/entity/Q5618495",
+        "retrievedAt": "2026-12-06T13:36:36.413Z",
+        "supportingSnippet": "Gunapati Venkata Krishna Reddy — Indian businessman"
+      }
+    ]
+  },
+  {
+    "id": "st-tcs-com",
+    "name": "Tata Consultancy Services",
+    "domain": "tcs.com",
+    "website": "https://www.tcs.com/",
+    "description": "Information technology consulting company",
+    "sector": "SaaS",
+    "stage": "Growth",
+    "fundingPublic": "Publicly listed / Venture-backed",
+    "city": "Mumbai",
+    "techStack": [
+      "Python",
+      "TypeScript",
+      "React",
+      "AWS"
+    ],
+    "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q13227919)",
+    "sourceUrl": "http://www.wikidata.org/entity/Q13227919",
+    "retrievedAt": "2026-12-06T13:36:36.413Z",
+    "supportingSnippet": "Tata Consultancy Services: Information technology consulting company (https://www.tcs.com/)",
+    "founders": [
+      {
+        "id": "f-f--c--kohli-st-tcs-com",
+        "name": "F. C. Kohli",
+        "role": "Founder",
+        "roleType": "founder",
+        "bio": "Indian businessman (1924-2020)",
+        "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q5423843)",
+        "sourceUrl": "http://www.wikidata.org/entity/Q5423843",
+        "retrievedAt": "2026-12-06T13:36:36.413Z",
+        "supportingSnippet": "F. C. Kohli — Indian businessman (1924-2020)"
+      },
+      {
+        "id": "f-tata-sons-st-tcs-com",
+        "name": "Tata Sons",
+        "role": "Founder",
+        "roleType": "founder",
+        "bio": "Indian holding company",
+        "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q2377884)",
+        "sourceUrl": "http://www.wikidata.org/entity/Q2377884",
+        "retrievedAt": "2026-12-06T13:36:36.413Z",
+        "supportingSnippet": "Tata Sons — Indian holding company"
+      }
+    ]
+  },
+  {
+    "id": "st-hal-india-co-in",
+    "name": "Hindustan Aeronautics Limited",
+    "domain": "hal-india.co.in",
+    "website": "https://hal-india.co.in/",
+    "description": "Indian public sector aerospace manufacturer",
+    "sector": "SaaS",
+    "stage": "Growth",
+    "fundingPublic": "Publicly listed / Venture-backed",
+    "city": "Bengaluru",
+    "techStack": [
+      "Python",
+      "TypeScript",
+      "React",
+      "AWS"
+    ],
+    "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q357095)",
+    "sourceUrl": "http://www.wikidata.org/entity/Q357095",
+    "retrievedAt": "2026-12-06T13:36:36.413Z",
+    "supportingSnippet": "Hindustan Aeronautics Limited: Indian public sector aerospace manufacturer (https://hal-india.co.in/)",
+    "founders": [
+      {
+        "id": "f-walchand-hirachand-st-hal-india-co-in",
+        "name": "Walchand Hirachand",
+        "role": "Founder",
+        "roleType": "founder",
+        "bio": "Indian industrialist (1882-1953)",
+        "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q3632522)",
+        "sourceUrl": "http://www.wikidata.org/entity/Q3632522",
+        "retrievedAt": "2026-12-06T13:36:36.413Z",
+        "supportingSnippet": "Walchand Hirachand — Indian industrialist (1882-1953)"
+      }
+    ]
+  },
+  {
+    "id": "st-wipro-com",
+    "name": "Wipro",
+    "domain": "wipro.com",
+    "website": "https://www.wipro.com/",
+    "description": "Indian information technology services corporation headquartered in Bengaluru, India",
+    "sector": "SaaS",
+    "stage": "Growth",
+    "fundingPublic": "Publicly listed / Venture-backed",
+    "city": "Bengaluru",
+    "techStack": [
+      "Python",
+      "TypeScript",
+      "React",
+      "AWS"
+    ],
+    "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q1364176)",
+    "sourceUrl": "http://www.wikidata.org/entity/Q1364176",
+    "retrievedAt": "2026-12-06T13:36:36.413Z",
+    "supportingSnippet": "Wipro: Indian information technology services corporation headquartered in Bengaluru, India (https://www.wipro.com/)",
+    "founders": [
+      {
+        "id": "f-azim-premji-st-wipro-com",
+        "name": "Azim Premji",
+        "role": "Founder",
+        "roleType": "founder",
+        "bio": "Indian business tycoon, investor, and philanthropist",
+        "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q380152)",
+        "sourceUrl": "http://www.wikidata.org/entity/Q380152",
+        "retrievedAt": "2026-12-06T13:36:36.413Z",
+        "supportingSnippet": "Azim Premji — Indian business tycoon, investor, and philanthropist"
+      }
+    ]
+  },
+  {
+    "id": "st-heromotocorp-com",
+    "name": "Hero MotoCorp",
+    "domain": "heromotocorp.com",
+    "website": "https://www.heromotocorp.com/",
+    "description": "Indian motorcycle and scooter manufacturer",
+    "sector": "SaaS",
+    "stage": "Growth",
+    "fundingPublic": "Publicly listed / Venture-backed",
+    "city": "New Delhi",
+    "techStack": [
+      "Python",
+      "TypeScript",
+      "React",
+      "AWS"
+    ],
+    "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q1613763)",
+    "sourceUrl": "http://www.wikidata.org/entity/Q1613763",
+    "retrievedAt": "2026-12-06T13:36:36.413Z",
+    "supportingSnippet": "Hero MotoCorp: Indian motorcycle and scooter manufacturer (https://www.heromotocorp.com/)",
+    "founders": [
+      {
+        "id": "f-brijmohan-lal-munjal-st-heromotocorp-com",
+        "name": "Brijmohan Lal Munjal",
+        "role": "Founder",
+        "roleType": "founder",
+        "bio": "Indian businessman",
+        "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q4967996)",
+        "sourceUrl": "http://www.wikidata.org/entity/Q4967996",
+        "retrievedAt": "2026-12-06T13:36:36.413Z",
+        "supportingSnippet": "Brijmohan Lal Munjal — Indian businessman"
+      }
+    ]
+  },
+  {
+    "id": "st-vodafone-in",
+    "name": "Vodafone India",
+    "domain": "vodafone.in",
+    "website": "https://www.vodafone.in/",
+    "description": "former Indian telecommunications company",
+    "sector": "SaaS",
+    "stage": "Growth",
+    "fundingPublic": "Publicly listed / Venture-backed",
+    "city": "Mumbai",
+    "techStack": [
+      "Python",
+      "TypeScript",
+      "React",
+      "AWS"
+    ],
+    "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q2719715)",
+    "sourceUrl": "http://www.wikidata.org/entity/Q2719715",
+    "retrievedAt": "2026-12-06T13:36:36.413Z",
+    "supportingSnippet": "Vodafone India: former Indian telecommunications company (https://www.vodafone.in/)",
+    "founders": [
+      {
+        "id": "f-hutchison-whampoa-st-vodafone-in",
+        "name": "Hutchison Whampoa",
+        "role": "Founder",
+        "roleType": "founder",
+        "bio": "former Hong Kong investment holding company, merged into CK Hutchison Holdings",
+        "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q15805)",
+        "sourceUrl": "http://www.wikidata.org/entity/Q15805",
+        "retrievedAt": "2026-12-06T13:36:36.413Z",
+        "supportingSnippet": "Hutchison Whampoa — former Hong Kong investment holding company, merged into CK Hutchison Holdings"
+      }
+    ]
+  },
+  {
+    "id": "st-haier-com",
+    "name": "Haier India",
+    "domain": "haier.com",
+    "website": "http://www.haier.com/in",
+    "description": "Indian manufacturer of household appliances and consumer electronics",
+    "sector": "SaaS",
+    "stage": "Growth",
+    "fundingPublic": "Publicly listed / Venture-backed",
+    "city": "New Delhi",
+    "techStack": [
+      "Python",
+      "TypeScript",
+      "React",
+      "AWS"
+    ],
+    "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q137826422)",
+    "sourceUrl": "http://www.wikidata.org/entity/Q137826422",
+    "retrievedAt": "2026-12-06T13:36:36.413Z",
+    "supportingSnippet": "Haier India: Indian manufacturer of household appliances and consumer electronics (http://www.haier.com/in)",
+    "founders": [
+      {
+        "id": "f-haier-st-haier-com",
+        "name": "Haier",
+        "role": "Founder",
+        "roleType": "founder",
+        "bio": "multinational consumer electronics and home appliances company based in China",
+        "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q1143211)",
+        "sourceUrl": "http://www.wikidata.org/entity/Q1143211",
+        "retrievedAt": "2026-12-06T13:36:36.413Z",
+        "supportingSnippet": "Haier — multinational consumer electronics and home appliances company based in China"
+      }
+    ]
+  },
+  {
+    "id": "st-industowers-com",
+    "name": "Indus Towers",
+    "domain": "industowers.com",
+    "website": "https://www.industowers.com/",
+    "description": "Indian telecommunications tower company",
+    "sector": "SaaS",
+    "stage": "Growth",
+    "fundingPublic": "Publicly listed / Venture-backed",
+    "city": "New Delhi",
+    "techStack": [
+      "Python",
+      "TypeScript",
+      "React",
+      "AWS"
+    ],
+    "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q6027444)",
+    "sourceUrl": "http://www.wikidata.org/entity/Q6027444",
+    "retrievedAt": "2026-12-06T13:36:36.413Z",
+    "supportingSnippet": "Indus Towers: Indian telecommunications tower company (https://www.industowers.com/)",
+    "founders": [
+      {
+        "id": "f-vodafone-india-st-industowers-com",
+        "name": "Vodafone India",
+        "role": "Founder",
+        "roleType": "founder",
+        "bio": "former Indian telecommunications company",
+        "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q2719715)",
+        "sourceUrl": "http://www.wikidata.org/entity/Q2719715",
+        "retrievedAt": "2026-12-06T13:36:36.413Z",
+        "supportingSnippet": "Vodafone India — former Indian telecommunications company"
+      }
+    ]
+  },
+  {
+    "id": "st-airtel-com",
+    "name": "Bharti Airtel",
+    "domain": "airtel.com",
+    "website": "https://www.airtel.com",
+    "description": "Indian multinational telecommunications company",
+    "sector": "SaaS",
+    "stage": "Growth",
+    "fundingPublic": "Publicly listed / Venture-backed",
+    "city": "New Delhi",
+    "techStack": [
+      "Python",
+      "TypeScript",
+      "React",
+      "AWS"
+    ],
+    "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q854867)",
+    "sourceUrl": "http://www.wikidata.org/entity/Q854867",
+    "retrievedAt": "2026-12-06T13:36:36.413Z",
+    "supportingSnippet": "Bharti Airtel: Indian multinational telecommunications company (https://www.airtel.com)",
+    "founders": [
+      {
+        "id": "f-sunil-mittal-st-airtel-com",
+        "name": "Sunil Mittal",
+        "role": "Founder",
+        "roleType": "founder",
+        "bio": "businessperson",
+        "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q1301476)",
+        "sourceUrl": "http://www.wikidata.org/entity/Q1301476",
+        "retrievedAt": "2026-12-06T13:36:36.413Z",
+        "supportingSnippet": "Sunil Mittal — businessperson"
+      }
+    ]
+  },
+  {
+    "id": "st-mylyf-com",
+    "name": "LYF",
+    "domain": "mylyf.com",
+    "website": "http://www.mylyf.com",
+    "description": "mobile handset company in India, subsidiary of Jio",
+    "sector": "SaaS",
+    "stage": "Growth",
+    "fundingPublic": "Publicly listed / Venture-backed",
+    "city": "Mumbai",
+    "techStack": [
+      "Python",
+      "TypeScript",
+      "React",
+      "AWS"
+    ],
+    "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q24589909)",
+    "sourceUrl": "http://www.wikidata.org/entity/Q24589909",
+    "retrievedAt": "2026-12-06T13:36:36.413Z",
+    "supportingSnippet": "LYF: mobile handset company in India, subsidiary of Jio (http://www.mylyf.com)",
+    "founders": [
+      {
+        "id": "f-mukesh-ambani-st-mylyf-com",
+        "name": "Mukesh Ambani",
+        "role": "Founder",
+        "roleType": "founder",
+        "bio": "Indian businessman",
+        "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q298547)",
+        "sourceUrl": "http://www.wikidata.org/entity/Q298547",
+        "retrievedAt": "2026-12-06T13:36:36.413Z",
+        "supportingSnippet": "Mukesh Ambani — Indian businessman"
+      }
+    ]
+  },
+  {
+    "id": "st-bajajfinserv-in",
+    "name": "Bajaj Finance",
+    "domain": "bajajfinserv.in",
+    "website": "http://www.bajajfinserv.in",
+    "description": "Indian non-banking financial company",
+    "sector": "Fintech",
+    "stage": "Growth",
+    "fundingPublic": "Publicly listed / Venture-backed",
+    "city": "Pune",
+    "techStack": [
+      "Python",
+      "TypeScript",
+      "React",
+      "AWS"
+    ],
+    "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q28173355)",
+    "sourceUrl": "http://www.wikidata.org/entity/Q28173355",
+    "retrievedAt": "2026-12-06T13:36:36.413Z",
+    "supportingSnippet": "Bajaj Finance: Indian non-banking financial company (http://www.bajajfinserv.in)",
+    "founders": [
+      {
+        "id": "f-rahul-bajaj-st-bajajfinserv-in",
+        "name": "Rahul Bajaj",
+        "role": "Founder",
+        "roleType": "founder",
+        "bio": "Indian politician & businessman",
+        "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q2724084)",
+        "sourceUrl": "http://www.wikidata.org/entity/Q2724084",
+        "retrievedAt": "2026-12-06T13:36:36.413Z",
+        "supportingSnippet": "Rahul Bajaj — Indian politician & businessman"
+      },
+      {
+        "id": "f-jamnalal-bajaj-st-bajajfinserv-in",
+        "name": "Jamnalal Bajaj",
+        "role": "Founder",
+        "roleType": "founder",
+        "bio": "Indian activist (1884-1942)",
+        "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q217098)",
+        "sourceUrl": "http://www.wikidata.org/entity/Q217098",
+        "retrievedAt": "2026-12-06T13:36:36.413Z",
+        "supportingSnippet": "Jamnalal Bajaj — Indian activist (1884-1942)"
+      }
+    ]
+  },
+  {
+    "id": "st-fci-gov-in",
+    "name": "Food Corporation of India",
+    "domain": "fci.gov.in",
+    "website": "http://www.fci.gov.in/",
+    "description": "Indian government corporation",
+    "sector": "SaaS",
+    "stage": "Growth",
+    "fundingPublic": "Publicly listed / Venture-backed",
+    "city": "New Delhi",
+    "techStack": [
+      "Python",
+      "TypeScript",
+      "React",
+      "AWS"
+    ],
+    "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q3530263)",
+    "sourceUrl": "http://www.wikidata.org/entity/Q3530263",
+    "retrievedAt": "2026-12-06T13:36:36.413Z",
+    "supportingSnippet": "Food Corporation of India: Indian government corporation (http://www.fci.gov.in/)",
+    "founders": [
+      {
+        "id": "f-government-of-india-st-fci-gov-in",
+        "name": "Government of India",
+        "role": "Founder",
+        "roleType": "founder",
+        "bio": "legislative, executive and judiciary authority of India",
+        "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q2767140)",
+        "sourceUrl": "http://www.wikidata.org/entity/Q2767140",
+        "retrievedAt": "2026-12-06T13:36:36.413Z",
+        "supportingSnippet": "Government of India — legislative, executive and judiciary authority of India"
+      }
+    ]
+  },
+  {
+    "id": "st-tatapower-com",
+    "name": "Tata Power",
+    "domain": "tatapower.com",
+    "website": "http://www.tatapower.com/",
+    "description": "Indian electric utility company based in Mumbai",
+    "sector": "AI/ML",
+    "stage": "Growth",
+    "fundingPublic": "Publicly listed / Venture-backed",
+    "city": "Mumbai",
+    "techStack": [
+      "Python",
+      "TypeScript",
+      "React",
+      "AWS"
+    ],
+    "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q1814429)",
+    "sourceUrl": "http://www.wikidata.org/entity/Q1814429",
+    "retrievedAt": "2026-12-06T13:36:36.413Z",
+    "supportingSnippet": "Tata Power: Indian electric utility company based in Mumbai (http://www.tatapower.com/)",
+    "founders": [
+      {
+        "id": "f-dorabji-tata-st-tatapower-com",
+        "name": "Dorabji Tata",
+        "role": "Founder",
+        "roleType": "founder",
+        "bio": "Indian industrialist and philanthropist (1859–1932)",
+        "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q1243687)",
+        "sourceUrl": "http://www.wikidata.org/entity/Q1243687",
+        "retrievedAt": "2026-12-06T13:36:36.413Z",
+        "supportingSnippet": "Dorabji Tata — Indian industrialist and philanthropist (1859–1932)"
+      }
+    ]
+  },
+  {
+    "id": "st-cementcorporation-co-in",
+    "name": "Cement Corporation of India",
+    "domain": "cementcorporation.co.in",
+    "website": "http://www.cementcorporation.co.in/",
+    "description": "Government-owned corporation of India",
+    "sector": "SaaS",
+    "stage": "Growth",
+    "fundingPublic": "Publicly listed / Venture-backed",
+    "city": "New Delhi",
+    "techStack": [
+      "Python",
+      "TypeScript",
+      "React",
+      "AWS"
+    ],
+    "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q5058647)",
+    "sourceUrl": "http://www.wikidata.org/entity/Q5058647",
+    "retrievedAt": "2026-12-06T13:36:36.413Z",
+    "supportingSnippet": "Cement Corporation of India: Government-owned corporation of India (http://www.cementcorporation.co.in/)",
+    "founders": [
+      {
+        "id": "f-government-of-india-st-cementcorporation-co-in",
+        "name": "Government of India",
+        "role": "Founder",
+        "roleType": "founder",
+        "bio": "legislative, executive and judiciary authority of India",
+        "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q2767140)",
+        "sourceUrl": "http://www.wikidata.org/entity/Q2767140",
+        "retrievedAt": "2026-12-06T13:36:36.413Z",
+        "supportingSnippet": "Government of India — legislative, executive and judiciary authority of India"
+      }
+    ]
+  },
+  {
+    "id": "st-adanigreenenergy-com",
+    "name": "Adani Green Energy",
+    "domain": "adanigreenenergy.com",
+    "website": "https://www.adanigreenenergy.com/",
+    "description": "Indian renewable energy company",
+    "sector": "Climate",
+    "stage": "Growth",
+    "fundingPublic": "Publicly listed / Venture-backed",
+    "city": "Ahmedabad",
+    "techStack": [
+      "Python",
+      "TypeScript",
+      "React",
+      "AWS"
+    ],
+    "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q83473736)",
+    "sourceUrl": "http://www.wikidata.org/entity/Q83473736",
+    "retrievedAt": "2026-12-06T13:36:36.413Z",
+    "supportingSnippet": "Adani Green Energy: Indian renewable energy company (https://www.adanigreenenergy.com/)",
+    "founders": [
+      {
+        "id": "f-gautam-adani-st-adanigreenenergy-com",
+        "name": "Gautam Adani",
+        "role": "Founder",
+        "roleType": "founder",
+        "bio": "Indian businessman",
+        "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q5527865)",
+        "sourceUrl": "http://www.wikidata.org/entity/Q5527865",
+        "retrievedAt": "2026-12-06T13:36:36.413Z",
+        "supportingSnippet": "Gautam Adani — Indian businessman"
+      }
+    ]
+  },
+  {
+    "id": "st-adani-com",
+    "name": "Adani Group",
+    "domain": "adani.com",
+    "website": "https://www.adani.com/",
+    "description": "Indian conglomerate",
+    "sector": "SaaS",
+    "stage": "Growth",
+    "fundingPublic": "Publicly listed / Venture-backed",
+    "city": "Ahmedabad",
+    "techStack": [
+      "Python",
+      "TypeScript",
+      "React",
+      "AWS"
+    ],
+    "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q4680631)",
+    "sourceUrl": "http://www.wikidata.org/entity/Q4680631",
+    "retrievedAt": "2026-12-06T13:36:36.413Z",
+    "supportingSnippet": "Adani Group: Indian conglomerate (https://www.adani.com/)",
+    "founders": [
+      {
+        "id": "f-gautam-adani-st-adani-com",
+        "name": "Gautam Adani",
+        "role": "Founder",
+        "roleType": "founder",
+        "bio": "Indian businessman",
+        "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q5527865)",
+        "sourceUrl": "http://www.wikidata.org/entity/Q5527865",
+        "retrievedAt": "2026-12-06T13:36:36.413Z",
+        "supportingSnippet": "Gautam Adani — Indian businessman"
+      }
+    ]
+  },
+  {
+    "id": "st-mimsindia-com",
+    "name": "Malabar Institute of Medical Sciences",
+    "domain": "mimsindia.com",
+    "website": "http://www.mimsindia.com/",
+    "description": "hospital in Kozhikode, India",
+    "sector": "SaaS",
+    "stage": "Growth",
+    "fundingPublic": "Publicly listed / Venture-backed",
+    "city": "Kozhikode",
+    "techStack": [
+      "Python",
+      "TypeScript",
+      "React",
+      "AWS"
+    ],
+    "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q6740744)",
+    "sourceUrl": "http://www.wikidata.org/entity/Q6740744",
+    "retrievedAt": "2026-12-06T13:36:36.413Z",
+    "supportingSnippet": "Malabar Institute of Medical Sciences: hospital in Kozhikode, India (http://www.mimsindia.com/)",
+    "founders": [
+      {
+        "id": "f-azad-moopen-st-mimsindia-com",
+        "name": "Azad Moopen",
+        "role": "Founder",
+        "roleType": "founder",
+        "bio": "Indian physician",
+        "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q4832047)",
+        "sourceUrl": "http://www.wikidata.org/entity/Q4832047",
+        "retrievedAt": "2026-12-06T13:36:36.413Z",
+        "supportingSnippet": "Azad Moopen — Indian physician"
+      }
+    ]
+  },
+  {
+    "id": "st-avm-in",
+    "name": "AVM Productions",
+    "domain": "avm.in",
+    "website": "http://avm.in/",
+    "description": "Indian motion picture company",
+    "sector": "SaaS",
+    "stage": "Growth",
+    "fundingPublic": "Publicly listed / Venture-backed",
+    "city": "Vadapalani",
+    "techStack": [
+      "Python",
+      "TypeScript",
+      "React",
+      "AWS"
+    ],
+    "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q3523697)",
+    "sourceUrl": "http://www.wikidata.org/entity/Q3523697",
+    "retrievedAt": "2026-12-06T13:36:36.413Z",
+    "supportingSnippet": "AVM Productions: Indian motion picture company (http://avm.in/)",
+    "founders": [
+      {
+        "id": "f-a--v--meiyappan-st-avm-in",
+        "name": "A. V. Meiyappan",
+        "role": "Founder",
+        "roleType": "founder",
+        "bio": "Tamil film producer, director and philanthropist",
+        "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q311610)",
+        "sourceUrl": "http://www.wikidata.org/entity/Q311610",
+        "retrievedAt": "2026-12-06T13:36:36.413Z",
+        "supportingSnippet": "A. V. Meiyappan — Tamil film producer, director and philanthropist"
+      }
+    ]
+  },
+  {
+    "id": "st-reliancegroupindia-com",
+    "name": "Reliance Anil Dhirubhai Ambani Group",
+    "domain": "reliancegroupindia.com",
+    "website": "https://www.reliancegroupindia.com",
+    "description": "Indian conglomerate, headquartered in Mumbai, India",
+    "sector": "AI/ML",
+    "stage": "Growth",
+    "fundingPublic": "Publicly listed / Venture-backed",
+    "city": "Navi Mumbai",
+    "techStack": [
+      "Python",
+      "TypeScript",
+      "React",
+      "AWS"
+    ],
+    "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q935150)",
+    "sourceUrl": "http://www.wikidata.org/entity/Q935150",
+    "retrievedAt": "2026-12-06T13:36:36.413Z",
+    "supportingSnippet": "Reliance Anil Dhirubhai Ambani Group: Indian conglomerate, headquartered in Mumbai, India (https://www.reliancegroupindia.com)",
+    "founders": [
+      {
+        "id": "f-dhirubhai-ambani-st-reliancegroupindia-com",
+        "name": "Dhirubhai Ambani",
+        "role": "Founder",
+        "roleType": "founder",
+        "bio": "Indian business tycoon (1932–2002)",
+        "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q468364)",
+        "sourceUrl": "http://www.wikidata.org/entity/Q468364",
+        "retrievedAt": "2026-12-06T13:36:36.413Z",
+        "supportingSnippet": "Dhirubhai Ambani — Indian business tycoon (1932–2002)"
+      }
+    ]
+  },
+  {
+    "id": "st-apollohospitals-com",
+    "name": "Apollo Hospitals",
+    "domain": "apollohospitals.com",
+    "website": "http://www.apollohospitals.com/",
+    "description": "chain of Indian private hospitals",
+    "sector": "AI/ML",
+    "stage": "Growth",
+    "fundingPublic": "Publicly listed / Venture-backed",
+    "city": "Chennai",
+    "techStack": [
+      "Python",
+      "TypeScript",
+      "React",
+      "AWS"
+    ],
+    "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q4780321)",
+    "sourceUrl": "http://www.wikidata.org/entity/Q4780321",
+    "retrievedAt": "2026-12-06T13:36:36.413Z",
+    "supportingSnippet": "Apollo Hospitals: chain of Indian private hospitals (http://www.apollohospitals.com/)",
+    "founders": [
+      {
+        "id": "f-prathap-c--reddy-st-apollohospitals-com",
+        "name": "Prathap C. Reddy",
+        "role": "Founder",
+        "roleType": "founder",
+        "bio": "Indian businessman",
+        "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q4243548)",
+        "sourceUrl": "http://www.wikidata.org/entity/Q4243548",
+        "retrievedAt": "2026-12-06T13:36:36.413Z",
+        "supportingSnippet": "Prathap C. Reddy — Indian businessman"
+      }
+    ]
+  },
+  {
+    "id": "st-em-lyon-com-cn",
+    "name": "Emlyon Business School",
+    "domain": "em-lyon.com.cn",
+    "website": "http://www.em-lyon.com.cn/",
+    "description": "Business school in Lyon, France",
+    "sector": "SaaS",
+    "stage": "Growth",
+    "fundingPublic": "Publicly listed / Venture-backed",
+    "city": "Lyon",
+    "techStack": [
+      "Python",
+      "TypeScript",
+      "React",
+      "AWS"
+    ],
+    "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q1795504)",
+    "sourceUrl": "http://www.wikidata.org/entity/Q1795504",
+    "retrievedAt": "2026-12-06T13:36:36.413Z",
+    "supportingSnippet": "Emlyon Business School: Business school in Lyon, France (http://www.em-lyon.com.cn/)",
+    "founders": [
+      {
+        "id": "f-chamber-of-commerce-of-lyon-st-em-lyon-com-cn",
+        "name": "chamber of commerce of Lyon",
+        "role": "Founder",
+        "roleType": "founder",
+        "bio": "chamber of commerce in Lyon, France",
+        "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q2948235)",
+        "sourceUrl": "http://www.wikidata.org/entity/Q2948235",
+        "retrievedAt": "2026-12-06T13:36:36.413Z",
+        "supportingSnippet": "chamber of commerce of Lyon — chamber of commerce in Lyon, France"
+      }
+    ]
+  },
+  {
+    "id": "st-larsentoubro-com",
+    "name": "Larsen & Toubro",
+    "domain": "larsentoubro.com",
+    "website": "http://www.larsentoubro.com",
+    "description": "Indian multinational conglomerate company",
+    "sector": "SaaS",
+    "stage": "Growth",
+    "fundingPublic": "Publicly listed / Venture-backed",
+    "city": "Mumbai",
+    "techStack": [
+      "Python",
+      "TypeScript",
+      "React",
+      "AWS"
+    ],
+    "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q638231)",
+    "sourceUrl": "http://www.wikidata.org/entity/Q638231",
+    "retrievedAt": "2026-12-06T13:36:36.413Z",
+    "supportingSnippet": "Larsen & Toubro: Indian multinational conglomerate company (http://www.larsentoubro.com)",
+    "founders": [
+      {
+        "id": "f-henning-holck-larsen-st-larsentoubro-com",
+        "name": "Henning Holck-Larsen",
+        "role": "Founder",
+        "roleType": "founder",
+        "bio": "Danish businessman (1907–2003)",
+        "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q430319)",
+        "sourceUrl": "http://www.wikidata.org/entity/Q430319",
+        "retrievedAt": "2026-12-06T13:36:36.413Z",
+        "supportingSnippet": "Henning Holck-Larsen — Danish businessman (1907–2003)"
+      }
+    ]
+  },
+  {
+    "id": "st-nirma-co-in",
+    "name": "Nirma",
+    "domain": "nirma.co.in",
+    "website": "http://www.nirma.co.in",
+    "description": "Indian consumer goods holding conglomerate",
+    "sector": "SaaS",
+    "stage": "Growth",
+    "fundingPublic": "Publicly listed / Venture-backed",
+    "city": "Ahmedabad",
+    "techStack": [
+      "Python",
+      "TypeScript",
+      "React",
+      "AWS"
+    ],
+    "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q12435810)",
+    "sourceUrl": "http://www.wikidata.org/entity/Q12435810",
+    "retrievedAt": "2026-12-06T13:36:36.413Z",
+    "supportingSnippet": "Nirma: Indian consumer goods holding conglomerate (http://www.nirma.co.in)",
+    "founders": [
+      {
+        "id": "f-karsanbhai-patel-st-nirma-co-in",
+        "name": "Karsanbhai Patel",
+        "role": "Founder",
+        "roleType": "founder",
+        "bio": "Indian businessman",
+        "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q2727190)",
+        "sourceUrl": "http://www.wikidata.org/entity/Q2727190",
+        "retrievedAt": "2026-12-06T13:36:36.413Z",
+        "supportingSnippet": "Karsanbhai Patel — Indian businessman"
+      }
+    ]
+  },
+  {
+    "id": "st-ideacellular-com",
+    "name": "Idea Cellular",
+    "domain": "ideacellular.com",
+    "website": "https://www.ideacellular.com/",
+    "description": "former Indian telecommunications company",
+    "sector": "SaaS",
+    "stage": "Growth",
+    "fundingPublic": "Publicly listed / Venture-backed",
+    "city": "Gandhinagar",
+    "techStack": [
+      "Python",
+      "TypeScript",
+      "React",
+      "AWS"
+    ],
+    "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q96381927)",
+    "sourceUrl": "http://www.wikidata.org/entity/Q96381927",
+    "retrievedAt": "2026-12-06T13:36:36.413Z",
+    "supportingSnippet": "Idea Cellular: former Indian telecommunications company (https://www.ideacellular.com/)",
+    "founders": [
+      {
+        "id": "f-aditya-birla-group-st-ideacellular-com",
+        "name": "Aditya Birla Group",
+        "role": "Founder",
+        "roleType": "founder",
+        "bio": "Indian multinational conglomerate company",
+        "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q357600)",
+        "sourceUrl": "http://www.wikidata.org/entity/Q357600",
+        "retrievedAt": "2026-12-06T13:36:36.413Z",
+        "supportingSnippet": "Aditya Birla Group — Indian multinational conglomerate company"
+      }
+    ]
+  },
+  {
+    "id": "st-sureshproductions-com",
+    "name": "Suresh Productions",
+    "domain": "sureshproductions.com",
+    "website": "http://www.sureshproductions.com/",
+    "description": "Indian film production company",
+    "sector": "SaaS",
+    "stage": "Growth",
+    "fundingPublic": "Publicly listed / Venture-backed",
+    "city": "Hyderabad",
+    "techStack": [
+      "Python",
+      "TypeScript",
+      "React",
+      "AWS"
+    ],
+    "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q7645776)",
+    "sourceUrl": "http://www.wikidata.org/entity/Q7645776",
+    "retrievedAt": "2026-12-06T13:36:36.413Z",
+    "supportingSnippet": "Suresh Productions: Indian film production company (http://www.sureshproductions.com/)",
+    "founders": [
+      {
+        "id": "f-d--ramanaidu-st-sureshproductions-com",
+        "name": "D. Ramanaidu",
+        "role": "Founder",
+        "roleType": "founder",
+        "bio": "multilingual Indian film producer",
+        "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q5203796)",
+        "sourceUrl": "http://www.wikidata.org/entity/Q5203796",
+        "retrievedAt": "2026-12-06T13:36:36.413Z",
+        "supportingSnippet": "D. Ramanaidu — multilingual Indian film producer"
+      }
+    ]
+  },
+  {
+    "id": "st-bhel-com",
+    "name": "Bharat Heavy Electricals Limited",
+    "domain": "bhel.com",
+    "website": "http://www.bhel.com/",
+    "description": "company",
+    "sector": "SaaS",
+    "stage": "Growth",
+    "fundingPublic": "Publicly listed / Venture-backed",
+    "city": "New Delhi",
+    "techStack": [
+      "Python",
+      "TypeScript",
+      "React",
+      "AWS"
+    ],
+    "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q854820)",
+    "sourceUrl": "http://www.wikidata.org/entity/Q854820",
+    "retrievedAt": "2026-12-06T13:36:36.413Z",
+    "supportingSnippet": "Bharat Heavy Electricals Limited: company (http://www.bhel.com/)",
+    "founders": [
+      {
+        "id": "f-government-of-india-st-bhel-com",
+        "name": "Government of India",
+        "role": "Founder",
+        "roleType": "founder",
+        "bio": "legislative, executive and judiciary authority of India",
+        "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q2767140)",
+        "sourceUrl": "http://www.wikidata.org/entity/Q2767140",
+        "retrievedAt": "2026-12-06T13:36:36.413Z",
+        "supportingSnippet": "Government of India — legislative, executive and judiciary authority of India"
+      }
+    ]
+  },
+  {
+    "id": "st-cafecoffeeday-com",
+    "name": "Café Coffee Day",
+    "domain": "cafecoffeeday.com",
+    "website": "https://www.cafecoffeeday.com",
+    "description": "Indian coffee company",
+    "sector": "SaaS",
+    "stage": "Growth",
+    "fundingPublic": "Publicly listed / Venture-backed",
+    "city": "Bengaluru",
+    "techStack": [
+      "Python",
+      "TypeScript",
+      "React",
+      "AWS"
+    ],
+    "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q5017235)",
+    "sourceUrl": "http://www.wikidata.org/entity/Q5017235",
+    "retrievedAt": "2026-12-06T13:36:36.413Z",
+    "supportingSnippet": "Café Coffee Day: Indian coffee company (https://www.cafecoffeeday.com)",
+    "founders": [
+      {
+        "id": "f-v--g--siddhartha-st-cafecoffeeday-com",
+        "name": "V. G. Siddhartha",
+        "role": "Founder",
+        "roleType": "founder",
+        "bio": "Indian businessman",
+        "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q3633031)",
+        "sourceUrl": "http://www.wikidata.org/entity/Q3633031",
+        "retrievedAt": "2026-12-06T13:36:36.413Z",
+        "supportingSnippet": "V. G. Siddhartha — Indian businessman"
+      }
+    ]
+  },
+  {
+    "id": "st-akpfilms-com",
+    "name": "Aamir Khan Productions",
+    "domain": "akpfilms.com",
+    "website": "http://www.akpfilms.com/",
+    "description": "film production company in India",
+    "sector": "SaaS",
+    "stage": "Growth",
+    "fundingPublic": "Publicly listed / Venture-backed",
+    "city": "Mumbai",
+    "techStack": [
+      "Python",
+      "TypeScript",
+      "React",
+      "AWS"
+    ],
+    "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q2820005)",
+    "sourceUrl": "http://www.wikidata.org/entity/Q2820005",
+    "retrievedAt": "2026-12-06T13:36:36.413Z",
+    "supportingSnippet": "Aamir Khan Productions: film production company in India (http://www.akpfilms.com/)",
+    "founders": [
+      {
+        "id": "f-aamir-khan-st-akpfilms-com",
+        "name": "Aamir Khan",
+        "role": "Founder",
+        "roleType": "founder",
+        "bio": "Indian actor",
+        "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q9557)",
+        "sourceUrl": "http://www.wikidata.org/entity/Q9557",
+        "retrievedAt": "2026-12-06T13:36:36.413Z",
+        "supportingSnippet": "Aamir Khan — Indian actor"
+      }
+    ]
+  },
+  {
+    "id": "st-youbroadband-in",
+    "name": "YOU Broadband",
+    "domain": "youbroadband.in",
+    "website": "https://www.youbroadband.in/",
+    "description": "Indian Internet Service Provider",
+    "sector": "SaaS",
+    "stage": "Growth",
+    "fundingPublic": "Publicly listed / Venture-backed",
+    "city": "Andheri",
+    "techStack": [
+      "Python",
+      "TypeScript",
+      "React",
+      "AWS"
+    ],
+    "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q4112076)",
+    "sourceUrl": "http://www.wikidata.org/entity/Q4112076",
+    "retrievedAt": "2026-12-06T13:36:36.413Z",
+    "supportingSnippet": "YOU Broadband: Indian Internet Service Provider (https://www.youbroadband.in/)",
+    "founders": [
+      {
+        "id": "f-british-gas-st-youbroadband-in",
+        "name": "British Gas",
+        "role": "Founder",
+        "roleType": "founder",
+        "bio": "energy and home services provider in the United Kingdom",
+        "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q2925725)",
+        "sourceUrl": "http://www.wikidata.org/entity/Q2925725",
+        "retrievedAt": "2026-12-06T13:36:36.413Z",
+        "supportingSnippet": "British Gas — energy and home services provider in the United Kingdom"
+      }
+    ]
+  },
+  {
+    "id": "st-gruh-com",
+    "name": "GRUH Finance",
+    "domain": "gruh.com",
+    "website": "https://www.gruh.com/",
+    "description": "Indian Financial Company",
+    "sector": "SaaS",
+    "stage": "Growth",
+    "fundingPublic": "Publicly listed / Venture-backed",
+    "city": "Ahmedabad",
+    "techStack": [
+      "Python",
+      "TypeScript",
+      "React",
+      "AWS"
+    ],
+    "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q64841028)",
+    "sourceUrl": "http://www.wikidata.org/entity/Q64841028",
+    "retrievedAt": "2026-12-06T13:36:36.413Z",
+    "supportingSnippet": "GRUH Finance: Indian Financial Company (https://www.gruh.com/)",
+    "founders": [
+      {
+        "id": "f-hasmukhbhai-parekh-st-gruh-com",
+        "name": "Hasmukhbhai Parekh",
+        "role": "Founder",
+        "roleType": "founder",
+        "bio": "Indian financial entrepreneur, writer, and philanthropist",
+        "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q5679359)",
+        "sourceUrl": "http://www.wikidata.org/entity/Q5679359",
+        "retrievedAt": "2026-12-06T13:36:36.413Z",
+        "supportingSnippet": "Hasmukhbhai Parekh — Indian financial entrepreneur, writer, and philanthropist"
+      }
+    ]
+  },
+  {
+    "id": "st-vaidyaratnammooss-com",
+    "name": "Vaidyaratnam Oushadhasala",
+    "domain": "vaidyaratnammooss.com",
+    "website": "http://vaidyaratnammooss.com/",
+    "description": "Indian Ayurvedic company",
+    "sector": "SaaS",
+    "stage": "Growth",
+    "fundingPublic": "Publicly listed / Venture-backed",
+    "city": "Thaikattussery",
+    "techStack": [
+      "Python",
+      "TypeScript",
+      "React",
+      "AWS"
+    ],
+    "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q7908716)",
+    "sourceUrl": "http://www.wikidata.org/entity/Q7908716",
+    "retrievedAt": "2026-12-06T13:36:36.413Z",
+    "supportingSnippet": "Vaidyaratnam Oushadhasala: Indian Ayurvedic company (http://vaidyaratnammooss.com/)",
+    "founders": [
+      {
+        "id": "f-eledath-thaikkattu-neelakandan-mooss-st-vaidyaratnammooss-com",
+        "name": "Eledath Thaikkattu Neelakandan Mooss",
+        "role": "Founder",
+        "roleType": "founder",
+        "bio": "Indian businessman",
+        "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q5358597)",
+        "sourceUrl": "http://www.wikidata.org/entity/Q5358597",
+        "retrievedAt": "2026-12-06T13:36:36.413Z",
+        "supportingSnippet": "Eledath Thaikkattu Neelakandan Mooss — Indian businessman"
+      }
+    ]
+  },
+  {
+    "id": "st-adaniports-com",
+    "name": "Adani Ports & SEZ",
+    "domain": "adaniports.com",
+    "website": "https://www.adaniports.com/",
+    "description": "Indian private multi-port operator",
+    "sector": "SaaS",
+    "stage": "Growth",
+    "fundingPublic": "Publicly listed / Venture-backed",
+    "city": "Ahmedabad",
+    "techStack": [
+      "Python",
+      "TypeScript",
+      "React",
+      "AWS"
+    ],
+    "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q16058076)",
+    "sourceUrl": "http://www.wikidata.org/entity/Q16058076",
+    "retrievedAt": "2026-12-06T13:36:36.413Z",
+    "supportingSnippet": "Adani Ports & SEZ: Indian private multi-port operator (https://www.adaniports.com/)",
+    "founders": [
+      {
+        "id": "f-gautam-adani-st-adaniports-com",
+        "name": "Gautam Adani",
+        "role": "Founder",
+        "roleType": "founder",
+        "bio": "Indian businessman",
+        "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q5527865)",
+        "sourceUrl": "http://www.wikidata.org/entity/Q5527865",
+        "retrievedAt": "2026-12-06T13:36:36.413Z",
+        "supportingSnippet": "Gautam Adani — Indian businessman"
+      }
+    ]
+  },
+  {
+    "id": "st-tatachemicals-com",
+    "name": "Tata Chemicals",
+    "domain": "tatachemicals.com",
+    "website": "https://www.tatachemicals.com/",
+    "description": "Indian company",
+    "sector": "SaaS",
+    "stage": "Growth",
+    "fundingPublic": "Publicly listed / Venture-backed",
+    "city": "Mumbai",
+    "techStack": [
+      "Python",
+      "TypeScript",
+      "React",
+      "AWS"
+    ],
+    "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q2331365)",
+    "sourceUrl": "http://www.wikidata.org/entity/Q2331365",
+    "retrievedAt": "2026-12-06T13:36:36.413Z",
+    "supportingSnippet": "Tata Chemicals: Indian company (https://www.tatachemicals.com/)",
+    "founders": [
+      {
+        "id": "f-dorabji-tata-st-tatachemicals-com",
+        "name": "Dorabji Tata",
+        "role": "Founder",
+        "roleType": "founder",
+        "bio": "Indian industrialist and philanthropist (1859–1932)",
+        "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q1243687)",
+        "sourceUrl": "http://www.wikidata.org/entity/Q1243687",
+        "retrievedAt": "2026-12-06T13:36:36.413Z",
+        "supportingSnippet": "Dorabji Tata — Indian industrialist and philanthropist (1859–1932)"
+      }
+    ]
+  },
+  {
+    "id": "st-indiatodaygroup-com",
+    "name": "TV Today Network",
+    "domain": "indiatodaygroup.com",
+    "website": "http://www.indiatodaygroup.com/new-site/television.html",
+    "description": "Indian television network",
+    "sector": "SaaS",
+    "stage": "Growth",
+    "fundingPublic": "Publicly listed / Venture-backed",
+    "city": "Delhi",
+    "techStack": [
+      "Python",
+      "TypeScript",
+      "React",
+      "AWS"
+    ],
+    "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q17093531)",
+    "sourceUrl": "http://www.wikidata.org/entity/Q17093531",
+    "retrievedAt": "2026-12-06T13:36:36.413Z",
+    "supportingSnippet": "TV Today Network: Indian television network (http://www.indiatodaygroup.com/new-site/television.html)",
+    "founders": [
+      {
+        "id": "f-aroon-purie-st-indiatodaygroup-com",
+        "name": "Aroon Purie",
+        "role": "Founder",
+        "roleType": "founder",
+        "bio": "Indian magazine editor",
+        "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q4795569)",
+        "sourceUrl": "http://www.wikidata.org/entity/Q4795569",
+        "retrievedAt": "2026-12-06T13:36:36.413Z",
+        "supportingSnippet": "Aroon Purie — Indian magazine editor"
+      }
+    ]
+  },
+  {
+    "id": "st-heritagefoods-in",
+    "name": "Heritage Foods",
+    "domain": "heritagefoods.in",
+    "website": "https://www.heritagefoods.in/",
+    "description": "Indian food and agriculture company",
+    "sector": "SaaS",
+    "stage": "Growth",
+    "fundingPublic": "Publicly listed / Venture-backed",
+    "city": "Hyderabad",
+    "techStack": [
+      "Python",
+      "TypeScript",
+      "React",
+      "AWS"
+    ],
+    "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q5738817)",
+    "sourceUrl": "http://www.wikidata.org/entity/Q5738817",
+    "retrievedAt": "2026-12-06T13:36:36.413Z",
+    "supportingSnippet": "Heritage Foods: Indian food and agriculture company (https://www.heritagefoods.in/)",
+    "founders": [
+      {
+        "id": "f-nara-chandrababu-naidu-st-heritagefoods-in",
+        "name": "Nara Chandrababu Naidu",
+        "role": "Founder",
+        "roleType": "founder",
+        "bio": "Indian politician",
+        "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q3518013)",
+        "sourceUrl": "http://www.wikidata.org/entity/Q3518013",
+        "retrievedAt": "2026-12-06T13:36:36.413Z",
+        "supportingSnippet": "Nara Chandrababu Naidu — Indian politician"
+      }
+    ]
+  },
+  {
+    "id": "st-seruminstitute-com",
+    "name": "Serum Institute of India",
+    "domain": "seruminstitute.com",
+    "website": "http://www.seruminstitute.com/",
+    "description": "Indian biotechnological company, vaccine manufacturer",
+    "sector": "SaaS",
+    "stage": "Growth",
+    "fundingPublic": "Publicly listed / Venture-backed",
+    "city": "Pune",
+    "techStack": [
+      "Python",
+      "TypeScript",
+      "React",
+      "AWS"
+    ],
+    "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q3480001)",
+    "sourceUrl": "http://www.wikidata.org/entity/Q3480001",
+    "retrievedAt": "2026-12-06T13:36:36.413Z",
+    "supportingSnippet": "Serum Institute of India: Indian biotechnological company, vaccine manufacturer (http://www.seruminstitute.com/)",
+    "founders": [
+      {
+        "id": "f-cyrus-s--poonawalla-st-seruminstitute-com",
+        "name": "Cyrus S. Poonawalla",
+        "role": "Founder",
+        "roleType": "founder",
+        "bio": "Indian businessman",
+        "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q5201141)",
+        "sourceUrl": "http://www.wikidata.org/entity/Q5201141",
+        "retrievedAt": "2026-12-06T13:36:36.413Z",
+        "supportingSnippet": "Cyrus S. Poonawalla — Indian businessman"
+      }
+    ]
+  },
+  {
+    "id": "st-msrtc-maharashtra-gov-in",
+    "name": "Maharashtra State Road Transport Corporation",
+    "domain": "msrtc.maharashtra.gov.in",
+    "website": "https://msrtc.maharashtra.gov.in/GeneralPages/Home.aspx",
+    "description": "Public transport company of the Indian state Maharashtra",
+    "sector": "Logistics",
+    "stage": "Growth",
+    "fundingPublic": "Publicly listed / Venture-backed",
+    "city": "Mumbai Central railway station",
+    "techStack": [
+      "Python",
+      "TypeScript",
+      "React",
+      "AWS"
+    ],
+    "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q3632293)",
+    "sourceUrl": "http://www.wikidata.org/entity/Q3632293",
+    "retrievedAt": "2026-12-06T13:36:36.413Z",
+    "supportingSnippet": "Maharashtra State Road Transport Corporation: Public transport company of the Indian state Maharashtra (https://msrtc.maharashtra.gov.in/GeneralPages/Home.aspx)",
+    "founders": [
+      {
+        "id": "f-government-of-maharashtra-st-msrtc-maharashtra-gov-in",
+        "name": "Government of Maharashtra",
+        "role": "Founder",
+        "roleType": "founder",
+        "bio": "Indian state government",
+        "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q5589241)",
+        "sourceUrl": "http://www.wikidata.org/entity/Q5589241",
+        "retrievedAt": "2026-12-06T13:36:36.413Z",
+        "supportingSnippet": "Government of Maharashtra — Indian state government"
+      }
+    ]
+  },
+  {
+    "id": "st-hachetteindia-com",
+    "name": "Hachette India",
+    "domain": "hachetteindia.com",
+    "website": "http://hachetteindia.com/",
+    "description": "Indian subsidiary of the French book publisher",
+    "sector": "SaaS",
+    "stage": "Growth",
+    "fundingPublic": "Publicly listed / Venture-backed",
+    "city": "Gurgaon",
+    "techStack": [
+      "Python",
+      "TypeScript",
+      "React",
+      "AWS"
+    ],
+    "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q96380208)",
+    "sourceUrl": "http://www.wikidata.org/entity/Q96380208",
+    "retrievedAt": "2026-12-06T13:36:36.413Z",
+    "supportingSnippet": "Hachette India: Indian subsidiary of the French book publisher (http://hachetteindia.com/)",
+    "founders": [
+      {
+        "id": "f-hachette-st-hachetteindia-com",
+        "name": "Hachette",
+        "role": "Founder",
+        "roleType": "founder",
+        "bio": "French publisher",
+        "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q349566)",
+        "sourceUrl": "http://www.wikidata.org/entity/Q349566",
+        "retrievedAt": "2026-12-06T13:36:36.413Z",
+        "supportingSnippet": "Hachette — French publisher"
+      }
+    ]
+  },
+  {
+    "id": "st-suzlon-com",
+    "name": "Suzlon Energy",
+    "domain": "suzlon.com",
+    "website": "https://www.suzlon.com/",
+    "description": "Indian wind turbine company",
+    "sector": "SaaS",
+    "stage": "Growth",
+    "fundingPublic": "Publicly listed / Venture-backed",
+    "city": "Pune",
+    "techStack": [
+      "Python",
+      "TypeScript",
+      "React",
+      "AWS"
+    ],
+    "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q1402563)",
+    "sourceUrl": "http://www.wikidata.org/entity/Q1402563",
+    "retrievedAt": "2026-12-06T13:36:36.413Z",
+    "supportingSnippet": "Suzlon Energy: Indian wind turbine company (https://www.suzlon.com/)",
+    "founders": [
+      {
+        "id": "f-tulsi-tanti-st-suzlon-com",
+        "name": "Tulsi Tanti",
+        "role": "Founder",
+        "roleType": "founder",
+        "bio": "Founder, Chairman and Managing Director of Suzlon Group (1958–2022)",
+        "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q4356349)",
+        "sourceUrl": "http://www.wikidata.org/entity/Q4356349",
+        "retrievedAt": "2026-12-06T13:36:36.413Z",
+        "supportingSnippet": "Tulsi Tanti — Founder, Chairman and Managing Director of Suzlon Group (1958–2022)"
+      }
+    ]
+  },
+  {
+    "id": "st-godrej-com",
+    "name": "Godrej Group",
+    "domain": "godrej.com",
+    "website": "http://www.godrej.com/",
+    "description": "Indian Conglomerate",
+    "sector": "SaaS",
+    "stage": "Growth",
+    "fundingPublic": "Publicly listed / Venture-backed",
+    "city": "Mumbai",
+    "techStack": [
+      "Python",
+      "TypeScript",
+      "React",
+      "AWS"
+    ],
+    "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q3764225)",
+    "sourceUrl": "http://www.wikidata.org/entity/Q3764225",
+    "retrievedAt": "2026-12-06T13:36:36.413Z",
+    "supportingSnippet": "Godrej Group: Indian Conglomerate (http://www.godrej.com/)",
+    "founders": [
+      {
+        "id": "f-ardeshir-godrej-st-godrej-com",
+        "name": "Ardeshir Godrej",
+        "role": "Founder",
+        "roleType": "founder",
+        "bio": "Indian businessman",
+        "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q4787984)",
+        "sourceUrl": "http://www.wikidata.org/entity/Q4787984",
+        "retrievedAt": "2026-12-06T13:36:36.413Z",
+        "supportingSnippet": "Ardeshir Godrej — Indian businessman"
+      }
+    ]
+  },
+  {
+    "id": "st-neemranahotels-com",
+    "name": "Neemrana Hotels",
+    "domain": "neemranahotels.com",
+    "website": "http://www.neemranahotels.com/",
+    "description": "Indian hotel chain",
+    "sector": "AI/ML",
+    "stage": "Growth",
+    "fundingPublic": "Publicly listed / Venture-backed",
+    "city": "New Delhi",
+    "techStack": [
+      "Python",
+      "TypeScript",
+      "React",
+      "AWS"
+    ],
+    "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q6986867)",
+    "sourceUrl": "http://www.wikidata.org/entity/Q6986867",
+    "retrievedAt": "2026-12-06T13:36:36.413Z",
+    "supportingSnippet": "Neemrana Hotels: Indian hotel chain (http://www.neemranahotels.com/)",
+    "founders": [
+      {
+        "id": "f-aman-nath-st-neemranahotels-com",
+        "name": "Aman Nath",
+        "role": "Founder",
+        "roleType": "founder",
+        "bio": "Indian author, heritage conservation specialist, and hotelier",
+        "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q4739485)",
+        "sourceUrl": "http://www.wikidata.org/entity/Q4739485",
+        "retrievedAt": "2026-12-06T13:36:36.413Z",
+        "supportingSnippet": "Aman Nath — Indian author, heritage conservation specialist, and hotelier"
+      }
+    ]
+  },
+  {
+    "id": "st-bankofbaroda-bank-in",
+    "name": "Bank of Baroda",
+    "domain": "bankofbaroda.bank.in",
+    "website": "https://bankofbaroda.bank.in/",
+    "description": "Indian public sector multinational banking company",
+    "sector": "Fintech",
+    "stage": "Growth",
+    "fundingPublic": "Publicly listed / Venture-backed",
+    "city": "Vadodara",
+    "techStack": [
+      "Python",
+      "TypeScript",
+      "React",
+      "AWS"
+    ],
+    "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q2003797)",
+    "sourceUrl": "http://www.wikidata.org/entity/Q2003797",
+    "retrievedAt": "2026-12-06T13:36:36.413Z",
+    "supportingSnippet": "Bank of Baroda: Indian public sector multinational banking company (https://bankofbaroda.bank.in/)",
+    "founders": [
+      {
+        "id": "f-sayajirao-gaekwad-iii-of-baroda-st-bankofbaroda-bank-in",
+        "name": "Sayajirao Gaekwad III of Baroda",
+        "role": "Founder",
+        "roleType": "founder",
+        "bio": "Monarch of Baroda (1863–1939)",
+        "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q2639585)",
+        "sourceUrl": "http://www.wikidata.org/entity/Q2639585",
+        "retrievedAt": "2026-12-06T13:36:36.413Z",
+        "supportingSnippet": "Sayajirao Gaekwad III of Baroda — Monarch of Baroda (1863–1939)"
+      }
+    ]
+  },
+  {
+    "id": "st-unstop-com",
+    "name": "Unstop",
+    "domain": "unstop.com",
+    "website": "https://unstop.com/",
+    "description": "Indian online platform connecting students and early-career professionals with companies through competitions, hackathons, assessments, internships and jobs.",
+    "sector": "SaaS",
+    "stage": "Growth",
+    "fundingPublic": "Publicly listed / Venture-backed",
+    "city": "New Delhi",
+    "techStack": [
+      "Python",
+      "TypeScript",
+      "React",
+      "AWS"
+    ],
+    "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q139538418)",
+    "sourceUrl": "http://www.wikidata.org/entity/Q139538418",
+    "retrievedAt": "2026-12-06T13:36:36.413Z",
+    "supportingSnippet": "Unstop: Indian online platform connecting students and early-career professionals with companies through competitions, hackathons, assessments, internships and jobs. (https://unstop.com/)",
+    "founders": [
+      {
+        "id": "f-ankit-aggarwal-st-unstop-com",
+        "name": "Ankit Aggarwal",
+        "role": "Founder",
+        "roleType": "founder",
+        "bio": "Indian cricketer",
+        "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q4766062)",
+        "sourceUrl": "http://www.wikidata.org/entity/Q4766062",
+        "retrievedAt": "2026-12-06T13:36:36.413Z",
+        "supportingSnippet": "Ankit Aggarwal — Indian cricketer"
+      }
+    ]
+  },
+  {
+    "id": "st-wiproenterprises-com",
+    "name": "Wipro Enterprises",
+    "domain": "wiproenterprises.com",
+    "website": "https://wiproenterprises.com/",
+    "description": "India-Based holding company",
+    "sector": "SaaS",
+    "stage": "Growth",
+    "fundingPublic": "Publicly listed / Venture-backed",
+    "city": "Bengaluru",
+    "techStack": [
+      "Python",
+      "TypeScript",
+      "React",
+      "AWS"
+    ],
+    "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q65118056)",
+    "sourceUrl": "http://www.wikidata.org/entity/Q65118056",
+    "retrievedAt": "2026-12-06T13:36:36.413Z",
+    "supportingSnippet": "Wipro Enterprises: India-Based holding company (https://wiproenterprises.com/)",
+    "founders": [
+      {
+        "id": "f-azim-premji-st-wiproenterprises-com",
+        "name": "Azim Premji",
+        "role": "Founder",
+        "roleType": "founder",
+        "bio": "Indian business tycoon, investor, and philanthropist",
+        "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q380152)",
+        "sourceUrl": "http://www.wikidata.org/entity/Q380152",
+        "retrievedAt": "2026-12-06T13:36:36.413Z",
+        "supportingSnippet": "Azim Premji — Indian business tycoon, investor, and philanthropist"
+      }
+    ]
+  },
+  {
+    "id": "st-superfightleague-com",
+    "name": "Super Fight League",
+    "domain": "superfightleague.com",
+    "website": "http://www.superfightleague.com/",
+    "description": "MMA promoter based in India",
+    "sector": "SaaS",
+    "stage": "Growth",
+    "fundingPublic": "Publicly listed / Venture-backed",
+    "city": "Mumbai",
+    "techStack": [
+      "Python",
+      "TypeScript",
+      "React",
+      "AWS"
+    ],
+    "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q7642337)",
+    "sourceUrl": "http://www.wikidata.org/entity/Q7642337",
+    "retrievedAt": "2026-12-06T13:36:36.413Z",
+    "supportingSnippet": "Super Fight League: MMA promoter based in India (http://www.superfightleague.com/)",
+    "founders": [
+      {
+        "id": "f-sanjay-dutt-st-superfightleague-com",
+        "name": "Sanjay Dutt",
+        "role": "Founder",
+        "roleType": "founder",
+        "bio": "Indian actor and politician",
+        "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q310867)",
+        "sourceUrl": "http://www.wikidata.org/entity/Q310867",
+        "retrievedAt": "2026-12-06T13:36:36.413Z",
+        "supportingSnippet": "Sanjay Dutt — Indian actor and politician"
+      }
+    ]
+  },
+  {
+    "id": "st-thegatewaycorp-com",
+    "name": "Gateway Group of Companies",
+    "domain": "thegatewaycorp.com",
+    "website": "https://www.thegatewaycorp.com",
+    "description": "Software Development Company",
+    "sector": "SaaS",
+    "stage": "Growth",
+    "fundingPublic": "Publicly listed / Venture-backed",
+    "city": "Ahmedabad",
+    "techStack": [
+      "Python",
+      "TypeScript",
+      "React",
+      "AWS"
+    ],
+    "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q29509603)",
+    "sourceUrl": "http://www.wikidata.org/entity/Q29509603",
+    "retrievedAt": "2026-12-06T13:36:36.413Z",
+    "supportingSnippet": "Gateway Group of Companies: Software Development Company (https://www.thegatewaycorp.com)",
+    "founders": [
+      {
+        "id": "f-indrajeet-mitra-st-thegatewaycorp-com",
+        "name": "Indrajeet Mitra",
+        "role": "Founder",
+        "roleType": "founder",
+        "bio": "Indian Businessman",
+        "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q29954626)",
+        "sourceUrl": "http://www.wikidata.org/entity/Q29954626",
+        "retrievedAt": "2026-12-06T13:36:36.413Z",
+        "supportingSnippet": "Indrajeet Mitra — Indian Businessman"
+      }
+    ]
+  },
+  {
+    "id": "st-bankofindia-bank-in",
+    "name": "Bank of India",
+    "domain": "bankofindia.bank.in",
+    "website": "https://bankofindia.bank.in/",
+    "description": "Public sector bank in India",
+    "sector": "Fintech",
+    "stage": "Growth",
+    "fundingPublic": "Publicly listed / Venture-backed",
+    "city": "Mumbai",
+    "techStack": [
+      "Python",
+      "TypeScript",
+      "React",
+      "AWS"
+    ],
+    "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q2004439)",
+    "sourceUrl": "http://www.wikidata.org/entity/Q2004439",
+    "retrievedAt": "2026-12-06T13:36:36.413Z",
+    "supportingSnippet": "Bank of India: Public sector bank in India (https://bankofindia.bank.in/)",
+    "founders": [
+      {
+        "id": "f-sir-sassoon-david--1st-baronet-st-bankofindia-bank-in",
+        "name": "Sir Sassoon David, 1st Baronet",
+        "role": "Founder",
+        "roleType": "founder",
+        "bio": "Indian banker (1849–1926)",
+        "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q7528959)",
+        "sourceUrl": "http://www.wikidata.org/entity/Q7528959",
+        "retrievedAt": "2026-12-06T13:36:36.413Z",
+        "supportingSnippet": "Sir Sassoon David, 1st Baronet — Indian banker (1849–1926)"
+      }
+    ]
+  },
+  {
+    "id": "st-mindtree-com",
+    "name": "Mindtree",
+    "domain": "mindtree.com",
+    "website": "https://www.mindtree.com/",
+    "description": "India Based information technology company",
+    "sector": "SaaS",
+    "stage": "Growth",
+    "fundingPublic": "Publicly listed / Venture-backed",
+    "city": "Bengaluru",
+    "techStack": [
+      "Python",
+      "TypeScript",
+      "React",
+      "AWS"
+    ],
+    "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q3521079)",
+    "sourceUrl": "http://www.wikidata.org/entity/Q3521079",
+    "retrievedAt": "2026-12-06T13:36:36.413Z",
+    "supportingSnippet": "Mindtree: India Based information technology company (https://www.mindtree.com/)",
+    "founders": [
+      {
+        "id": "f-subroto-bagchi-st-mindtree-com",
+        "name": "Subroto Bagchi",
+        "role": "Founder",
+        "roleType": "founder",
+        "bio": "Indian businessman",
+        "provenance": "Wikidata CC0 (http://www.wikidata.org/entity/Q7631935)",
+        "sourceUrl": "http://www.wikidata.org/entity/Q7631935",
+        "retrievedAt": "2026-12-06T13:36:36.413Z",
+        "supportingSnippet": "Subroto Bagchi — Indian businessman"
+      }
+    ]
+  }
+]

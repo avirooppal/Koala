@@ -1,0 +1,15 @@
+Startups: 105
+Founders: 110
+FounderFacts: 110
+
+Sample 10:
+- Indian Space Research Organisation (isro.gov.in) | Wikidata CC0 (http://www.wikidata.org/entity/Q229058) | retrieved 2026-12-06T13:36:00.558Z
+- Barrackpore Government High School (bghs.co.in) | Wikidata CC0 (http://www.wikidata.org/entity/Q4863169) | retrieved 2026-12-06T13:36:00.558Z
+- Reliance Communications (rcom.co.in) | Wikidata CC0 (http://www.wikidata.org/entity/Q729342) | retrieved 2026-12-06T13:36:00.558Z
+- Reliance General Insurance (reliancegeneral.co.in) | Wikidata CC0 (http://www.wikidata.org/entity/Q7311015) | retrieved 2026-12-06T13:36:00.558Z
+- More (moreretail.in) | Wikidata CC0 (http://www.wikidata.org/entity/Q6910891) | retrieved 2026-12-06T13:36:00.558Z
+- Hindu School (hindu-school.com) | Wikidata CC0 (http://www.wikidata.org/entity/Q5766377) | retrieved 2026-12-06T13:36:00.558Z
+- Voice of India (voiceofindiapress.com) | Wikidata CC0 (http://www.wikidata.org/entity/Q7939550) | retrieved 2026-12-06T13:36:00.558Z
+- Lady Hardinge Medical College (lhmc-hosp.gov.in) | Wikidata CC0 (http://www.wikidata.org/entity/Q6470215) | retrieved 2026-12-06T13:36:00.558Z
+- Wipro (wipro.com) | Wikidata CC0 (http://www.wikidata.org/entity/Q1364176) | retrieved 2026-12-06T13:36:00.558Z
+- Mar Augustine Memorial Higher Secondary School (mamhsskoratty.com) | Wikidata CC0 (http://www.wikidata.org/entity/Q30014642) | retrieved 2026-12-06T13:36:00.558Z

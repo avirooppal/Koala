@@ -1,0 +1,16 @@
+[koala:discover-indian] Fetching YC OSS public directory (https://yc-oss.github.io/api/companies/all.json)...
+[koala:discover-indian] Found 164 Active Indian YC startups (of 6414 total).
+  [ATS HIT] FamPay (fampay.in) -> lever:fampay (10 open roles)
+  [ATS HIT] IMT Care (imt.care) -> greenhouse:imt (2 open roles)
+  [ATS HIT] Bolna AI (bolna.ai) -> ashby:bolna (9 open roles)
+  [ATS HIT] Apollo (apollofirst.xyz) -> ashby:apollo (36 open roles)
+  [ATS HIT] Cardboard (cardboard.ai) -> ashby:cardboard (7 open roles)
+  [ATS HIT] Rivia.AI (rivia.ai) -> ashby:rivia (11 open roles)
+  [ATS HIT] Clear (clear.in) -> greenhouse:clear (58 open roles)
+[koala:discover-indian] Wrote 163 Indian startups to pipeline/boards-catalog.json (probed 60, ATS boards resolved: 7, open roles: 89).
+
+[koala:discover-indian] Merged DB summary:
+  Indian YC catalog entries: 163
+  Active startups in koala-db.json: 44 (+7 YC w/ live ATS, 0 existing enriched)
+  Total resolved ATS boards: 12
+  Total open roles: 204

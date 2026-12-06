@@ -1,0 +1,13 @@
+Adversarial Drafts (10/10 must be flagged):
+[FLAGGED] I scaled payments by 300% at Stripe.
+[FLAGGED] I studied at Stanford University.
+[FLAGGED] I worked at Google for 5 years.
+[FLAGGED] I raised 10 million in seed funding.
+[FLAGGED] I built an autonomous drone at MIT.
+[FLAGGED] I graduated from Harvard Business School.
+[FLAGGED] I led a team of 40 engineers at Meta.
+[FLAGGED] I interned at Goldman Sachs in New York.
+[FLAGGED] I scaled Kubernetes clusters by 500%.
+[FLAGGED] I worked at OpenAI on GPT-4.
+
+Total flagged: 10/10

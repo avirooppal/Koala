@@ -1,0 +1,74 @@
+:root {
+  --bg-base: #faf8f2;
+  --bg-surface: #ffffff;
+  --ink: #111111;
+  --accent-primary: #fde047;
+  --status-verified: #4ade80;
+  --status-likely: #fde047;
+  --status-guessed: #fb923c;
+  --status-unknown: #e5e7eb;
+  --shadow-card: 4px 4px 0px #111111;
+  --shadow-btn: 3px 3px 0px #111111;
+  --font-display: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "Space Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@theme {
+  --color-base: var(--bg-base);
+  --color-surface: var(--bg-surface);
+  --color-ink: var(--ink);
+  --color-accent: var(--accent-primary);
+  --color-verified: var(--status-verified);
+  --color-likely: var(--status-likely);
+  --color-guessed: var(--status-guessed);
+  --color-unknown: var(--status-unknown);
+  --font-display: var(--font-display);
+  --font-mono: var(--font-mono);
+}
+
+.nb-card {
+  background: var(--bg-surface);
+  border: 2px solid var(--ink);
+  border-radius: 0px;
+  box-shadow: var(--shadow-card);
+}
+
+.nb-btn {
+  border: 2px solid var(--ink);
+  border-radius: 0px;
+  box-shadow: var(--shadow-btn);
+  font-weight: 700;
+  transition: transform 60ms ease, box-shadow 60ms ease;
+}
+
+.nb-btn:hover {
+  transform: translate(-1px, -1px);
+  box-shadow: 4px 4px 0px var(--ink);
+}
+
+.nb-btn:active {
+  transform: translate(2px, 2px);
+  box-shadow: 1px 1px 0px var(--ink);
+}
+
+.nb-badge {
+  border: 2px solid var(--ink);
+  border-radius: 0px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  padding: 2px 6px;
+}
+
+.nb-input {
+  background: var(--bg-surface);
+  border: 2px solid var(--ink);
+  border-radius: 0px;
+  padding: 0.5rem 0.75rem;
+}
+
+.nb-input:focus {
+  outline: none;
+  box-shadow: 3px 3px 0px var(--ink);
+}

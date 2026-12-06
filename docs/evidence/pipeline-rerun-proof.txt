@@ -1,0 +1,6 @@
+# Pipeline Re-Run Proof (Dedup, last_seen Update, 48h Soft-Close)
+Timestamp: 2026-12-06T19:15:36.836Z
+Domain tested: paytm.com
+Live roles with updated last_seen: 184
+Stale (>48h) roles soft-closed: 1 (key=lever:synthetic-stale-72h, closedReason=unseen_48h)
+Duplicates check: 185 keys === 185 unique (source, external_id) -> ZERO duplicates

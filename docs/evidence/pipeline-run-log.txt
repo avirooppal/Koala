@@ -1,0 +1,66 @@
+[koala:pipeline] Run started at 2026-12-06T19:11:01.268Z
+  [DROP] Razorpay: Wikipedia summary HTTP 404
+  [OK] Zerodha (zerodha.com) | founders: 2 | ATS: no_public_board
+  [DROP] Groww: Wikipedia summary HTTP 404
+  [DROP] CRED_(company): Wikipedia summary HTTP 404
+  [OK] BrowserStack (browserstack.com) | founders: 2 | ATS: no_public_board
+  [DROP] Postman, Inc.: no verified founders in Wikidata or Wikipedia Infobox
+  [DROP] Chargebee: Wikipedia summary HTTP 404
+  [OK] Freshworks (freshworks.com) | founders: 2 | ATS: no_public_board
+  [OK] Swiggy (swiggy.com) | founders: 3 | ATS: no_public_board
+  [OK] Zomato (zomato.com) | founders: 2 | ATS: no_public_board
+  [DROP] Zepto (company): no verified founders in Wikidata or Wikipedia Infobox
+  [OK] Blinkit (blinkit.com) | founders: 2 | ATS: no_public_board
+  [OK] PhonePe (phonepe.com) | founders: 2 | ATS: no_public_board
+  [OK] Paytm (paytm.com) | founders: 1 | ATS: lever:paytm (25 roles)
+  [OK] Meesho (meesho.com) | founders: 2 | ATS: lever:meesho (25 roles)
+  [DROP] Dream11: no verified founders in Wikidata or Wikipedia Infobox
+  [OK] Lenskart (lenskart.com) | founders: 1 | ATS: no_public_board
+  [OK] Nykaa (nykaa.com) | founders: 1 | ATS: no_public_board
+  [OK] Ather Energy (atherenergy.com) | founders: 2 | ATS: no_public_board
+  [OK] Ola Electric (olaelectric.com) | founders: 1 | ATS: no_public_board
+  [OK] Cars24 (cars24.com) | founders: 3 | ATS: no_public_board
+  [OK] Urban Company (urbancompany.com) | founders: 3 | ATS: no_public_board
+  [OK] Delhivery (delhivery.com) | founders: 3 | ATS: no_public_board
+  [OK] Pine Labs (pinelabs.com) | founders: 2 | ATS: no_public_board
+  [OK] BharatPe (bharatpe.com) | founders: 3 | ATS: no_public_board
+  [OK] Unacademy (unacademy.com) | founders: 3 | ATS: no_public_board
+  [OK] Physics Wallah (pw.live) | founders: 1 | ATS: no_public_board
+  [DROP] UpGrad: Wikipedia summary HTTP 404
+  [DROP] Practo: Wikipedia summary HTTP 404
+  [DROP] PharmEasy: no verified founders in Wikidata or Wikipedia Infobox
+  [DROP] Tata 1mg: no verified founders in Wikidata or Wikipedia Infobox
+  [DROP] Hasura: Wikipedia summary HTTP 404
+  [DROP] Darwinbox: Wikipedia summary HTTP 404
+  [OK] Gupshup (gupshup.io) | founders: 1 | ATS: no_public_board
+  [DROP] Icertis: no verified founders in Wikidata or Wikipedia Infobox
+  [OK] Druva (druva.com) | founders: 3 | ATS: greenhouse:druva (15 roles)
+  [OK] InMobi (inmobi.com) | founders: 1 | ATS: greenhouse:inmobi (25 roles)
+  [DROP] ShareChat: no verified founders in Wikidata or Wikipedia Infobox
+  [OK] Policybazaar (policybazaar.com) | founders: 3 | ATS: no_public_board
+  [DROP] ClearTax: Wikipedia summary HTTP 404
+  [DROP] Krutrim: Wikipedia summary HTTP 404
+  [OK] Sarvam AI (sarvam.ai) | founders: 2 | ATS: ashby:sarvam (25 roles)
+  [OK] Pixxel (pixxel.space) | founders: 2 | ATS: no_public_board
+  [DROP] AgniKul Cosmos: no verified founders in Wikidata or Wikipedia Infobox
+  [DROP] Skyroot Aerospace: no verified founders in Wikidata or Wikipedia Infobox
+  [OK] Zoho Corporation (zoho.com) | founders: 3 | ATS: no_public_board
+  [OK] Ola Consumer (olacabs.com) | founders: 1 | ATS: no_public_board
+  [OK] Byju's (byjus.com) | founders: 2 | ATS: no_public_board
+  [OK] Flipkart (flipkart.com) | founders: 2 | ATS: no_public_board
+  [OK] MakeMyTrip (makemytrip.com) | founders: 1 | ATS: no_public_board
+  [OK] Info Edge (infoedge.in) | founders: 1 | ATS: no_public_board
+  [OK] Fractal Analytics (fractal.ai) | founders: 2 | ATS: no_public_board
+  [OK] Innovaccer (innovaccer.com) | founders: 3 | ATS: no_public_board
+  [DROP] HighRadius: Wikipedia summary HTTP 404
+  [OK] Myntra (myntra.com) | founders: 3 | ATS: no_public_board
+  [OK] Snapdeal (snapdeal.com) | founders: 2 | ATS: no_public_board
+  [OK] BigBasket (bigbasket.com) | founders: 3 | ATS: no_public_board
+  [DROP] BookMyShow: Wikipedia summary HTTP 404
+
+[koala:pipeline] Summary:
+  Startups active: 37 (dropped: 21)
+  Founders verified: 76 (MX likely: 76, unknown: 0)
+  ATS boards resolved: 5
+  Open roles stored: 115 (soft-closed this run: 0)
+  HTTP retries: 0

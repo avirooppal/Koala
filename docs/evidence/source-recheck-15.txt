@@ -1,0 +1,21 @@
+# 15-Row Live Source Re-Fetch Verification
+Checked at: 2026-12-06T19:15:03.951Z
+Dataset: 37 startups, 76 founders, 115 open roles
+
+[PASS] (startup) Zerodha -> HTTP 200 | https://en.wikipedia.org/wiki/Zerodha
+[PASS] (startup) BrowserStack -> HTTP 200 | https://en.wikipedia.org/wiki/BrowserStack
+[PASS] (startup) Freshworks -> HTTP 200 | https://en.wikipedia.org/wiki/Freshworks
+[PASS] (startup) Swiggy -> HTTP 200 | https://en.wikipedia.org/wiki/Swiggy
+[PASS] (startup) Zomato -> HTTP 200 | https://en.wikipedia.org/wiki/Zomato
+[PASS] (founder) Nithin Kamath (Zerodha) -> HTTP 200 | https://www.wikidata.org/wiki/Q70276727
+[PASS] (founder) Nikhil Kamath (Zerodha) -> HTTP 200 | https://www.wikidata.org/wiki/Q98115159
+[PASS] (founder) Ritesh Arora (BrowserStack) -> HTTP 200 | https://en.wikipedia.org/wiki/BrowserStack
+[PASS] (founder) Nakul Aggarwal (BrowserStack) -> HTTP 200 | https://en.wikipedia.org/wiki/BrowserStack
+[PASS] (founder) Girish Mathrubootham (Freshworks) -> HTTP 200 | https://en.wikipedia.org/wiki/Freshworks
+[PASS] (open_role) Account Manager -Manager/ Senior Manager - Paytm Ads @ Paytm -> HTTP 200 | https://jobs.lever.co/paytm/14994843-374e-4d23-83ef-109c2f52f532
+[PASS] (open_role) Ad Sales (KAM) -Manager/ Senior Manager - Paytm Ads - Bangalore @ Paytm -> HTTP 200 | https://jobs.lever.co/paytm/552abb0b-e76d-4902-aedb-ca2290536744
+[PASS] (open_role) AM/ Manager - Risk & Decision Science @ Meesho -> HTTP 200 | https://jobs.lever.co/meesho/7d9af9b5-c1c7-48ec-bbb5-9b25e49f6596
+[PASS] (open_role) AM/M - Risk Analytics - User Lending @ Meesho -> HTTP 200 | https://jobs.lever.co/meesho/1969c4c1-fbcc-455a-850b-092d1d83eb2b
+[PASS] (open_role) Bay Area Sales - Future Opportunities @ Druva -> HTTP 200 | https://www.druva.com/why-druva/explore/careers/jobs/7727374002/?gh_jid=7727374002
+
+Total verified: 15/15
