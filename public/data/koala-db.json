@@ -1,6 +1,6 @@
 {
   "version": "3.0.0",
-  "generatedAt": "2026-12-06T19:27:34.703Z",
+  "generatedAt": "2026-12-06T19:54:45.059Z",
   "stats": {
     "catalogIndianYcStartups": 163,
     "startups": 44,
@@ -8,7 +8,13 @@
     "boardsResolved": 12,
     "openRoles": 204,
     "addedFromYcWithAts": 7,
-    "enrichedExistingWithAts": 0
+    "enrichedExistingWithAts": 0,
+    "foundersChecked": 83,
+    "gravatarVerified": 4,
+    "domainsWithSpf": 42,
+    "domainsWithDmarc": 44,
+    "securityTxtHits": 4,
+    "smtpPort25Open": false
   },
   "startups": [
     {
@@ -54,11 +60,67 @@
           ],
           "email": {
             "address": "nithin@zerodha.com",
-            "status": "likely",
-            "confidence": 68,
-            "method": "mx_pattern",
-            "mxValid": true,
-            "catchAll": false
+            "status": "verified",
+            "confidence": 92,
+            "method": "gravatar_md5_https+mx",
+            "trace": {
+              "mxValid": true,
+              "mxExchange": "aspmx.l.google.com",
+              "mailProvider": "Google Workspace",
+              "hasSpf": true,
+              "hasDmarc": true,
+              "gravatarMatch": "nithin@zerodha.com",
+              "observedPattern": null,
+              "observedSource": null,
+              "smtpProbe": "port_25_blocked",
+              "candidates": [
+                {
+                  "address": "nithin@zerodha.com",
+                  "pattern": "first@domain",
+                  "status": "verified",
+                  "confidence": 92,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC",
+                    "Gravatar:HTTP_200"
+                  ]
+                },
+                {
+                  "address": "nithin.kamath@zerodha.com",
+                  "pattern": "first.last@domain",
+                  "status": "guessed",
+                  "confidence": 40,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "nithinkamath@zerodha.com",
+                  "pattern": "firstlast@domain",
+                  "status": "guessed",
+                  "confidence": 32,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "nkamath@zerodha.com",
+                  "pattern": "flast@domain",
+                  "status": "guessed",
+                  "confidence": 25,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                }
+              ]
+            }
           }
         },
         {
@@ -82,10 +144,65 @@
           "email": {
             "address": "nikhil@zerodha.com",
             "status": "likely",
-            "confidence": 68,
-            "method": "mx_pattern",
-            "mxValid": true,
-            "catchAll": false
+            "confidence": 72,
+            "method": "mx_spf_dmarc_pattern",
+            "trace": {
+              "mxValid": true,
+              "mxExchange": "aspmx.l.google.com",
+              "mailProvider": "Google Workspace",
+              "hasSpf": true,
+              "hasDmarc": true,
+              "gravatarMatch": null,
+              "observedPattern": null,
+              "observedSource": null,
+              "smtpProbe": "port_25_blocked",
+              "candidates": [
+                {
+                  "address": "nikhil@zerodha.com",
+                  "pattern": "first@domain",
+                  "status": "likely",
+                  "confidence": 72,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "nikhil.kamath@zerodha.com",
+                  "pattern": "first.last@domain",
+                  "status": "guessed",
+                  "confidence": 40,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "nikhilkamath@zerodha.com",
+                  "pattern": "firstlast@domain",
+                  "status": "guessed",
+                  "confidence": 32,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "nkamath@zerodha.com",
+                  "pattern": "flast@domain",
+                  "status": "guessed",
+                  "confidence": 25,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                }
+              ]
+            }
           }
         }
       ]
@@ -134,10 +251,65 @@
           "email": {
             "address": "ritesh@browserstack.com",
             "status": "likely",
-            "confidence": 68,
-            "method": "mx_pattern",
-            "mxValid": true,
-            "catchAll": false
+            "confidence": 72,
+            "method": "mx_spf_dmarc_pattern",
+            "trace": {
+              "mxValid": true,
+              "mxExchange": "smtp.google.com",
+              "mailProvider": "Google Workspace",
+              "hasSpf": true,
+              "hasDmarc": true,
+              "gravatarMatch": null,
+              "observedPattern": null,
+              "observedSource": null,
+              "smtpProbe": "port_25_blocked",
+              "candidates": [
+                {
+                  "address": "ritesh@browserstack.com",
+                  "pattern": "first@domain",
+                  "status": "likely",
+                  "confidence": 72,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "ritesh.arora@browserstack.com",
+                  "pattern": "first.last@domain",
+                  "status": "guessed",
+                  "confidence": 40,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "ritesharora@browserstack.com",
+                  "pattern": "firstlast@domain",
+                  "status": "guessed",
+                  "confidence": 32,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "rarora@browserstack.com",
+                  "pattern": "flast@domain",
+                  "status": "guessed",
+                  "confidence": 25,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                }
+              ]
+            }
           }
         },
         {
@@ -161,10 +333,65 @@
           "email": {
             "address": "nakul@browserstack.com",
             "status": "likely",
-            "confidence": 68,
-            "method": "mx_pattern",
-            "mxValid": true,
-            "catchAll": false
+            "confidence": 72,
+            "method": "mx_spf_dmarc_pattern",
+            "trace": {
+              "mxValid": true,
+              "mxExchange": "smtp.google.com",
+              "mailProvider": "Google Workspace",
+              "hasSpf": true,
+              "hasDmarc": true,
+              "gravatarMatch": null,
+              "observedPattern": null,
+              "observedSource": null,
+              "smtpProbe": "port_25_blocked",
+              "candidates": [
+                {
+                  "address": "nakul@browserstack.com",
+                  "pattern": "first@domain",
+                  "status": "likely",
+                  "confidence": 72,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "nakul.aggarwal@browserstack.com",
+                  "pattern": "first.last@domain",
+                  "status": "guessed",
+                  "confidence": 40,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "nakulaggarwal@browserstack.com",
+                  "pattern": "firstlast@domain",
+                  "status": "guessed",
+                  "confidence": 32,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "naggarwal@browserstack.com",
+                  "pattern": "flast@domain",
+                  "status": "guessed",
+                  "confidence": 25,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                }
+              ]
+            }
           }
         }
       ]
@@ -213,10 +440,65 @@
           "email": {
             "address": "girish@freshworks.com",
             "status": "likely",
-            "confidence": 68,
-            "method": "mx_pattern",
-            "mxValid": true,
-            "catchAll": false
+            "confidence": 72,
+            "method": "mx_spf_dmarc_pattern",
+            "trace": {
+              "mxValid": true,
+              "mxExchange": "aspmx.l.google.com",
+              "mailProvider": "Google Workspace",
+              "hasSpf": true,
+              "hasDmarc": true,
+              "gravatarMatch": null,
+              "observedPattern": "security.txt (security@freshworks.com)",
+              "observedSource": "https://freshworks.com/.well-known/security.txt",
+              "smtpProbe": "port_25_blocked",
+              "candidates": [
+                {
+                  "address": "girish@freshworks.com",
+                  "pattern": "first@domain",
+                  "status": "likely",
+                  "confidence": 72,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "girish.mathrubootham@freshworks.com",
+                  "pattern": "first.last@domain",
+                  "status": "guessed",
+                  "confidence": 40,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "girishmathrubootham@freshworks.com",
+                  "pattern": "firstlast@domain",
+                  "status": "guessed",
+                  "confidence": 32,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "gmathrubootham@freshworks.com",
+                  "pattern": "flast@domain",
+                  "status": "guessed",
+                  "confidence": 25,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                }
+              ]
+            }
           }
         },
         {
@@ -240,10 +522,65 @@
           "email": {
             "address": "shan@freshworks.com",
             "status": "likely",
-            "confidence": 68,
-            "method": "mx_pattern",
-            "mxValid": true,
-            "catchAll": false
+            "confidence": 72,
+            "method": "mx_spf_dmarc_pattern",
+            "trace": {
+              "mxValid": true,
+              "mxExchange": "aspmx.l.google.com",
+              "mailProvider": "Google Workspace",
+              "hasSpf": true,
+              "hasDmarc": true,
+              "gravatarMatch": null,
+              "observedPattern": "security.txt (security@freshworks.com)",
+              "observedSource": "https://freshworks.com/.well-known/security.txt",
+              "smtpProbe": "port_25_blocked",
+              "candidates": [
+                {
+                  "address": "shan@freshworks.com",
+                  "pattern": "first@domain",
+                  "status": "likely",
+                  "confidence": 72,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "shan.krishnasamy@freshworks.com",
+                  "pattern": "first.last@domain",
+                  "status": "guessed",
+                  "confidence": 40,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "shankrishnasamy@freshworks.com",
+                  "pattern": "firstlast@domain",
+                  "status": "guessed",
+                  "confidence": 32,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "skrishnasamy@freshworks.com",
+                  "pattern": "flast@domain",
+                  "status": "guessed",
+                  "confidence": 25,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                }
+              ]
+            }
           }
         }
       ]
@@ -292,10 +629,65 @@
           "email": {
             "address": "sriharsha@swiggy.com",
             "status": "likely",
-            "confidence": 68,
-            "method": "mx_pattern",
-            "mxValid": true,
-            "catchAll": false
+            "confidence": 72,
+            "method": "mx_spf_dmarc_pattern",
+            "trace": {
+              "mxValid": true,
+              "mxExchange": "aspmx.l.google.com",
+              "mailProvider": "Google Workspace",
+              "hasSpf": true,
+              "hasDmarc": true,
+              "gravatarMatch": null,
+              "observedPattern": null,
+              "observedSource": null,
+              "smtpProbe": "port_25_blocked",
+              "candidates": [
+                {
+                  "address": "sriharsha@swiggy.com",
+                  "pattern": "first@domain",
+                  "status": "likely",
+                  "confidence": 72,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "sriharsha.majety@swiggy.com",
+                  "pattern": "first.last@domain",
+                  "status": "guessed",
+                  "confidence": 40,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "sriharshamajety@swiggy.com",
+                  "pattern": "firstlast@domain",
+                  "status": "guessed",
+                  "confidence": 32,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "smajety@swiggy.com",
+                  "pattern": "flast@domain",
+                  "status": "guessed",
+                  "confidence": 25,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                }
+              ]
+            }
           }
         },
         {
@@ -319,10 +711,65 @@
           "email": {
             "address": "nandan@swiggy.com",
             "status": "likely",
-            "confidence": 68,
-            "method": "mx_pattern",
-            "mxValid": true,
-            "catchAll": false
+            "confidence": 72,
+            "method": "mx_spf_dmarc_pattern",
+            "trace": {
+              "mxValid": true,
+              "mxExchange": "aspmx.l.google.com",
+              "mailProvider": "Google Workspace",
+              "hasSpf": true,
+              "hasDmarc": true,
+              "gravatarMatch": null,
+              "observedPattern": null,
+              "observedSource": null,
+              "smtpProbe": "port_25_blocked",
+              "candidates": [
+                {
+                  "address": "nandan@swiggy.com",
+                  "pattern": "first@domain",
+                  "status": "likely",
+                  "confidence": 72,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "nandan.reddy@swiggy.com",
+                  "pattern": "first.last@domain",
+                  "status": "guessed",
+                  "confidence": 40,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "nandanreddy@swiggy.com",
+                  "pattern": "firstlast@domain",
+                  "status": "guessed",
+                  "confidence": 32,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "nreddy@swiggy.com",
+                  "pattern": "flast@domain",
+                  "status": "guessed",
+                  "confidence": 25,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                }
+              ]
+            }
           }
         },
         {
@@ -346,10 +793,65 @@
           "email": {
             "address": "rahul@swiggy.com",
             "status": "likely",
-            "confidence": 68,
-            "method": "mx_pattern",
-            "mxValid": true,
-            "catchAll": false
+            "confidence": 72,
+            "method": "mx_spf_dmarc_pattern",
+            "trace": {
+              "mxValid": true,
+              "mxExchange": "aspmx.l.google.com",
+              "mailProvider": "Google Workspace",
+              "hasSpf": true,
+              "hasDmarc": true,
+              "gravatarMatch": null,
+              "observedPattern": null,
+              "observedSource": null,
+              "smtpProbe": "port_25_blocked",
+              "candidates": [
+                {
+                  "address": "rahul@swiggy.com",
+                  "pattern": "first@domain",
+                  "status": "likely",
+                  "confidence": 72,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "rahul.jaimini@swiggy.com",
+                  "pattern": "first.last@domain",
+                  "status": "guessed",
+                  "confidence": 40,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "rahuljaimini@swiggy.com",
+                  "pattern": "firstlast@domain",
+                  "status": "guessed",
+                  "confidence": 32,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "rjaimini@swiggy.com",
+                  "pattern": "flast@domain",
+                  "status": "guessed",
+                  "confidence": 25,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                }
+              ]
+            }
           }
         }
       ]
@@ -397,11 +899,67 @@
           ],
           "email": {
             "address": "deepinder@zomato.com",
-            "status": "likely",
-            "confidence": 68,
-            "method": "mx_pattern",
-            "mxValid": true,
-            "catchAll": false
+            "status": "verified",
+            "confidence": 92,
+            "method": "gravatar_md5_https+mx",
+            "trace": {
+              "mxValid": true,
+              "mxExchange": "aspmx.l.google.com",
+              "mailProvider": "Google Workspace",
+              "hasSpf": true,
+              "hasDmarc": true,
+              "gravatarMatch": "deepinder@zomato.com",
+              "observedPattern": null,
+              "observedSource": null,
+              "smtpProbe": "port_25_blocked",
+              "candidates": [
+                {
+                  "address": "deepinder@zomato.com",
+                  "pattern": "first@domain",
+                  "status": "verified",
+                  "confidence": 92,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC",
+                    "Gravatar:HTTP_200"
+                  ]
+                },
+                {
+                  "address": "deepinder.goyal@zomato.com",
+                  "pattern": "first.last@domain",
+                  "status": "guessed",
+                  "confidence": 40,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "deepindergoyal@zomato.com",
+                  "pattern": "firstlast@domain",
+                  "status": "guessed",
+                  "confidence": 32,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "dgoyal@zomato.com",
+                  "pattern": "flast@domain",
+                  "status": "guessed",
+                  "confidence": 25,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                }
+              ]
+            }
           }
         },
         {
@@ -425,10 +983,65 @@
           "email": {
             "address": "pankaj@zomato.com",
             "status": "likely",
-            "confidence": 68,
-            "method": "mx_pattern",
-            "mxValid": true,
-            "catchAll": false
+            "confidence": 72,
+            "method": "mx_spf_dmarc_pattern",
+            "trace": {
+              "mxValid": true,
+              "mxExchange": "aspmx.l.google.com",
+              "mailProvider": "Google Workspace",
+              "hasSpf": true,
+              "hasDmarc": true,
+              "gravatarMatch": null,
+              "observedPattern": null,
+              "observedSource": null,
+              "smtpProbe": "port_25_blocked",
+              "candidates": [
+                {
+                  "address": "pankaj@zomato.com",
+                  "pattern": "first@domain",
+                  "status": "likely",
+                  "confidence": 72,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "pankaj.chaddah@zomato.com",
+                  "pattern": "first.last@domain",
+                  "status": "guessed",
+                  "confidence": 40,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "pankajchaddah@zomato.com",
+                  "pattern": "firstlast@domain",
+                  "status": "guessed",
+                  "confidence": 32,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "pchaddah@zomato.com",
+                  "pattern": "flast@domain",
+                  "status": "guessed",
+                  "confidence": 25,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                }
+              ]
+            }
           }
         }
       ]
@@ -477,10 +1090,65 @@
           "email": {
             "address": "albinder@blinkit.com",
             "status": "likely",
-            "confidence": 68,
-            "method": "mx_pattern",
-            "mxValid": true,
-            "catchAll": false
+            "confidence": 72,
+            "method": "mx_spf_dmarc_pattern",
+            "trace": {
+              "mxValid": true,
+              "mxExchange": "aspmx.l.google.com",
+              "mailProvider": "Google Workspace",
+              "hasSpf": true,
+              "hasDmarc": true,
+              "gravatarMatch": null,
+              "observedPattern": null,
+              "observedSource": null,
+              "smtpProbe": "port_25_blocked",
+              "candidates": [
+                {
+                  "address": "albinder@blinkit.com",
+                  "pattern": "first@domain",
+                  "status": "likely",
+                  "confidence": 72,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "albinder.dhindsa@blinkit.com",
+                  "pattern": "first.last@domain",
+                  "status": "guessed",
+                  "confidence": 40,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "albinderdhindsa@blinkit.com",
+                  "pattern": "firstlast@domain",
+                  "status": "guessed",
+                  "confidence": 32,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "adhindsa@blinkit.com",
+                  "pattern": "flast@domain",
+                  "status": "guessed",
+                  "confidence": 25,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                }
+              ]
+            }
           }
         },
         {
@@ -504,10 +1172,65 @@
           "email": {
             "address": "saurabh@blinkit.com",
             "status": "likely",
-            "confidence": 68,
-            "method": "mx_pattern",
-            "mxValid": true,
-            "catchAll": false
+            "confidence": 72,
+            "method": "mx_spf_dmarc_pattern",
+            "trace": {
+              "mxValid": true,
+              "mxExchange": "aspmx.l.google.com",
+              "mailProvider": "Google Workspace",
+              "hasSpf": true,
+              "hasDmarc": true,
+              "gravatarMatch": null,
+              "observedPattern": null,
+              "observedSource": null,
+              "smtpProbe": "port_25_blocked",
+              "candidates": [
+                {
+                  "address": "saurabh@blinkit.com",
+                  "pattern": "first@domain",
+                  "status": "likely",
+                  "confidence": 72,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "saurabh.kumar@blinkit.com",
+                  "pattern": "first.last@domain",
+                  "status": "guessed",
+                  "confidence": 40,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "saurabhkumar@blinkit.com",
+                  "pattern": "firstlast@domain",
+                  "status": "guessed",
+                  "confidence": 32,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "skumar@blinkit.com",
+                  "pattern": "flast@domain",
+                  "status": "guessed",
+                  "confidence": 25,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                }
+              ]
+            }
           }
         }
       ]
@@ -556,10 +1279,65 @@
           "email": {
             "address": "rahul@phonepe.com",
             "status": "likely",
-            "confidence": 68,
-            "method": "mx_pattern",
-            "mxValid": true,
-            "catchAll": false
+            "confidence": 72,
+            "method": "mx_spf_dmarc_pattern",
+            "trace": {
+              "mxValid": true,
+              "mxExchange": "aspmx.l.google.com",
+              "mailProvider": "Google Workspace",
+              "hasSpf": true,
+              "hasDmarc": true,
+              "gravatarMatch": null,
+              "observedPattern": null,
+              "observedSource": null,
+              "smtpProbe": "port_25_blocked",
+              "candidates": [
+                {
+                  "address": "rahul@phonepe.com",
+                  "pattern": "first@domain",
+                  "status": "likely",
+                  "confidence": 72,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "rahul.chari@phonepe.com",
+                  "pattern": "first.last@domain",
+                  "status": "guessed",
+                  "confidence": 40,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "rahulchari@phonepe.com",
+                  "pattern": "firstlast@domain",
+                  "status": "guessed",
+                  "confidence": 32,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "rchari@phonepe.com",
+                  "pattern": "flast@domain",
+                  "status": "guessed",
+                  "confidence": 25,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                }
+              ]
+            }
           }
         },
         {
@@ -583,10 +1361,65 @@
           "email": {
             "address": "burzin@phonepe.com",
             "status": "likely",
-            "confidence": 68,
-            "method": "mx_pattern",
-            "mxValid": true,
-            "catchAll": false
+            "confidence": 72,
+            "method": "mx_spf_dmarc_pattern",
+            "trace": {
+              "mxValid": true,
+              "mxExchange": "aspmx.l.google.com",
+              "mailProvider": "Google Workspace",
+              "hasSpf": true,
+              "hasDmarc": true,
+              "gravatarMatch": null,
+              "observedPattern": null,
+              "observedSource": null,
+              "smtpProbe": "port_25_blocked",
+              "candidates": [
+                {
+                  "address": "burzin@phonepe.com",
+                  "pattern": "first@domain",
+                  "status": "likely",
+                  "confidence": 72,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "burzin.engineer@phonepe.com",
+                  "pattern": "first.last@domain",
+                  "status": "guessed",
+                  "confidence": 40,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "burzinengineer@phonepe.com",
+                  "pattern": "firstlast@domain",
+                  "status": "guessed",
+                  "confidence": 32,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "bengineer@phonepe.com",
+                  "pattern": "flast@domain",
+                  "status": "guessed",
+                  "confidence": 25,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                }
+              ]
+            }
           }
         }
       ]
@@ -942,10 +1775,65 @@
           "email": {
             "address": "vijay@paytm.com",
             "status": "likely",
-            "confidence": 68,
-            "method": "mx_pattern",
-            "mxValid": true,
-            "catchAll": false
+            "confidence": 72,
+            "method": "mx_spf_dmarc_pattern",
+            "trace": {
+              "mxValid": true,
+              "mxExchange": "aspmx.l.google.com",
+              "mailProvider": "Google Workspace",
+              "hasSpf": true,
+              "hasDmarc": true,
+              "gravatarMatch": null,
+              "observedPattern": null,
+              "observedSource": null,
+              "smtpProbe": "port_25_blocked",
+              "candidates": [
+                {
+                  "address": "vijay@paytm.com",
+                  "pattern": "first@domain",
+                  "status": "likely",
+                  "confidence": 72,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "vijay.sharma@paytm.com",
+                  "pattern": "first.last@domain",
+                  "status": "guessed",
+                  "confidence": 40,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "vijaysharma@paytm.com",
+                  "pattern": "firstlast@domain",
+                  "status": "guessed",
+                  "confidence": 32,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "vsharma@paytm.com",
+                  "pattern": "flast@domain",
+                  "status": "guessed",
+                  "confidence": 25,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                }
+              ]
+            }
           }
         }
       ]
@@ -1295,10 +2183,65 @@
           "email": {
             "address": "vidit@meesho.com",
             "status": "likely",
-            "confidence": 68,
-            "method": "mx_pattern",
-            "mxValid": true,
-            "catchAll": false
+            "confidence": 72,
+            "method": "mx_spf_dmarc_pattern",
+            "trace": {
+              "mxValid": true,
+              "mxExchange": "aspmx.l.google.com",
+              "mailProvider": "Google Workspace",
+              "hasSpf": true,
+              "hasDmarc": true,
+              "gravatarMatch": null,
+              "observedPattern": null,
+              "observedSource": null,
+              "smtpProbe": "port_25_blocked",
+              "candidates": [
+                {
+                  "address": "vidit@meesho.com",
+                  "pattern": "first@domain",
+                  "status": "likely",
+                  "confidence": 72,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "vidit.aatrey@meesho.com",
+                  "pattern": "first.last@domain",
+                  "status": "guessed",
+                  "confidence": 40,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "viditaatrey@meesho.com",
+                  "pattern": "firstlast@domain",
+                  "status": "guessed",
+                  "confidence": 32,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "vaatrey@meesho.com",
+                  "pattern": "flast@domain",
+                  "status": "guessed",
+                  "confidence": 25,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                }
+              ]
+            }
           }
         },
         {
@@ -1322,10 +2265,65 @@
           "email": {
             "address": "sanjeev@meesho.com",
             "status": "likely",
-            "confidence": 68,
-            "method": "mx_pattern",
-            "mxValid": true,
-            "catchAll": false
+            "confidence": 72,
+            "method": "mx_spf_dmarc_pattern",
+            "trace": {
+              "mxValid": true,
+              "mxExchange": "aspmx.l.google.com",
+              "mailProvider": "Google Workspace",
+              "hasSpf": true,
+              "hasDmarc": true,
+              "gravatarMatch": null,
+              "observedPattern": null,
+              "observedSource": null,
+              "smtpProbe": "port_25_blocked",
+              "candidates": [
+                {
+                  "address": "sanjeev@meesho.com",
+                  "pattern": "first@domain",
+                  "status": "likely",
+                  "confidence": 72,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "sanjeev.barnwal@meesho.com",
+                  "pattern": "first.last@domain",
+                  "status": "guessed",
+                  "confidence": 40,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "sanjeevbarnwal@meesho.com",
+                  "pattern": "firstlast@domain",
+                  "status": "guessed",
+                  "confidence": 32,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "sbarnwal@meesho.com",
+                  "pattern": "flast@domain",
+                  "status": "guessed",
+                  "confidence": 25,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                }
+              ]
+            }
           }
         }
       ]
@@ -1380,10 +2378,65 @@
           "email": {
             "address": "peyush@lenskart.com",
             "status": "likely",
-            "confidence": 68,
-            "method": "mx_pattern",
-            "mxValid": true,
-            "catchAll": false
+            "confidence": 72,
+            "method": "mx_spf_dmarc_pattern",
+            "trace": {
+              "mxValid": true,
+              "mxExchange": "mxb-00ac8d01.gslb.pphosted.com",
+              "mailProvider": "Enterprise Gateway",
+              "hasSpf": true,
+              "hasDmarc": true,
+              "gravatarMatch": null,
+              "observedPattern": null,
+              "observedSource": null,
+              "smtpProbe": "port_25_blocked",
+              "candidates": [
+                {
+                  "address": "peyush@lenskart.com",
+                  "pattern": "first@domain",
+                  "status": "likely",
+                  "confidence": 72,
+                  "signals": [
+                    "MX:Enterprise Gateway",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "peyush.bansal@lenskart.com",
+                  "pattern": "first.last@domain",
+                  "status": "guessed",
+                  "confidence": 40,
+                  "signals": [
+                    "MX:Enterprise Gateway",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "peyushbansal@lenskart.com",
+                  "pattern": "firstlast@domain",
+                  "status": "guessed",
+                  "confidence": 32,
+                  "signals": [
+                    "MX:Enterprise Gateway",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "pbansal@lenskart.com",
+                  "pattern": "flast@domain",
+                  "status": "guessed",
+                  "confidence": 25,
+                  "signals": [
+                    "MX:Enterprise Gateway",
+                    "SPF",
+                    "DMARC"
+                  ]
+                }
+              ]
+            }
           }
         }
       ]
@@ -1432,10 +2485,65 @@
           "email": {
             "address": "falguni@nykaa.com",
             "status": "likely",
-            "confidence": 68,
-            "method": "mx_pattern",
-            "mxValid": true,
-            "catchAll": false
+            "confidence": 72,
+            "method": "mx_spf_dmarc_pattern",
+            "trace": {
+              "mxValid": true,
+              "mxExchange": "mxb-00a39001.gslb.pphosted.com",
+              "mailProvider": "Enterprise Gateway",
+              "hasSpf": true,
+              "hasDmarc": true,
+              "gravatarMatch": null,
+              "observedPattern": null,
+              "observedSource": null,
+              "smtpProbe": "port_25_blocked",
+              "candidates": [
+                {
+                  "address": "falguni@nykaa.com",
+                  "pattern": "first@domain",
+                  "status": "likely",
+                  "confidence": 72,
+                  "signals": [
+                    "MX:Enterprise Gateway",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "falguni.nayar@nykaa.com",
+                  "pattern": "first.last@domain",
+                  "status": "guessed",
+                  "confidence": 40,
+                  "signals": [
+                    "MX:Enterprise Gateway",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "falguninayar@nykaa.com",
+                  "pattern": "firstlast@domain",
+                  "status": "guessed",
+                  "confidence": 32,
+                  "signals": [
+                    "MX:Enterprise Gateway",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "fnayar@nykaa.com",
+                  "pattern": "flast@domain",
+                  "status": "guessed",
+                  "confidence": 25,
+                  "signals": [
+                    "MX:Enterprise Gateway",
+                    "SPF",
+                    "DMARC"
+                  ]
+                }
+              ]
+            }
           }
         }
       ]
@@ -1484,10 +2592,65 @@
           "email": {
             "address": "tarun@atherenergy.com",
             "status": "likely",
-            "confidence": 68,
-            "method": "mx_pattern",
-            "mxValid": true,
-            "catchAll": false
+            "confidence": 72,
+            "method": "mx_spf_dmarc_pattern",
+            "trace": {
+              "mxValid": true,
+              "mxExchange": "aspmx.l.google.com",
+              "mailProvider": "Google Workspace",
+              "hasSpf": true,
+              "hasDmarc": true,
+              "gravatarMatch": null,
+              "observedPattern": null,
+              "observedSource": null,
+              "smtpProbe": "port_25_blocked",
+              "candidates": [
+                {
+                  "address": "tarun@atherenergy.com",
+                  "pattern": "first@domain",
+                  "status": "likely",
+                  "confidence": 72,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "tarun.mehta@atherenergy.com",
+                  "pattern": "first.last@domain",
+                  "status": "guessed",
+                  "confidence": 40,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "tarunmehta@atherenergy.com",
+                  "pattern": "firstlast@domain",
+                  "status": "guessed",
+                  "confidence": 32,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "tmehta@atherenergy.com",
+                  "pattern": "flast@domain",
+                  "status": "guessed",
+                  "confidence": 25,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                }
+              ]
+            }
           }
         },
         {
@@ -1510,11 +2673,67 @@
           ],
           "email": {
             "address": "swapnil@atherenergy.com",
-            "status": "likely",
-            "confidence": 68,
-            "method": "mx_pattern",
-            "mxValid": true,
-            "catchAll": false
+            "status": "verified",
+            "confidence": 92,
+            "method": "gravatar_md5_https+mx",
+            "trace": {
+              "mxValid": true,
+              "mxExchange": "aspmx.l.google.com",
+              "mailProvider": "Google Workspace",
+              "hasSpf": true,
+              "hasDmarc": true,
+              "gravatarMatch": "swapnil@atherenergy.com",
+              "observedPattern": null,
+              "observedSource": null,
+              "smtpProbe": "port_25_blocked",
+              "candidates": [
+                {
+                  "address": "swapnil@atherenergy.com",
+                  "pattern": "first@domain",
+                  "status": "verified",
+                  "confidence": 92,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC",
+                    "Gravatar:HTTP_200"
+                  ]
+                },
+                {
+                  "address": "swapnil.jain@atherenergy.com",
+                  "pattern": "first.last@domain",
+                  "status": "guessed",
+                  "confidence": 40,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "swapniljain@atherenergy.com",
+                  "pattern": "firstlast@domain",
+                  "status": "guessed",
+                  "confidence": 32,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "sjain@atherenergy.com",
+                  "pattern": "flast@domain",
+                  "status": "guessed",
+                  "confidence": 25,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                }
+              ]
+            }
           }
         }
       ]
@@ -1569,10 +2788,65 @@
           "email": {
             "address": "bhavish@olaelectric.com",
             "status": "likely",
-            "confidence": 68,
-            "method": "mx_pattern",
-            "mxValid": true,
-            "catchAll": false
+            "confidence": 72,
+            "method": "mx_spf_dmarc_pattern",
+            "trace": {
+              "mxValid": true,
+              "mxExchange": "aspmx.l.google.com",
+              "mailProvider": "Google Workspace",
+              "hasSpf": true,
+              "hasDmarc": true,
+              "gravatarMatch": null,
+              "observedPattern": "security.txt (ir@olaelectric.com)",
+              "observedSource": "https://olaelectric.com/.well-known/security.txt",
+              "smtpProbe": "port_25_blocked",
+              "candidates": [
+                {
+                  "address": "bhavish@olaelectric.com",
+                  "pattern": "first@domain",
+                  "status": "likely",
+                  "confidence": 72,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "bhavish.aggarwal@olaelectric.com",
+                  "pattern": "first.last@domain",
+                  "status": "guessed",
+                  "confidence": 40,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "bhavishaggarwal@olaelectric.com",
+                  "pattern": "firstlast@domain",
+                  "status": "guessed",
+                  "confidence": 32,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "baggarwal@olaelectric.com",
+                  "pattern": "flast@domain",
+                  "status": "guessed",
+                  "confidence": 25,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                }
+              ]
+            }
           }
         }
       ]
@@ -1621,10 +2895,65 @@
           "email": {
             "address": "vikram@cars24.com",
             "status": "likely",
-            "confidence": 68,
-            "method": "mx_pattern",
-            "mxValid": true,
-            "catchAll": false
+            "confidence": 72,
+            "method": "mx_spf_dmarc_pattern",
+            "trace": {
+              "mxValid": true,
+              "mxExchange": "aspmx.l.google.com",
+              "mailProvider": "Google Workspace",
+              "hasSpf": true,
+              "hasDmarc": true,
+              "gravatarMatch": null,
+              "observedPattern": null,
+              "observedSource": null,
+              "smtpProbe": "port_25_blocked",
+              "candidates": [
+                {
+                  "address": "vikram@cars24.com",
+                  "pattern": "first@domain",
+                  "status": "likely",
+                  "confidence": 72,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "vikram.chopra@cars24.com",
+                  "pattern": "first.last@domain",
+                  "status": "guessed",
+                  "confidence": 40,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "vikramchopra@cars24.com",
+                  "pattern": "firstlast@domain",
+                  "status": "guessed",
+                  "confidence": 32,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "vchopra@cars24.com",
+                  "pattern": "flast@domain",
+                  "status": "guessed",
+                  "confidence": 25,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                }
+              ]
+            }
           }
         },
         {
@@ -1648,10 +2977,65 @@
           "email": {
             "address": "mehul@cars24.com",
             "status": "likely",
-            "confidence": 68,
-            "method": "mx_pattern",
-            "mxValid": true,
-            "catchAll": false
+            "confidence": 72,
+            "method": "mx_spf_dmarc_pattern",
+            "trace": {
+              "mxValid": true,
+              "mxExchange": "aspmx.l.google.com",
+              "mailProvider": "Google Workspace",
+              "hasSpf": true,
+              "hasDmarc": true,
+              "gravatarMatch": null,
+              "observedPattern": null,
+              "observedSource": null,
+              "smtpProbe": "port_25_blocked",
+              "candidates": [
+                {
+                  "address": "mehul@cars24.com",
+                  "pattern": "first@domain",
+                  "status": "likely",
+                  "confidence": 72,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "mehul.agrawal@cars24.com",
+                  "pattern": "first.last@domain",
+                  "status": "guessed",
+                  "confidence": 40,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "mehulagrawal@cars24.com",
+                  "pattern": "firstlast@domain",
+                  "status": "guessed",
+                  "confidence": 32,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "magrawal@cars24.com",
+                  "pattern": "flast@domain",
+                  "status": "guessed",
+                  "confidence": 25,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                }
+              ]
+            }
           }
         },
         {
@@ -1675,10 +3059,65 @@
           "email": {
             "address": "gajendra@cars24.com",
             "status": "likely",
-            "confidence": 68,
-            "method": "mx_pattern",
-            "mxValid": true,
-            "catchAll": false
+            "confidence": 72,
+            "method": "mx_spf_dmarc_pattern",
+            "trace": {
+              "mxValid": true,
+              "mxExchange": "aspmx.l.google.com",
+              "mailProvider": "Google Workspace",
+              "hasSpf": true,
+              "hasDmarc": true,
+              "gravatarMatch": null,
+              "observedPattern": null,
+              "observedSource": null,
+              "smtpProbe": "port_25_blocked",
+              "candidates": [
+                {
+                  "address": "gajendra@cars24.com",
+                  "pattern": "first@domain",
+                  "status": "likely",
+                  "confidence": 72,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "gajendra.jangid@cars24.com",
+                  "pattern": "first.last@domain",
+                  "status": "guessed",
+                  "confidence": 40,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "gajendrajangid@cars24.com",
+                  "pattern": "firstlast@domain",
+                  "status": "guessed",
+                  "confidence": 32,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "gjangid@cars24.com",
+                  "pattern": "flast@domain",
+                  "status": "guessed",
+                  "confidence": 25,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                }
+              ]
+            }
           }
         }
       ]
@@ -1727,10 +3166,65 @@
           "email": {
             "address": "abhiraj@urbancompany.com",
             "status": "likely",
-            "confidence": 68,
-            "method": "mx_pattern",
-            "mxValid": true,
-            "catchAll": false
+            "confidence": 72,
+            "method": "mx_spf_dmarc_pattern",
+            "trace": {
+              "mxValid": true,
+              "mxExchange": "aspmx.l.google.com",
+              "mailProvider": "Google Workspace",
+              "hasSpf": true,
+              "hasDmarc": true,
+              "gravatarMatch": null,
+              "observedPattern": null,
+              "observedSource": null,
+              "smtpProbe": "port_25_blocked",
+              "candidates": [
+                {
+                  "address": "abhiraj@urbancompany.com",
+                  "pattern": "first@domain",
+                  "status": "likely",
+                  "confidence": 72,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "abhiraj.bhal@urbancompany.com",
+                  "pattern": "first.last@domain",
+                  "status": "guessed",
+                  "confidence": 40,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "abhirajbhal@urbancompany.com",
+                  "pattern": "firstlast@domain",
+                  "status": "guessed",
+                  "confidence": 32,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "abhal@urbancompany.com",
+                  "pattern": "flast@domain",
+                  "status": "guessed",
+                  "confidence": 25,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                }
+              ]
+            }
           }
         },
         {
@@ -1754,10 +3248,65 @@
           "email": {
             "address": "varun@urbancompany.com",
             "status": "likely",
-            "confidence": 68,
-            "method": "mx_pattern",
-            "mxValid": true,
-            "catchAll": false
+            "confidence": 72,
+            "method": "mx_spf_dmarc_pattern",
+            "trace": {
+              "mxValid": true,
+              "mxExchange": "aspmx.l.google.com",
+              "mailProvider": "Google Workspace",
+              "hasSpf": true,
+              "hasDmarc": true,
+              "gravatarMatch": null,
+              "observedPattern": null,
+              "observedSource": null,
+              "smtpProbe": "port_25_blocked",
+              "candidates": [
+                {
+                  "address": "varun@urbancompany.com",
+                  "pattern": "first@domain",
+                  "status": "likely",
+                  "confidence": 72,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "varun.khaitan@urbancompany.com",
+                  "pattern": "first.last@domain",
+                  "status": "guessed",
+                  "confidence": 40,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "varunkhaitan@urbancompany.com",
+                  "pattern": "firstlast@domain",
+                  "status": "guessed",
+                  "confidence": 32,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "vkhaitan@urbancompany.com",
+                  "pattern": "flast@domain",
+                  "status": "guessed",
+                  "confidence": 25,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                }
+              ]
+            }
           }
         },
         {
@@ -1781,10 +3330,65 @@
           "email": {
             "address": "raghav@urbancompany.com",
             "status": "likely",
-            "confidence": 68,
-            "method": "mx_pattern",
-            "mxValid": true,
-            "catchAll": false
+            "confidence": 72,
+            "method": "mx_spf_dmarc_pattern",
+            "trace": {
+              "mxValid": true,
+              "mxExchange": "aspmx.l.google.com",
+              "mailProvider": "Google Workspace",
+              "hasSpf": true,
+              "hasDmarc": true,
+              "gravatarMatch": null,
+              "observedPattern": null,
+              "observedSource": null,
+              "smtpProbe": "port_25_blocked",
+              "candidates": [
+                {
+                  "address": "raghav@urbancompany.com",
+                  "pattern": "first@domain",
+                  "status": "likely",
+                  "confidence": 72,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "raghav.chandra@urbancompany.com",
+                  "pattern": "first.last@domain",
+                  "status": "guessed",
+                  "confidence": 40,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "raghavchandra@urbancompany.com",
+                  "pattern": "firstlast@domain",
+                  "status": "guessed",
+                  "confidence": 32,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "rchandra@urbancompany.com",
+                  "pattern": "flast@domain",
+                  "status": "guessed",
+                  "confidence": 25,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                }
+              ]
+            }
           }
         }
       ]
@@ -1833,10 +3437,65 @@
           "email": {
             "address": "sahil@delhivery.com",
             "status": "likely",
-            "confidence": 68,
-            "method": "mx_pattern",
-            "mxValid": true,
-            "catchAll": false
+            "confidence": 72,
+            "method": "mx_spf_dmarc_pattern",
+            "trace": {
+              "mxValid": true,
+              "mxExchange": "aspmx.l.google.com",
+              "mailProvider": "Google Workspace",
+              "hasSpf": true,
+              "hasDmarc": true,
+              "gravatarMatch": null,
+              "observedPattern": null,
+              "observedSource": null,
+              "smtpProbe": "port_25_blocked",
+              "candidates": [
+                {
+                  "address": "sahil@delhivery.com",
+                  "pattern": "first@domain",
+                  "status": "likely",
+                  "confidence": 72,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "sahil.barua@delhivery.com",
+                  "pattern": "first.last@domain",
+                  "status": "guessed",
+                  "confidence": 40,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "sahilbarua@delhivery.com",
+                  "pattern": "firstlast@domain",
+                  "status": "guessed",
+                  "confidence": 32,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "sbarua@delhivery.com",
+                  "pattern": "flast@domain",
+                  "status": "guessed",
+                  "confidence": 25,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                }
+              ]
+            }
           }
         },
         {
@@ -1860,10 +3519,65 @@
           "email": {
             "address": "mohit@delhivery.com",
             "status": "likely",
-            "confidence": 68,
-            "method": "mx_pattern",
-            "mxValid": true,
-            "catchAll": false
+            "confidence": 72,
+            "method": "mx_spf_dmarc_pattern",
+            "trace": {
+              "mxValid": true,
+              "mxExchange": "aspmx.l.google.com",
+              "mailProvider": "Google Workspace",
+              "hasSpf": true,
+              "hasDmarc": true,
+              "gravatarMatch": null,
+              "observedPattern": null,
+              "observedSource": null,
+              "smtpProbe": "port_25_blocked",
+              "candidates": [
+                {
+                  "address": "mohit@delhivery.com",
+                  "pattern": "first@domain",
+                  "status": "likely",
+                  "confidence": 72,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "mohit.tandon@delhivery.com",
+                  "pattern": "first.last@domain",
+                  "status": "guessed",
+                  "confidence": 40,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "mohittandon@delhivery.com",
+                  "pattern": "firstlast@domain",
+                  "status": "guessed",
+                  "confidence": 32,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "mtandon@delhivery.com",
+                  "pattern": "flast@domain",
+                  "status": "guessed",
+                  "confidence": 25,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                }
+              ]
+            }
           }
         },
         {
@@ -1887,10 +3601,65 @@
           "email": {
             "address": "bhavesh@delhivery.com",
             "status": "likely",
-            "confidence": 68,
-            "method": "mx_pattern",
-            "mxValid": true,
-            "catchAll": false
+            "confidence": 72,
+            "method": "mx_spf_dmarc_pattern",
+            "trace": {
+              "mxValid": true,
+              "mxExchange": "aspmx.l.google.com",
+              "mailProvider": "Google Workspace",
+              "hasSpf": true,
+              "hasDmarc": true,
+              "gravatarMatch": null,
+              "observedPattern": null,
+              "observedSource": null,
+              "smtpProbe": "port_25_blocked",
+              "candidates": [
+                {
+                  "address": "bhavesh@delhivery.com",
+                  "pattern": "first@domain",
+                  "status": "likely",
+                  "confidence": 72,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "bhavesh.manglani@delhivery.com",
+                  "pattern": "first.last@domain",
+                  "status": "guessed",
+                  "confidence": 40,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "bhaveshmanglani@delhivery.com",
+                  "pattern": "firstlast@domain",
+                  "status": "guessed",
+                  "confidence": 32,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "bmanglani@delhivery.com",
+                  "pattern": "flast@domain",
+                  "status": "guessed",
+                  "confidence": 25,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                }
+              ]
+            }
           }
         }
       ]
@@ -1939,10 +3708,65 @@
           "email": {
             "address": "lokvir@pinelabs.com",
             "status": "likely",
-            "confidence": 68,
-            "method": "mx_pattern",
-            "mxValid": true,
-            "catchAll": false
+            "confidence": 72,
+            "method": "mx_spf_dmarc_pattern",
+            "trace": {
+              "mxValid": true,
+              "mxExchange": "pinelabs.in.tmes-in.trendmicro.com",
+              "mailProvider": "pinelabs.in.tmes-in.trendmicro.com",
+              "hasSpf": true,
+              "hasDmarc": true,
+              "gravatarMatch": null,
+              "observedPattern": null,
+              "observedSource": null,
+              "smtpProbe": "port_25_blocked",
+              "candidates": [
+                {
+                  "address": "lokvir@pinelabs.com",
+                  "pattern": "first@domain",
+                  "status": "likely",
+                  "confidence": 72,
+                  "signals": [
+                    "MX:pinelabs.in.tmes-in.trendmicro.com",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "lokvir.kapoor@pinelabs.com",
+                  "pattern": "first.last@domain",
+                  "status": "guessed",
+                  "confidence": 40,
+                  "signals": [
+                    "MX:pinelabs.in.tmes-in.trendmicro.com",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "lokvirkapoor@pinelabs.com",
+                  "pattern": "firstlast@domain",
+                  "status": "guessed",
+                  "confidence": 32,
+                  "signals": [
+                    "MX:pinelabs.in.tmes-in.trendmicro.com",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "lkapoor@pinelabs.com",
+                  "pattern": "flast@domain",
+                  "status": "guessed",
+                  "confidence": 25,
+                  "signals": [
+                    "MX:pinelabs.in.tmes-in.trendmicro.com",
+                    "SPF",
+                    "DMARC"
+                  ]
+                }
+              ]
+            }
           }
         },
         {
@@ -1966,10 +3790,65 @@
           "email": {
             "address": "rajul@pinelabs.com",
             "status": "likely",
-            "confidence": 68,
-            "method": "mx_pattern",
-            "mxValid": true,
-            "catchAll": false
+            "confidence": 72,
+            "method": "mx_spf_dmarc_pattern",
+            "trace": {
+              "mxValid": true,
+              "mxExchange": "pinelabs.in.tmes-in.trendmicro.com",
+              "mailProvider": "pinelabs.in.tmes-in.trendmicro.com",
+              "hasSpf": true,
+              "hasDmarc": true,
+              "gravatarMatch": null,
+              "observedPattern": null,
+              "observedSource": null,
+              "smtpProbe": "port_25_blocked",
+              "candidates": [
+                {
+                  "address": "rajul@pinelabs.com",
+                  "pattern": "first@domain",
+                  "status": "likely",
+                  "confidence": 72,
+                  "signals": [
+                    "MX:pinelabs.in.tmes-in.trendmicro.com",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "rajul.garg@pinelabs.com",
+                  "pattern": "first.last@domain",
+                  "status": "guessed",
+                  "confidence": 40,
+                  "signals": [
+                    "MX:pinelabs.in.tmes-in.trendmicro.com",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "rajulgarg@pinelabs.com",
+                  "pattern": "firstlast@domain",
+                  "status": "guessed",
+                  "confidence": 32,
+                  "signals": [
+                    "MX:pinelabs.in.tmes-in.trendmicro.com",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "rgarg@pinelabs.com",
+                  "pattern": "flast@domain",
+                  "status": "guessed",
+                  "confidence": 25,
+                  "signals": [
+                    "MX:pinelabs.in.tmes-in.trendmicro.com",
+                    "SPF",
+                    "DMARC"
+                  ]
+                }
+              ]
+            }
           }
         }
       ]
@@ -2018,10 +3897,65 @@
           "email": {
             "address": "ashneer@bharatpe.com",
             "status": "likely",
-            "confidence": 68,
-            "method": "mx_pattern",
-            "mxValid": true,
-            "catchAll": false
+            "confidence": 72,
+            "method": "mx_spf_dmarc_pattern",
+            "trace": {
+              "mxValid": true,
+              "mxExchange": "aspmx.l.google.com",
+              "mailProvider": "Google Workspace",
+              "hasSpf": true,
+              "hasDmarc": true,
+              "gravatarMatch": null,
+              "observedPattern": null,
+              "observedSource": null,
+              "smtpProbe": "port_25_blocked",
+              "candidates": [
+                {
+                  "address": "ashneer@bharatpe.com",
+                  "pattern": "first@domain",
+                  "status": "likely",
+                  "confidence": 72,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "ashneer.grover@bharatpe.com",
+                  "pattern": "first.last@domain",
+                  "status": "guessed",
+                  "confidence": 40,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "ashneergrover@bharatpe.com",
+                  "pattern": "firstlast@domain",
+                  "status": "guessed",
+                  "confidence": 32,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "agrover@bharatpe.com",
+                  "pattern": "flast@domain",
+                  "status": "guessed",
+                  "confidence": 25,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                }
+              ]
+            }
           }
         },
         {
@@ -2045,10 +3979,65 @@
           "email": {
             "address": "shashvat@bharatpe.com",
             "status": "likely",
-            "confidence": 68,
-            "method": "mx_pattern",
-            "mxValid": true,
-            "catchAll": false
+            "confidence": 72,
+            "method": "mx_spf_dmarc_pattern",
+            "trace": {
+              "mxValid": true,
+              "mxExchange": "aspmx.l.google.com",
+              "mailProvider": "Google Workspace",
+              "hasSpf": true,
+              "hasDmarc": true,
+              "gravatarMatch": null,
+              "observedPattern": null,
+              "observedSource": null,
+              "smtpProbe": "port_25_blocked",
+              "candidates": [
+                {
+                  "address": "shashvat@bharatpe.com",
+                  "pattern": "first@domain",
+                  "status": "likely",
+                  "confidence": 72,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "shashvat.nakrani@bharatpe.com",
+                  "pattern": "first.last@domain",
+                  "status": "guessed",
+                  "confidence": 40,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "shashvatnakrani@bharatpe.com",
+                  "pattern": "firstlast@domain",
+                  "status": "guessed",
+                  "confidence": 32,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "snakrani@bharatpe.com",
+                  "pattern": "flast@domain",
+                  "status": "guessed",
+                  "confidence": 25,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                }
+              ]
+            }
           }
         },
         {
@@ -2072,10 +4061,65 @@
           "email": {
             "address": "bhavik@bharatpe.com",
             "status": "likely",
-            "confidence": 68,
-            "method": "mx_pattern",
-            "mxValid": true,
-            "catchAll": false
+            "confidence": 72,
+            "method": "mx_spf_dmarc_pattern",
+            "trace": {
+              "mxValid": true,
+              "mxExchange": "aspmx.l.google.com",
+              "mailProvider": "Google Workspace",
+              "hasSpf": true,
+              "hasDmarc": true,
+              "gravatarMatch": null,
+              "observedPattern": null,
+              "observedSource": null,
+              "smtpProbe": "port_25_blocked",
+              "candidates": [
+                {
+                  "address": "bhavik@bharatpe.com",
+                  "pattern": "first@domain",
+                  "status": "likely",
+                  "confidence": 72,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "bhavik.koladiya@bharatpe.com",
+                  "pattern": "first.last@domain",
+                  "status": "guessed",
+                  "confidence": 40,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "bhavikkoladiya@bharatpe.com",
+                  "pattern": "firstlast@domain",
+                  "status": "guessed",
+                  "confidence": 32,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "bkoladiya@bharatpe.com",
+                  "pattern": "flast@domain",
+                  "status": "guessed",
+                  "confidence": 25,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                }
+              ]
+            }
           }
         }
       ]
@@ -2124,10 +4168,65 @@
           "email": {
             "address": "gaurav@unacademy.com",
             "status": "likely",
-            "confidence": 68,
-            "method": "mx_pattern",
-            "mxValid": true,
-            "catchAll": false
+            "confidence": 72,
+            "method": "mx_spf_dmarc_pattern",
+            "trace": {
+              "mxValid": true,
+              "mxExchange": "aspmx.l.google.com",
+              "mailProvider": "Google Workspace",
+              "hasSpf": true,
+              "hasDmarc": true,
+              "gravatarMatch": null,
+              "observedPattern": null,
+              "observedSource": null,
+              "smtpProbe": "port_25_blocked",
+              "candidates": [
+                {
+                  "address": "gaurav@unacademy.com",
+                  "pattern": "first@domain",
+                  "status": "likely",
+                  "confidence": 72,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "gaurav.munjal@unacademy.com",
+                  "pattern": "first.last@domain",
+                  "status": "guessed",
+                  "confidence": 40,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "gauravmunjal@unacademy.com",
+                  "pattern": "firstlast@domain",
+                  "status": "guessed",
+                  "confidence": 32,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "gmunjal@unacademy.com",
+                  "pattern": "flast@domain",
+                  "status": "guessed",
+                  "confidence": 25,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                }
+              ]
+            }
           }
         },
         {
@@ -2151,10 +4250,65 @@
           "email": {
             "address": "hemesh@unacademy.com",
             "status": "likely",
-            "confidence": 68,
-            "method": "mx_pattern",
-            "mxValid": true,
-            "catchAll": false
+            "confidence": 72,
+            "method": "mx_spf_dmarc_pattern",
+            "trace": {
+              "mxValid": true,
+              "mxExchange": "aspmx.l.google.com",
+              "mailProvider": "Google Workspace",
+              "hasSpf": true,
+              "hasDmarc": true,
+              "gravatarMatch": null,
+              "observedPattern": null,
+              "observedSource": null,
+              "smtpProbe": "port_25_blocked",
+              "candidates": [
+                {
+                  "address": "hemesh@unacademy.com",
+                  "pattern": "first@domain",
+                  "status": "likely",
+                  "confidence": 72,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "hemesh.singh@unacademy.com",
+                  "pattern": "first.last@domain",
+                  "status": "guessed",
+                  "confidence": 40,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "hemeshsingh@unacademy.com",
+                  "pattern": "firstlast@domain",
+                  "status": "guessed",
+                  "confidence": 32,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "hsingh@unacademy.com",
+                  "pattern": "flast@domain",
+                  "status": "guessed",
+                  "confidence": 25,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                }
+              ]
+            }
           }
         },
         {
@@ -2178,10 +4332,65 @@
           "email": {
             "address": "roman@unacademy.com",
             "status": "likely",
-            "confidence": 68,
-            "method": "mx_pattern",
-            "mxValid": true,
-            "catchAll": false
+            "confidence": 72,
+            "method": "mx_spf_dmarc_pattern",
+            "trace": {
+              "mxValid": true,
+              "mxExchange": "aspmx.l.google.com",
+              "mailProvider": "Google Workspace",
+              "hasSpf": true,
+              "hasDmarc": true,
+              "gravatarMatch": null,
+              "observedPattern": null,
+              "observedSource": null,
+              "smtpProbe": "port_25_blocked",
+              "candidates": [
+                {
+                  "address": "roman@unacademy.com",
+                  "pattern": "first@domain",
+                  "status": "likely",
+                  "confidence": 72,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "roman.saini@unacademy.com",
+                  "pattern": "first.last@domain",
+                  "status": "guessed",
+                  "confidence": 40,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "romansaini@unacademy.com",
+                  "pattern": "firstlast@domain",
+                  "status": "guessed",
+                  "confidence": 32,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "rsaini@unacademy.com",
+                  "pattern": "flast@domain",
+                  "status": "guessed",
+                  "confidence": 25,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                }
+              ]
+            }
           }
         }
       ]
@@ -2230,10 +4439,65 @@
           "email": {
             "address": "alakh@pw.live",
             "status": "likely",
-            "confidence": 68,
-            "method": "mx_pattern",
-            "mxValid": true,
-            "catchAll": false
+            "confidence": 72,
+            "method": "mx_spf_dmarc_pattern",
+            "trace": {
+              "mxValid": true,
+              "mxExchange": "aspmx.l.google.com",
+              "mailProvider": "Google Workspace",
+              "hasSpf": true,
+              "hasDmarc": true,
+              "gravatarMatch": null,
+              "observedPattern": null,
+              "observedSource": null,
+              "smtpProbe": "port_25_blocked",
+              "candidates": [
+                {
+                  "address": "alakh@pw.live",
+                  "pattern": "first@domain",
+                  "status": "likely",
+                  "confidence": 72,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "alakh.pandey@pw.live",
+                  "pattern": "first.last@domain",
+                  "status": "guessed",
+                  "confidence": 40,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "alakhpandey@pw.live",
+                  "pattern": "firstlast@domain",
+                  "status": "guessed",
+                  "confidence": 32,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "apandey@pw.live",
+                  "pattern": "flast@domain",
+                  "status": "guessed",
+                  "confidence": 25,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                }
+              ]
+            }
           }
         }
       ]
@@ -2282,10 +4546,65 @@
           "email": {
             "address": "beerud@gupshup.io",
             "status": "likely",
-            "confidence": 68,
-            "method": "mx_pattern",
-            "mxValid": true,
-            "catchAll": false
+            "confidence": 72,
+            "method": "mx_spf_dmarc_pattern",
+            "trace": {
+              "mxValid": true,
+              "mxExchange": "aspmx.l.google.com",
+              "mailProvider": "Google Workspace",
+              "hasSpf": true,
+              "hasDmarc": true,
+              "gravatarMatch": null,
+              "observedPattern": null,
+              "observedSource": null,
+              "smtpProbe": "port_25_blocked",
+              "candidates": [
+                {
+                  "address": "beerud@gupshup.io",
+                  "pattern": "first@domain",
+                  "status": "likely",
+                  "confidence": 72,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "beerud.sheth@gupshup.io",
+                  "pattern": "first.last@domain",
+                  "status": "guessed",
+                  "confidence": 40,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "beerudsheth@gupshup.io",
+                  "pattern": "firstlast@domain",
+                  "status": "guessed",
+                  "confidence": 32,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "bsheth@gupshup.io",
+                  "pattern": "flast@domain",
+                  "status": "guessed",
+                  "confidence": 25,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                }
+              ]
+            }
           }
         }
       ]
@@ -2515,10 +4834,65 @@
           "email": {
             "address": "jaspreet@druva.com",
             "status": "likely",
-            "confidence": 68,
-            "method": "mx_pattern",
-            "mxValid": true,
-            "catchAll": false
+            "confidence": 72,
+            "method": "mx_spf_dmarc_pattern",
+            "trace": {
+              "mxValid": true,
+              "mxExchange": "smtp.google.com",
+              "mailProvider": "Google Workspace",
+              "hasSpf": true,
+              "hasDmarc": true,
+              "gravatarMatch": null,
+              "observedPattern": null,
+              "observedSource": null,
+              "smtpProbe": "port_25_blocked",
+              "candidates": [
+                {
+                  "address": "jaspreet@druva.com",
+                  "pattern": "first@domain",
+                  "status": "likely",
+                  "confidence": 72,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "jaspreet.singh@druva.com",
+                  "pattern": "first.last@domain",
+                  "status": "guessed",
+                  "confidence": 40,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "jaspreetsingh@druva.com",
+                  "pattern": "firstlast@domain",
+                  "status": "guessed",
+                  "confidence": 32,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "jsingh@druva.com",
+                  "pattern": "flast@domain",
+                  "status": "guessed",
+                  "confidence": 25,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                }
+              ]
+            }
           }
         },
         {
@@ -2542,10 +4916,65 @@
           "email": {
             "address": "milind@druva.com",
             "status": "likely",
-            "confidence": 68,
-            "method": "mx_pattern",
-            "mxValid": true,
-            "catchAll": false
+            "confidence": 72,
+            "method": "mx_spf_dmarc_pattern",
+            "trace": {
+              "mxValid": true,
+              "mxExchange": "smtp.google.com",
+              "mailProvider": "Google Workspace",
+              "hasSpf": true,
+              "hasDmarc": true,
+              "gravatarMatch": null,
+              "observedPattern": null,
+              "observedSource": null,
+              "smtpProbe": "port_25_blocked",
+              "candidates": [
+                {
+                  "address": "milind@druva.com",
+                  "pattern": "first@domain",
+                  "status": "likely",
+                  "confidence": 72,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "milind.borate@druva.com",
+                  "pattern": "first.last@domain",
+                  "status": "guessed",
+                  "confidence": 40,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "milindborate@druva.com",
+                  "pattern": "firstlast@domain",
+                  "status": "guessed",
+                  "confidence": 32,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "mborate@druva.com",
+                  "pattern": "flast@domain",
+                  "status": "guessed",
+                  "confidence": 25,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                }
+              ]
+            }
           }
         },
         {
@@ -2569,10 +4998,65 @@
           "email": {
             "address": "ramani@druva.com",
             "status": "likely",
-            "confidence": 68,
-            "method": "mx_pattern",
-            "mxValid": true,
-            "catchAll": false
+            "confidence": 72,
+            "method": "mx_spf_dmarc_pattern",
+            "trace": {
+              "mxValid": true,
+              "mxExchange": "smtp.google.com",
+              "mailProvider": "Google Workspace",
+              "hasSpf": true,
+              "hasDmarc": true,
+              "gravatarMatch": null,
+              "observedPattern": null,
+              "observedSource": null,
+              "smtpProbe": "port_25_blocked",
+              "candidates": [
+                {
+                  "address": "ramani@druva.com",
+                  "pattern": "first@domain",
+                  "status": "likely",
+                  "confidence": 72,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "ramani.kothandaraman@druva.com",
+                  "pattern": "first.last@domain",
+                  "status": "guessed",
+                  "confidence": 40,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "ramanikothandaraman@druva.com",
+                  "pattern": "firstlast@domain",
+                  "status": "guessed",
+                  "confidence": 32,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "rkothandaraman@druva.com",
+                  "pattern": "flast@domain",
+                  "status": "guessed",
+                  "confidence": 25,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                }
+              ]
+            }
           }
         }
       ]
@@ -2928,10 +5412,65 @@
           "email": {
             "address": "naveen@inmobi.com",
             "status": "likely",
-            "confidence": 68,
-            "method": "mx_pattern",
-            "mxValid": true,
-            "catchAll": false
+            "confidence": 72,
+            "method": "mx_spf_dmarc_pattern",
+            "trace": {
+              "mxValid": true,
+              "mxExchange": "inmobi-com.mail.protection.outlook.com",
+              "mailProvider": "Microsoft 365",
+              "hasSpf": true,
+              "hasDmarc": true,
+              "gravatarMatch": null,
+              "observedPattern": null,
+              "observedSource": null,
+              "smtpProbe": "port_25_blocked",
+              "candidates": [
+                {
+                  "address": "naveen@inmobi.com",
+                  "pattern": "first@domain",
+                  "status": "likely",
+                  "confidence": 72,
+                  "signals": [
+                    "MX:Microsoft 365",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "naveen.tewari@inmobi.com",
+                  "pattern": "first.last@domain",
+                  "status": "guessed",
+                  "confidence": 40,
+                  "signals": [
+                    "MX:Microsoft 365",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "naveentewari@inmobi.com",
+                  "pattern": "firstlast@domain",
+                  "status": "guessed",
+                  "confidence": 32,
+                  "signals": [
+                    "MX:Microsoft 365",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "ntewari@inmobi.com",
+                  "pattern": "flast@domain",
+                  "status": "guessed",
+                  "confidence": 25,
+                  "signals": [
+                    "MX:Microsoft 365",
+                    "SPF",
+                    "DMARC"
+                  ]
+                }
+              ]
+            }
           }
         }
       ]
@@ -2980,10 +5519,65 @@
           "email": {
             "address": "yashish@policybazaar.com",
             "status": "likely",
-            "confidence": 68,
-            "method": "mx_pattern",
-            "mxValid": true,
-            "catchAll": false
+            "confidence": 72,
+            "method": "mx_spf_dmarc_pattern",
+            "trace": {
+              "mxValid": true,
+              "mxExchange": "pbpartner.in.tmes-in.trendmicro.com",
+              "mailProvider": "pbpartner.in.tmes-in.trendmicro.com",
+              "hasSpf": true,
+              "hasDmarc": true,
+              "gravatarMatch": null,
+              "observedPattern": null,
+              "observedSource": null,
+              "smtpProbe": "port_25_blocked",
+              "candidates": [
+                {
+                  "address": "yashish@policybazaar.com",
+                  "pattern": "first@domain",
+                  "status": "likely",
+                  "confidence": 72,
+                  "signals": [
+                    "MX:pbpartner.in.tmes-in.trendmicro.com",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "yashish.dahiya@policybazaar.com",
+                  "pattern": "first.last@domain",
+                  "status": "guessed",
+                  "confidence": 40,
+                  "signals": [
+                    "MX:pbpartner.in.tmes-in.trendmicro.com",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "yashishdahiya@policybazaar.com",
+                  "pattern": "firstlast@domain",
+                  "status": "guessed",
+                  "confidence": 32,
+                  "signals": [
+                    "MX:pbpartner.in.tmes-in.trendmicro.com",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "ydahiya@policybazaar.com",
+                  "pattern": "flast@domain",
+                  "status": "guessed",
+                  "confidence": 25,
+                  "signals": [
+                    "MX:pbpartner.in.tmes-in.trendmicro.com",
+                    "SPF",
+                    "DMARC"
+                  ]
+                }
+              ]
+            }
           }
         },
         {
@@ -3007,10 +5601,65 @@
           "email": {
             "address": "alok@policybazaar.com",
             "status": "likely",
-            "confidence": 68,
-            "method": "mx_pattern",
-            "mxValid": true,
-            "catchAll": false
+            "confidence": 72,
+            "method": "mx_spf_dmarc_pattern",
+            "trace": {
+              "mxValid": true,
+              "mxExchange": "pbpartner.in.tmes-in.trendmicro.com",
+              "mailProvider": "pbpartner.in.tmes-in.trendmicro.com",
+              "hasSpf": true,
+              "hasDmarc": true,
+              "gravatarMatch": null,
+              "observedPattern": null,
+              "observedSource": null,
+              "smtpProbe": "port_25_blocked",
+              "candidates": [
+                {
+                  "address": "alok@policybazaar.com",
+                  "pattern": "first@domain",
+                  "status": "likely",
+                  "confidence": 72,
+                  "signals": [
+                    "MX:pbpartner.in.tmes-in.trendmicro.com",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "alok.bansal@policybazaar.com",
+                  "pattern": "first.last@domain",
+                  "status": "guessed",
+                  "confidence": 40,
+                  "signals": [
+                    "MX:pbpartner.in.tmes-in.trendmicro.com",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "alokbansal@policybazaar.com",
+                  "pattern": "firstlast@domain",
+                  "status": "guessed",
+                  "confidence": 32,
+                  "signals": [
+                    "MX:pbpartner.in.tmes-in.trendmicro.com",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "abansal@policybazaar.com",
+                  "pattern": "flast@domain",
+                  "status": "guessed",
+                  "confidence": 25,
+                  "signals": [
+                    "MX:pbpartner.in.tmes-in.trendmicro.com",
+                    "SPF",
+                    "DMARC"
+                  ]
+                }
+              ]
+            }
           }
         },
         {
@@ -3034,10 +5683,65 @@
           "email": {
             "address": "avaneesh@policybazaar.com",
             "status": "likely",
-            "confidence": 68,
-            "method": "mx_pattern",
-            "mxValid": true,
-            "catchAll": false
+            "confidence": 72,
+            "method": "mx_spf_dmarc_pattern",
+            "trace": {
+              "mxValid": true,
+              "mxExchange": "pbpartner.in.tmes-in.trendmicro.com",
+              "mailProvider": "pbpartner.in.tmes-in.trendmicro.com",
+              "hasSpf": true,
+              "hasDmarc": true,
+              "gravatarMatch": null,
+              "observedPattern": null,
+              "observedSource": null,
+              "smtpProbe": "port_25_blocked",
+              "candidates": [
+                {
+                  "address": "avaneesh@policybazaar.com",
+                  "pattern": "first@domain",
+                  "status": "likely",
+                  "confidence": 72,
+                  "signals": [
+                    "MX:pbpartner.in.tmes-in.trendmicro.com",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "avaneesh.nirjar@policybazaar.com",
+                  "pattern": "first.last@domain",
+                  "status": "guessed",
+                  "confidence": 40,
+                  "signals": [
+                    "MX:pbpartner.in.tmes-in.trendmicro.com",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "avaneeshnirjar@policybazaar.com",
+                  "pattern": "firstlast@domain",
+                  "status": "guessed",
+                  "confidence": 32,
+                  "signals": [
+                    "MX:pbpartner.in.tmes-in.trendmicro.com",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "anirjar@policybazaar.com",
+                  "pattern": "flast@domain",
+                  "status": "guessed",
+                  "confidence": 25,
+                  "signals": [
+                    "MX:pbpartner.in.tmes-in.trendmicro.com",
+                    "SPF",
+                    "DMARC"
+                  ]
+                }
+              ]
+            }
           }
         }
       ]
@@ -3387,10 +6091,65 @@
           "email": {
             "address": "vivek@sarvam.ai",
             "status": "likely",
-            "confidence": 68,
-            "method": "mx_pattern",
-            "mxValid": true,
-            "catchAll": false
+            "confidence": 72,
+            "method": "mx_spf_dmarc_pattern",
+            "trace": {
+              "mxValid": true,
+              "mxExchange": "smtp.google.com",
+              "mailProvider": "Google Workspace",
+              "hasSpf": true,
+              "hasDmarc": true,
+              "gravatarMatch": null,
+              "observedPattern": null,
+              "observedSource": null,
+              "smtpProbe": "port_25_blocked",
+              "candidates": [
+                {
+                  "address": "vivek@sarvam.ai",
+                  "pattern": "first@domain",
+                  "status": "likely",
+                  "confidence": 72,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "vivek.raghavan@sarvam.ai",
+                  "pattern": "first.last@domain",
+                  "status": "guessed",
+                  "confidence": 40,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "vivekraghavan@sarvam.ai",
+                  "pattern": "firstlast@domain",
+                  "status": "guessed",
+                  "confidence": 32,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "vraghavan@sarvam.ai",
+                  "pattern": "flast@domain",
+                  "status": "guessed",
+                  "confidence": 25,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                }
+              ]
+            }
           }
         },
         {
@@ -3414,10 +6173,65 @@
           "email": {
             "address": "pratyush@sarvam.ai",
             "status": "likely",
-            "confidence": 68,
-            "method": "mx_pattern",
-            "mxValid": true,
-            "catchAll": false
+            "confidence": 72,
+            "method": "mx_spf_dmarc_pattern",
+            "trace": {
+              "mxValid": true,
+              "mxExchange": "smtp.google.com",
+              "mailProvider": "Google Workspace",
+              "hasSpf": true,
+              "hasDmarc": true,
+              "gravatarMatch": null,
+              "observedPattern": null,
+              "observedSource": null,
+              "smtpProbe": "port_25_blocked",
+              "candidates": [
+                {
+                  "address": "pratyush@sarvam.ai",
+                  "pattern": "first@domain",
+                  "status": "likely",
+                  "confidence": 72,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "pratyush.kumar@sarvam.ai",
+                  "pattern": "first.last@domain",
+                  "status": "guessed",
+                  "confidence": 40,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "pratyushkumar@sarvam.ai",
+                  "pattern": "firstlast@domain",
+                  "status": "guessed",
+                  "confidence": 32,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "pkumar@sarvam.ai",
+                  "pattern": "flast@domain",
+                  "status": "guessed",
+                  "confidence": 25,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                }
+              ]
+            }
           }
         }
       ]
@@ -3466,10 +6280,65 @@
           "email": {
             "address": "awais@pixxel.space",
             "status": "likely",
-            "confidence": 68,
-            "method": "mx_pattern",
-            "mxValid": true,
-            "catchAll": false
+            "confidence": 72,
+            "method": "mx_spf_dmarc_pattern",
+            "trace": {
+              "mxValid": true,
+              "mxExchange": "smtp.google.com",
+              "mailProvider": "Google Workspace",
+              "hasSpf": true,
+              "hasDmarc": true,
+              "gravatarMatch": null,
+              "observedPattern": null,
+              "observedSource": null,
+              "smtpProbe": "port_25_blocked",
+              "candidates": [
+                {
+                  "address": "awais@pixxel.space",
+                  "pattern": "first@domain",
+                  "status": "likely",
+                  "confidence": 72,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "awais.ahmed@pixxel.space",
+                  "pattern": "first.last@domain",
+                  "status": "guessed",
+                  "confidence": 40,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "awaisahmed@pixxel.space",
+                  "pattern": "firstlast@domain",
+                  "status": "guessed",
+                  "confidence": 32,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "aahmed@pixxel.space",
+                  "pattern": "flast@domain",
+                  "status": "guessed",
+                  "confidence": 25,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                }
+              ]
+            }
           }
         },
         {
@@ -3493,10 +6362,65 @@
           "email": {
             "address": "kshitij@pixxel.space",
             "status": "likely",
-            "confidence": 68,
-            "method": "mx_pattern",
-            "mxValid": true,
-            "catchAll": false
+            "confidence": 72,
+            "method": "mx_spf_dmarc_pattern",
+            "trace": {
+              "mxValid": true,
+              "mxExchange": "smtp.google.com",
+              "mailProvider": "Google Workspace",
+              "hasSpf": true,
+              "hasDmarc": true,
+              "gravatarMatch": null,
+              "observedPattern": null,
+              "observedSource": null,
+              "smtpProbe": "port_25_blocked",
+              "candidates": [
+                {
+                  "address": "kshitij@pixxel.space",
+                  "pattern": "first@domain",
+                  "status": "likely",
+                  "confidence": 72,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "kshitij.khandelwal@pixxel.space",
+                  "pattern": "first.last@domain",
+                  "status": "guessed",
+                  "confidence": 40,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "kshitijkhandelwal@pixxel.space",
+                  "pattern": "firstlast@domain",
+                  "status": "guessed",
+                  "confidence": 32,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "kkhandelwal@pixxel.space",
+                  "pattern": "flast@domain",
+                  "status": "guessed",
+                  "confidence": 25,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                }
+              ]
+            }
           }
         }
       ]
@@ -3545,10 +6469,65 @@
           "email": {
             "address": "sridhar@zoho.com",
             "status": "likely",
-            "confidence": 68,
-            "method": "mx_pattern",
-            "mxValid": true,
-            "catchAll": false
+            "confidence": 72,
+            "method": "mx_spf_dmarc_pattern",
+            "trace": {
+              "mxValid": true,
+              "mxExchange": "smtpin.zoho.com",
+              "mailProvider": "Zoho Mail",
+              "hasSpf": true,
+              "hasDmarc": true,
+              "gravatarMatch": null,
+              "observedPattern": "security.txt (security@zohocorp.com)",
+              "observedSource": "https://zoho.com/.well-known/security.txt",
+              "smtpProbe": "port_25_blocked",
+              "candidates": [
+                {
+                  "address": "sridhar@zoho.com",
+                  "pattern": "first@domain",
+                  "status": "likely",
+                  "confidence": 72,
+                  "signals": [
+                    "MX:Zoho Mail",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "sridhar.vembu@zoho.com",
+                  "pattern": "first.last@domain",
+                  "status": "guessed",
+                  "confidence": 40,
+                  "signals": [
+                    "MX:Zoho Mail",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "sridharvembu@zoho.com",
+                  "pattern": "firstlast@domain",
+                  "status": "guessed",
+                  "confidence": 32,
+                  "signals": [
+                    "MX:Zoho Mail",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "svembu@zoho.com",
+                  "pattern": "flast@domain",
+                  "status": "guessed",
+                  "confidence": 25,
+                  "signals": [
+                    "MX:Zoho Mail",
+                    "SPF",
+                    "DMARC"
+                  ]
+                }
+              ]
+            }
           }
         },
         {
@@ -3572,10 +6551,65 @@
           "email": {
             "address": "tony@zoho.com",
             "status": "likely",
-            "confidence": 68,
-            "method": "mx_pattern",
-            "mxValid": true,
-            "catchAll": false
+            "confidence": 72,
+            "method": "mx_spf_dmarc_pattern",
+            "trace": {
+              "mxValid": true,
+              "mxExchange": "smtpin.zoho.com",
+              "mailProvider": "Zoho Mail",
+              "hasSpf": true,
+              "hasDmarc": true,
+              "gravatarMatch": null,
+              "observedPattern": "security.txt (security@zohocorp.com)",
+              "observedSource": "https://zoho.com/.well-known/security.txt",
+              "smtpProbe": "port_25_blocked",
+              "candidates": [
+                {
+                  "address": "tony@zoho.com",
+                  "pattern": "first@domain",
+                  "status": "likely",
+                  "confidence": 72,
+                  "signals": [
+                    "MX:Zoho Mail",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "tony.thomas@zoho.com",
+                  "pattern": "first.last@domain",
+                  "status": "guessed",
+                  "confidence": 40,
+                  "signals": [
+                    "MX:Zoho Mail",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "tonythomas@zoho.com",
+                  "pattern": "firstlast@domain",
+                  "status": "guessed",
+                  "confidence": 32,
+                  "signals": [
+                    "MX:Zoho Mail",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "tthomas@zoho.com",
+                  "pattern": "flast@domain",
+                  "status": "guessed",
+                  "confidence": 25,
+                  "signals": [
+                    "MX:Zoho Mail",
+                    "SPF",
+                    "DMARC"
+                  ]
+                }
+              ]
+            }
           }
         },
         {
@@ -3599,10 +6633,65 @@
           "email": {
             "address": "sreenivas@zoho.com",
             "status": "likely",
-            "confidence": 68,
-            "method": "mx_pattern",
-            "mxValid": true,
-            "catchAll": false
+            "confidence": 72,
+            "method": "mx_spf_dmarc_pattern",
+            "trace": {
+              "mxValid": true,
+              "mxExchange": "smtpin.zoho.com",
+              "mailProvider": "Zoho Mail",
+              "hasSpf": true,
+              "hasDmarc": true,
+              "gravatarMatch": null,
+              "observedPattern": "security.txt (security@zohocorp.com)",
+              "observedSource": "https://zoho.com/.well-known/security.txt",
+              "smtpProbe": "port_25_blocked",
+              "candidates": [
+                {
+                  "address": "sreenivas@zoho.com",
+                  "pattern": "first@domain",
+                  "status": "likely",
+                  "confidence": 72,
+                  "signals": [
+                    "MX:Zoho Mail",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "sreenivas.kanumuru@zoho.com",
+                  "pattern": "first.last@domain",
+                  "status": "guessed",
+                  "confidence": 40,
+                  "signals": [
+                    "MX:Zoho Mail",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "sreenivaskanumuru@zoho.com",
+                  "pattern": "firstlast@domain",
+                  "status": "guessed",
+                  "confidence": 32,
+                  "signals": [
+                    "MX:Zoho Mail",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "skanumuru@zoho.com",
+                  "pattern": "flast@domain",
+                  "status": "guessed",
+                  "confidence": 25,
+                  "signals": [
+                    "MX:Zoho Mail",
+                    "SPF",
+                    "DMARC"
+                  ]
+                }
+              ]
+            }
           }
         }
       ]
@@ -3657,10 +6746,65 @@
           "email": {
             "address": "bhavish@olacabs.com",
             "status": "likely",
-            "confidence": 68,
-            "method": "mx_pattern",
-            "mxValid": true,
-            "catchAll": false
+            "confidence": 72,
+            "method": "mx_spf_dmarc_pattern",
+            "trace": {
+              "mxValid": true,
+              "mxExchange": "aspmx.l.google.com",
+              "mailProvider": "Google Workspace",
+              "hasSpf": true,
+              "hasDmarc": true,
+              "gravatarMatch": null,
+              "observedPattern": null,
+              "observedSource": null,
+              "smtpProbe": "port_25_blocked",
+              "candidates": [
+                {
+                  "address": "bhavish@olacabs.com",
+                  "pattern": "first@domain",
+                  "status": "likely",
+                  "confidence": 72,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "bhavish.aggarwal@olacabs.com",
+                  "pattern": "first.last@domain",
+                  "status": "guessed",
+                  "confidence": 40,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "bhavishaggarwal@olacabs.com",
+                  "pattern": "firstlast@domain",
+                  "status": "guessed",
+                  "confidence": 32,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "baggarwal@olacabs.com",
+                  "pattern": "flast@domain",
+                  "status": "guessed",
+                  "confidence": 25,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                }
+              ]
+            }
           }
         }
       ]
@@ -3715,10 +6859,65 @@
           "email": {
             "address": "byju@byjus.com",
             "status": "likely",
-            "confidence": 68,
-            "method": "mx_pattern",
-            "mxValid": true,
-            "catchAll": false
+            "confidence": 72,
+            "method": "mx_spf_dmarc_pattern",
+            "trace": {
+              "mxValid": true,
+              "mxExchange": "aspmx.l.google.com",
+              "mailProvider": "Google Workspace",
+              "hasSpf": true,
+              "hasDmarc": true,
+              "gravatarMatch": null,
+              "observedPattern": null,
+              "observedSource": null,
+              "smtpProbe": "port_25_blocked",
+              "candidates": [
+                {
+                  "address": "byju@byjus.com",
+                  "pattern": "first@domain",
+                  "status": "likely",
+                  "confidence": 72,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "byju.raveendran@byjus.com",
+                  "pattern": "first.last@domain",
+                  "status": "guessed",
+                  "confidence": 40,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "byjuraveendran@byjus.com",
+                  "pattern": "firstlast@domain",
+                  "status": "guessed",
+                  "confidence": 32,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "braveendran@byjus.com",
+                  "pattern": "flast@domain",
+                  "status": "guessed",
+                  "confidence": 25,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                }
+              ]
+            }
           }
         },
         {
@@ -3748,10 +6947,65 @@
           "email": {
             "address": "divya@byjus.com",
             "status": "likely",
-            "confidence": 68,
-            "method": "mx_pattern",
-            "mxValid": true,
-            "catchAll": false
+            "confidence": 72,
+            "method": "mx_spf_dmarc_pattern",
+            "trace": {
+              "mxValid": true,
+              "mxExchange": "aspmx.l.google.com",
+              "mailProvider": "Google Workspace",
+              "hasSpf": true,
+              "hasDmarc": true,
+              "gravatarMatch": null,
+              "observedPattern": null,
+              "observedSource": null,
+              "smtpProbe": "port_25_blocked",
+              "candidates": [
+                {
+                  "address": "divya@byjus.com",
+                  "pattern": "first@domain",
+                  "status": "likely",
+                  "confidence": 72,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "divya.gokulnath@byjus.com",
+                  "pattern": "first.last@domain",
+                  "status": "guessed",
+                  "confidence": 40,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "divyagokulnath@byjus.com",
+                  "pattern": "firstlast@domain",
+                  "status": "guessed",
+                  "confidence": 32,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "dgokulnath@byjus.com",
+                  "pattern": "flast@domain",
+                  "status": "guessed",
+                  "confidence": 25,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                }
+              ]
+            }
           }
         }
       ]
@@ -3806,10 +7060,65 @@
           "email": {
             "address": "sachin@flipkart.com",
             "status": "likely",
-            "confidence": 68,
-            "method": "mx_pattern",
-            "mxValid": true,
-            "catchAll": false
+            "confidence": 72,
+            "method": "mx_spf_dmarc_pattern",
+            "trace": {
+              "mxValid": true,
+              "mxExchange": "eu-smtp-inbound-2.mimecast.com",
+              "mailProvider": "Enterprise Gateway",
+              "hasSpf": true,
+              "hasDmarc": true,
+              "gravatarMatch": null,
+              "observedPattern": null,
+              "observedSource": null,
+              "smtpProbe": "port_25_blocked",
+              "candidates": [
+                {
+                  "address": "sachin@flipkart.com",
+                  "pattern": "first@domain",
+                  "status": "likely",
+                  "confidence": 72,
+                  "signals": [
+                    "MX:Enterprise Gateway",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "sachin.bansal@flipkart.com",
+                  "pattern": "first.last@domain",
+                  "status": "guessed",
+                  "confidence": 40,
+                  "signals": [
+                    "MX:Enterprise Gateway",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "sachinbansal@flipkart.com",
+                  "pattern": "firstlast@domain",
+                  "status": "guessed",
+                  "confidence": 32,
+                  "signals": [
+                    "MX:Enterprise Gateway",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "sbansal@flipkart.com",
+                  "pattern": "flast@domain",
+                  "status": "guessed",
+                  "confidence": 25,
+                  "signals": [
+                    "MX:Enterprise Gateway",
+                    "SPF",
+                    "DMARC"
+                  ]
+                }
+              ]
+            }
           }
         },
         {
@@ -3839,10 +7148,65 @@
           "email": {
             "address": "binny@flipkart.com",
             "status": "likely",
-            "confidence": 68,
-            "method": "mx_pattern",
-            "mxValid": true,
-            "catchAll": false
+            "confidence": 72,
+            "method": "mx_spf_dmarc_pattern",
+            "trace": {
+              "mxValid": true,
+              "mxExchange": "eu-smtp-inbound-2.mimecast.com",
+              "mailProvider": "Enterprise Gateway",
+              "hasSpf": true,
+              "hasDmarc": true,
+              "gravatarMatch": null,
+              "observedPattern": null,
+              "observedSource": null,
+              "smtpProbe": "port_25_blocked",
+              "candidates": [
+                {
+                  "address": "binny@flipkart.com",
+                  "pattern": "first@domain",
+                  "status": "likely",
+                  "confidence": 72,
+                  "signals": [
+                    "MX:Enterprise Gateway",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "binny.bansal@flipkart.com",
+                  "pattern": "first.last@domain",
+                  "status": "guessed",
+                  "confidence": 40,
+                  "signals": [
+                    "MX:Enterprise Gateway",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "binnybansal@flipkart.com",
+                  "pattern": "firstlast@domain",
+                  "status": "guessed",
+                  "confidence": 32,
+                  "signals": [
+                    "MX:Enterprise Gateway",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "bbansal@flipkart.com",
+                  "pattern": "flast@domain",
+                  "status": "guessed",
+                  "confidence": 25,
+                  "signals": [
+                    "MX:Enterprise Gateway",
+                    "SPF",
+                    "DMARC"
+                  ]
+                }
+              ]
+            }
           }
         }
       ]
@@ -3891,10 +7255,65 @@
           "email": {
             "address": "deep@makemytrip.com",
             "status": "likely",
-            "confidence": 68,
-            "method": "mx_pattern",
-            "mxValid": true,
-            "catchAll": false
+            "confidence": 72,
+            "method": "mx_spf_dmarc_pattern",
+            "trace": {
+              "mxValid": true,
+              "mxExchange": "mx2.hc802-25.ap.iphmx.com",
+              "mailProvider": "mx2.hc802-25.ap.iphmx.com",
+              "hasSpf": true,
+              "hasDmarc": true,
+              "gravatarMatch": null,
+              "observedPattern": null,
+              "observedSource": null,
+              "smtpProbe": "port_25_blocked",
+              "candidates": [
+                {
+                  "address": "deep@makemytrip.com",
+                  "pattern": "first@domain",
+                  "status": "likely",
+                  "confidence": 72,
+                  "signals": [
+                    "MX:mx2.hc802-25.ap.iphmx.com",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "deep.kalra@makemytrip.com",
+                  "pattern": "first.last@domain",
+                  "status": "guessed",
+                  "confidence": 40,
+                  "signals": [
+                    "MX:mx2.hc802-25.ap.iphmx.com",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "deepkalra@makemytrip.com",
+                  "pattern": "firstlast@domain",
+                  "status": "guessed",
+                  "confidence": 32,
+                  "signals": [
+                    "MX:mx2.hc802-25.ap.iphmx.com",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "dkalra@makemytrip.com",
+                  "pattern": "flast@domain",
+                  "status": "guessed",
+                  "confidence": 25,
+                  "signals": [
+                    "MX:mx2.hc802-25.ap.iphmx.com",
+                    "SPF",
+                    "DMARC"
+                  ]
+                }
+              ]
+            }
           }
         }
       ]
@@ -3949,10 +7368,65 @@
           "email": {
             "address": "sanjeev@infoedge.in",
             "status": "likely",
-            "confidence": 68,
-            "method": "mx_pattern",
-            "mxValid": true,
-            "catchAll": false
+            "confidence": 72,
+            "method": "mx_spf_dmarc_pattern",
+            "trace": {
+              "mxValid": true,
+              "mxExchange": "infoedge-in.mail.protection.outlook.com",
+              "mailProvider": "Microsoft 365",
+              "hasSpf": true,
+              "hasDmarc": true,
+              "gravatarMatch": null,
+              "observedPattern": null,
+              "observedSource": null,
+              "smtpProbe": "port_25_blocked",
+              "candidates": [
+                {
+                  "address": "sanjeev@infoedge.in",
+                  "pattern": "first@domain",
+                  "status": "likely",
+                  "confidence": 72,
+                  "signals": [
+                    "MX:Microsoft 365",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "sanjeev.bikhchandani@infoedge.in",
+                  "pattern": "first.last@domain",
+                  "status": "guessed",
+                  "confidence": 40,
+                  "signals": [
+                    "MX:Microsoft 365",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "sanjeevbikhchandani@infoedge.in",
+                  "pattern": "firstlast@domain",
+                  "status": "guessed",
+                  "confidence": 32,
+                  "signals": [
+                    "MX:Microsoft 365",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "sbikhchandani@infoedge.in",
+                  "pattern": "flast@domain",
+                  "status": "guessed",
+                  "confidence": 25,
+                  "signals": [
+                    "MX:Microsoft 365",
+                    "SPF",
+                    "DMARC"
+                  ]
+                }
+              ]
+            }
           }
         }
       ]
@@ -4001,10 +7475,65 @@
           "email": {
             "address": "srikanth@fractal.ai",
             "status": "likely",
-            "confidence": 68,
-            "method": "mx_pattern",
-            "mxValid": true,
-            "catchAll": false
+            "confidence": 72,
+            "method": "mx_spf_dmarc_pattern",
+            "trace": {
+              "mxValid": true,
+              "mxExchange": "fractal-ai.mail.protection.outlook.com",
+              "mailProvider": "Microsoft 365",
+              "hasSpf": true,
+              "hasDmarc": true,
+              "gravatarMatch": null,
+              "observedPattern": null,
+              "observedSource": null,
+              "smtpProbe": "port_25_blocked",
+              "candidates": [
+                {
+                  "address": "srikanth@fractal.ai",
+                  "pattern": "first@domain",
+                  "status": "likely",
+                  "confidence": 72,
+                  "signals": [
+                    "MX:Microsoft 365",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "srikanth.velamakanni@fractal.ai",
+                  "pattern": "first.last@domain",
+                  "status": "guessed",
+                  "confidence": 40,
+                  "signals": [
+                    "MX:Microsoft 365",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "srikanthvelamakanni@fractal.ai",
+                  "pattern": "firstlast@domain",
+                  "status": "guessed",
+                  "confidence": 32,
+                  "signals": [
+                    "MX:Microsoft 365",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "svelamakanni@fractal.ai",
+                  "pattern": "flast@domain",
+                  "status": "guessed",
+                  "confidence": 25,
+                  "signals": [
+                    "MX:Microsoft 365",
+                    "SPF",
+                    "DMARC"
+                  ]
+                }
+              ]
+            }
           }
         },
         {
@@ -4028,10 +7557,65 @@
           "email": {
             "address": "pranay@fractal.ai",
             "status": "likely",
-            "confidence": 68,
-            "method": "mx_pattern",
-            "mxValid": true,
-            "catchAll": false
+            "confidence": 72,
+            "method": "mx_spf_dmarc_pattern",
+            "trace": {
+              "mxValid": true,
+              "mxExchange": "fractal-ai.mail.protection.outlook.com",
+              "mailProvider": "Microsoft 365",
+              "hasSpf": true,
+              "hasDmarc": true,
+              "gravatarMatch": null,
+              "observedPattern": null,
+              "observedSource": null,
+              "smtpProbe": "port_25_blocked",
+              "candidates": [
+                {
+                  "address": "pranay@fractal.ai",
+                  "pattern": "first@domain",
+                  "status": "likely",
+                  "confidence": 72,
+                  "signals": [
+                    "MX:Microsoft 365",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "pranay.agrawal@fractal.ai",
+                  "pattern": "first.last@domain",
+                  "status": "guessed",
+                  "confidence": 40,
+                  "signals": [
+                    "MX:Microsoft 365",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "pranayagrawal@fractal.ai",
+                  "pattern": "firstlast@domain",
+                  "status": "guessed",
+                  "confidence": 32,
+                  "signals": [
+                    "MX:Microsoft 365",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "pagrawal@fractal.ai",
+                  "pattern": "flast@domain",
+                  "status": "guessed",
+                  "confidence": 25,
+                  "signals": [
+                    "MX:Microsoft 365",
+                    "SPF",
+                    "DMARC"
+                  ]
+                }
+              ]
+            }
           }
         }
       ]
@@ -4078,12 +7662,68 @@
             }
           ],
           "email": {
-            "address": "abhinav@innovaccer.com",
-            "status": "likely",
-            "confidence": 68,
-            "method": "mx_pattern",
-            "mxValid": true,
-            "catchAll": false
+            "address": "abhinav.shashank@innovaccer.com",
+            "status": "verified",
+            "confidence": 92,
+            "method": "gravatar_md5_https+mx",
+            "trace": {
+              "mxValid": true,
+              "mxExchange": "us-smtp-inbound-1.mimecast.com",
+              "mailProvider": "Enterprise Gateway",
+              "hasSpf": true,
+              "hasDmarc": true,
+              "gravatarMatch": "abhinav.shashank@innovaccer.com",
+              "observedPattern": null,
+              "observedSource": null,
+              "smtpProbe": "port_25_blocked",
+              "candidates": [
+                {
+                  "address": "abhinav.shashank@innovaccer.com",
+                  "pattern": "first.last@domain",
+                  "status": "verified",
+                  "confidence": 92,
+                  "signals": [
+                    "MX:Enterprise Gateway",
+                    "SPF",
+                    "DMARC",
+                    "Gravatar:HTTP_200"
+                  ]
+                },
+                {
+                  "address": "abhinav@innovaccer.com",
+                  "pattern": "first@domain",
+                  "status": "likely",
+                  "confidence": 72,
+                  "signals": [
+                    "MX:Enterprise Gateway",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "abhinavshashank@innovaccer.com",
+                  "pattern": "firstlast@domain",
+                  "status": "guessed",
+                  "confidence": 32,
+                  "signals": [
+                    "MX:Enterprise Gateway",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "ashashank@innovaccer.com",
+                  "pattern": "flast@domain",
+                  "status": "guessed",
+                  "confidence": 25,
+                  "signals": [
+                    "MX:Enterprise Gateway",
+                    "SPF",
+                    "DMARC"
+                  ]
+                }
+              ]
+            }
           }
         },
         {
@@ -4107,10 +7747,65 @@
           "email": {
             "address": "kanav@innovaccer.com",
             "status": "likely",
-            "confidence": 68,
-            "method": "mx_pattern",
-            "mxValid": true,
-            "catchAll": false
+            "confidence": 72,
+            "method": "mx_spf_dmarc_pattern",
+            "trace": {
+              "mxValid": true,
+              "mxExchange": "us-smtp-inbound-1.mimecast.com",
+              "mailProvider": "Enterprise Gateway",
+              "hasSpf": true,
+              "hasDmarc": true,
+              "gravatarMatch": null,
+              "observedPattern": null,
+              "observedSource": null,
+              "smtpProbe": "port_25_blocked",
+              "candidates": [
+                {
+                  "address": "kanav@innovaccer.com",
+                  "pattern": "first@domain",
+                  "status": "likely",
+                  "confidence": 72,
+                  "signals": [
+                    "MX:Enterprise Gateway",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "kanav.hasija@innovaccer.com",
+                  "pattern": "first.last@domain",
+                  "status": "guessed",
+                  "confidence": 40,
+                  "signals": [
+                    "MX:Enterprise Gateway",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "kanavhasija@innovaccer.com",
+                  "pattern": "firstlast@domain",
+                  "status": "guessed",
+                  "confidence": 32,
+                  "signals": [
+                    "MX:Enterprise Gateway",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "khasija@innovaccer.com",
+                  "pattern": "flast@domain",
+                  "status": "guessed",
+                  "confidence": 25,
+                  "signals": [
+                    "MX:Enterprise Gateway",
+                    "SPF",
+                    "DMARC"
+                  ]
+                }
+              ]
+            }
           }
         },
         {
@@ -4134,10 +7829,65 @@
           "email": {
             "address": "sandeep@innovaccer.com",
             "status": "likely",
-            "confidence": 68,
-            "method": "mx_pattern",
-            "mxValid": true,
-            "catchAll": false
+            "confidence": 72,
+            "method": "mx_spf_dmarc_pattern",
+            "trace": {
+              "mxValid": true,
+              "mxExchange": "us-smtp-inbound-1.mimecast.com",
+              "mailProvider": "Enterprise Gateway",
+              "hasSpf": true,
+              "hasDmarc": true,
+              "gravatarMatch": null,
+              "observedPattern": null,
+              "observedSource": null,
+              "smtpProbe": "port_25_blocked",
+              "candidates": [
+                {
+                  "address": "sandeep@innovaccer.com",
+                  "pattern": "first@domain",
+                  "status": "likely",
+                  "confidence": 72,
+                  "signals": [
+                    "MX:Enterprise Gateway",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "sandeep.gupta@innovaccer.com",
+                  "pattern": "first.last@domain",
+                  "status": "guessed",
+                  "confidence": 40,
+                  "signals": [
+                    "MX:Enterprise Gateway",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "sandeepgupta@innovaccer.com",
+                  "pattern": "firstlast@domain",
+                  "status": "guessed",
+                  "confidence": 32,
+                  "signals": [
+                    "MX:Enterprise Gateway",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "sgupta@innovaccer.com",
+                  "pattern": "flast@domain",
+                  "status": "guessed",
+                  "confidence": 25,
+                  "signals": [
+                    "MX:Enterprise Gateway",
+                    "SPF",
+                    "DMARC"
+                  ]
+                }
+              ]
+            }
           }
         }
       ]
@@ -4186,10 +7936,65 @@
           "email": {
             "address": "mukesh@myntra.com",
             "status": "likely",
-            "confidence": 68,
-            "method": "mx_pattern",
-            "mxValid": true,
-            "catchAll": false
+            "confidence": 72,
+            "method": "mx_spf_dmarc_pattern",
+            "trace": {
+              "mxValid": true,
+              "mxExchange": "eu-smtp-inbound-2.mimecast.com",
+              "mailProvider": "Enterprise Gateway",
+              "hasSpf": true,
+              "hasDmarc": true,
+              "gravatarMatch": null,
+              "observedPattern": null,
+              "observedSource": null,
+              "smtpProbe": "port_25_blocked",
+              "candidates": [
+                {
+                  "address": "mukesh@myntra.com",
+                  "pattern": "first@domain",
+                  "status": "likely",
+                  "confidence": 72,
+                  "signals": [
+                    "MX:Enterprise Gateway",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "mukesh.bansal@myntra.com",
+                  "pattern": "first.last@domain",
+                  "status": "guessed",
+                  "confidence": 40,
+                  "signals": [
+                    "MX:Enterprise Gateway",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "mukeshbansal@myntra.com",
+                  "pattern": "firstlast@domain",
+                  "status": "guessed",
+                  "confidence": 32,
+                  "signals": [
+                    "MX:Enterprise Gateway",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "mbansal@myntra.com",
+                  "pattern": "flast@domain",
+                  "status": "guessed",
+                  "confidence": 25,
+                  "signals": [
+                    "MX:Enterprise Gateway",
+                    "SPF",
+                    "DMARC"
+                  ]
+                }
+              ]
+            }
           }
         },
         {
@@ -4213,10 +8018,65 @@
           "email": {
             "address": "vineet@myntra.com",
             "status": "likely",
-            "confidence": 68,
-            "method": "mx_pattern",
-            "mxValid": true,
-            "catchAll": false
+            "confidence": 72,
+            "method": "mx_spf_dmarc_pattern",
+            "trace": {
+              "mxValid": true,
+              "mxExchange": "eu-smtp-inbound-2.mimecast.com",
+              "mailProvider": "Enterprise Gateway",
+              "hasSpf": true,
+              "hasDmarc": true,
+              "gravatarMatch": null,
+              "observedPattern": null,
+              "observedSource": null,
+              "smtpProbe": "port_25_blocked",
+              "candidates": [
+                {
+                  "address": "vineet@myntra.com",
+                  "pattern": "first@domain",
+                  "status": "likely",
+                  "confidence": 72,
+                  "signals": [
+                    "MX:Enterprise Gateway",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "vineet.saxena@myntra.com",
+                  "pattern": "first.last@domain",
+                  "status": "guessed",
+                  "confidence": 40,
+                  "signals": [
+                    "MX:Enterprise Gateway",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "vineetsaxena@myntra.com",
+                  "pattern": "firstlast@domain",
+                  "status": "guessed",
+                  "confidence": 32,
+                  "signals": [
+                    "MX:Enterprise Gateway",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "vsaxena@myntra.com",
+                  "pattern": "flast@domain",
+                  "status": "guessed",
+                  "confidence": 25,
+                  "signals": [
+                    "MX:Enterprise Gateway",
+                    "SPF",
+                    "DMARC"
+                  ]
+                }
+              ]
+            }
           }
         },
         {
@@ -4240,10 +8100,65 @@
           "email": {
             "address": "ashutosh@myntra.com",
             "status": "likely",
-            "confidence": 68,
-            "method": "mx_pattern",
-            "mxValid": true,
-            "catchAll": false
+            "confidence": 72,
+            "method": "mx_spf_dmarc_pattern",
+            "trace": {
+              "mxValid": true,
+              "mxExchange": "eu-smtp-inbound-2.mimecast.com",
+              "mailProvider": "Enterprise Gateway",
+              "hasSpf": true,
+              "hasDmarc": true,
+              "gravatarMatch": null,
+              "observedPattern": null,
+              "observedSource": null,
+              "smtpProbe": "port_25_blocked",
+              "candidates": [
+                {
+                  "address": "ashutosh@myntra.com",
+                  "pattern": "first@domain",
+                  "status": "likely",
+                  "confidence": 72,
+                  "signals": [
+                    "MX:Enterprise Gateway",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "ashutosh.lawania@myntra.com",
+                  "pattern": "first.last@domain",
+                  "status": "guessed",
+                  "confidence": 40,
+                  "signals": [
+                    "MX:Enterprise Gateway",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "ashutoshlawania@myntra.com",
+                  "pattern": "firstlast@domain",
+                  "status": "guessed",
+                  "confidence": 32,
+                  "signals": [
+                    "MX:Enterprise Gateway",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "alawania@myntra.com",
+                  "pattern": "flast@domain",
+                  "status": "guessed",
+                  "confidence": 25,
+                  "signals": [
+                    "MX:Enterprise Gateway",
+                    "SPF",
+                    "DMARC"
+                  ]
+                }
+              ]
+            }
           }
         }
       ]
@@ -4298,10 +8213,65 @@
           "email": {
             "address": "kunal@snapdeal.com",
             "status": "likely",
-            "confidence": 68,
-            "method": "mx_pattern",
-            "mxValid": true,
-            "catchAll": false
+            "confidence": 72,
+            "method": "mx_spf_dmarc_pattern",
+            "trace": {
+              "mxValid": true,
+              "mxExchange": "aspmx.l.google.com",
+              "mailProvider": "Google Workspace",
+              "hasSpf": true,
+              "hasDmarc": true,
+              "gravatarMatch": null,
+              "observedPattern": null,
+              "observedSource": null,
+              "smtpProbe": "port_25_blocked",
+              "candidates": [
+                {
+                  "address": "kunal@snapdeal.com",
+                  "pattern": "first@domain",
+                  "status": "likely",
+                  "confidence": 72,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "kunal.bahl@snapdeal.com",
+                  "pattern": "first.last@domain",
+                  "status": "guessed",
+                  "confidence": 40,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "kunalbahl@snapdeal.com",
+                  "pattern": "firstlast@domain",
+                  "status": "guessed",
+                  "confidence": 32,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "kbahl@snapdeal.com",
+                  "pattern": "flast@domain",
+                  "status": "guessed",
+                  "confidence": 25,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                }
+              ]
+            }
           }
         },
         {
@@ -4331,10 +8301,65 @@
           "email": {
             "address": "rohit@snapdeal.com",
             "status": "likely",
-            "confidence": 68,
-            "method": "mx_pattern",
-            "mxValid": true,
-            "catchAll": false
+            "confidence": 72,
+            "method": "mx_spf_dmarc_pattern",
+            "trace": {
+              "mxValid": true,
+              "mxExchange": "aspmx.l.google.com",
+              "mailProvider": "Google Workspace",
+              "hasSpf": true,
+              "hasDmarc": true,
+              "gravatarMatch": null,
+              "observedPattern": null,
+              "observedSource": null,
+              "smtpProbe": "port_25_blocked",
+              "candidates": [
+                {
+                  "address": "rohit@snapdeal.com",
+                  "pattern": "first@domain",
+                  "status": "likely",
+                  "confidence": 72,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "rohit.bansal@snapdeal.com",
+                  "pattern": "first.last@domain",
+                  "status": "guessed",
+                  "confidence": 40,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "rohitbansal@snapdeal.com",
+                  "pattern": "firstlast@domain",
+                  "status": "guessed",
+                  "confidence": 32,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "rbansal@snapdeal.com",
+                  "pattern": "flast@domain",
+                  "status": "guessed",
+                  "confidence": 25,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                }
+              ]
+            }
           }
         }
       ]
@@ -4383,10 +8408,65 @@
           "email": {
             "address": "v@bigbasket.com",
             "status": "likely",
-            "confidence": 68,
-            "method": "mx_pattern",
-            "mxValid": true,
-            "catchAll": false
+            "confidence": 72,
+            "method": "mx_spf_dmarc_pattern",
+            "trace": {
+              "mxValid": true,
+              "mxExchange": "aspmx.l.google.com",
+              "mailProvider": "Google Workspace",
+              "hasSpf": true,
+              "hasDmarc": true,
+              "gravatarMatch": null,
+              "observedPattern": null,
+              "observedSource": null,
+              "smtpProbe": "port_25_blocked",
+              "candidates": [
+                {
+                  "address": "v@bigbasket.com",
+                  "pattern": "first@domain",
+                  "status": "likely",
+                  "confidence": 72,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "v.sudhakar@bigbasket.com",
+                  "pattern": "first.last@domain",
+                  "status": "guessed",
+                  "confidence": 40,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "vsudhakar@bigbasket.com",
+                  "pattern": "firstlast@domain",
+                  "status": "guessed",
+                  "confidence": 32,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "v_sudhakar@bigbasket.com",
+                  "pattern": "first_last@domain",
+                  "status": "guessed",
+                  "confidence": 25,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                }
+              ]
+            }
           }
         },
         {
@@ -4410,10 +8490,65 @@
           "email": {
             "address": "hari@bigbasket.com",
             "status": "likely",
-            "confidence": 68,
-            "method": "mx_pattern",
-            "mxValid": true,
-            "catchAll": false
+            "confidence": 72,
+            "method": "mx_spf_dmarc_pattern",
+            "trace": {
+              "mxValid": true,
+              "mxExchange": "aspmx.l.google.com",
+              "mailProvider": "Google Workspace",
+              "hasSpf": true,
+              "hasDmarc": true,
+              "gravatarMatch": null,
+              "observedPattern": null,
+              "observedSource": null,
+              "smtpProbe": "port_25_blocked",
+              "candidates": [
+                {
+                  "address": "hari@bigbasket.com",
+                  "pattern": "first@domain",
+                  "status": "likely",
+                  "confidence": 72,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "hari.menon@bigbasket.com",
+                  "pattern": "first.last@domain",
+                  "status": "guessed",
+                  "confidence": 40,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "harimenon@bigbasket.com",
+                  "pattern": "firstlast@domain",
+                  "status": "guessed",
+                  "confidence": 32,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "hmenon@bigbasket.com",
+                  "pattern": "flast@domain",
+                  "status": "guessed",
+                  "confidence": 25,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                }
+              ]
+            }
           }
         },
         {
@@ -4437,10 +8572,65 @@
           "email": {
             "address": "v@bigbasket.com",
             "status": "likely",
-            "confidence": 68,
-            "method": "mx_pattern",
-            "mxValid": true,
-            "catchAll": false
+            "confidence": 72,
+            "method": "mx_spf_dmarc_pattern",
+            "trace": {
+              "mxValid": true,
+              "mxExchange": "aspmx.l.google.com",
+              "mailProvider": "Google Workspace",
+              "hasSpf": true,
+              "hasDmarc": true,
+              "gravatarMatch": null,
+              "observedPattern": null,
+              "observedSource": null,
+              "smtpProbe": "port_25_blocked",
+              "candidates": [
+                {
+                  "address": "v@bigbasket.com",
+                  "pattern": "first@domain",
+                  "status": "likely",
+                  "confidence": 72,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "v.ramesh@bigbasket.com",
+                  "pattern": "first.last@domain",
+                  "status": "guessed",
+                  "confidence": 40,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "vramesh@bigbasket.com",
+                  "pattern": "firstlast@domain",
+                  "status": "guessed",
+                  "confidence": 32,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "v_ramesh@bigbasket.com",
+                  "pattern": "first_last@domain",
+                  "status": "guessed",
+                  "confidence": 25,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                }
+              ]
+            }
           }
         }
       ]
@@ -4609,8 +8799,43 @@
           "email": {
             "address": "founders@fampay.in",
             "status": "guessed",
-            "confidence": 35,
-            "method": "yc_domain_pattern"
+            "confidence": 48,
+            "method": "mx_spf_dmarc_pattern",
+            "trace": {
+              "mxValid": true,
+              "mxExchange": "aspmx.l.google.com",
+              "mailProvider": "Google Workspace",
+              "hasSpf": true,
+              "hasDmarc": true,
+              "gravatarMatch": null,
+              "observedPattern": null,
+              "observedSource": null,
+              "smtpProbe": "port_25_blocked",
+              "candidates": [
+                {
+                  "address": "founders@fampay.in",
+                  "pattern": "role_alias",
+                  "status": "guessed",
+                  "confidence": 48,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "hello@fampay.in",
+                  "pattern": "role_alias",
+                  "status": "guessed",
+                  "confidence": 40,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                }
+              ]
+            }
           }
         }
       ]
@@ -4683,8 +8908,43 @@
           "email": {
             "address": "founders@imt.care",
             "status": "guessed",
-            "confidence": 35,
-            "method": "yc_domain_pattern"
+            "confidence": 48,
+            "method": "mx_spf_dmarc_pattern",
+            "trace": {
+              "mxValid": true,
+              "mxExchange": "aspmx.l.google.com",
+              "mailProvider": "Google Workspace",
+              "hasSpf": true,
+              "hasDmarc": true,
+              "gravatarMatch": null,
+              "observedPattern": null,
+              "observedSource": null,
+              "smtpProbe": "port_25_blocked",
+              "candidates": [
+                {
+                  "address": "founders@imt.care",
+                  "pattern": "role_alias",
+                  "status": "guessed",
+                  "confidence": 48,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "hello@imt.care",
+                  "pattern": "role_alias",
+                  "status": "guessed",
+                  "confidence": 40,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                }
+              ]
+            }
           }
         }
       ]
@@ -4841,8 +9101,41 @@
           "email": {
             "address": "founders@bolna.ai",
             "status": "guessed",
-            "confidence": 35,
-            "method": "yc_domain_pattern"
+            "confidence": 48,
+            "method": "mx_spf_dmarc_pattern",
+            "trace": {
+              "mxValid": true,
+              "mxExchange": "smtp.google.com",
+              "mailProvider": "Google Workspace",
+              "hasSpf": false,
+              "hasDmarc": true,
+              "gravatarMatch": null,
+              "observedPattern": null,
+              "observedSource": null,
+              "smtpProbe": "port_25_blocked",
+              "candidates": [
+                {
+                  "address": "founders@bolna.ai",
+                  "pattern": "role_alias",
+                  "status": "guessed",
+                  "confidence": 48,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "hello@bolna.ai",
+                  "pattern": "role_alias",
+                  "status": "guessed",
+                  "confidence": 40,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "DMARC"
+                  ]
+                }
+              ]
+            }
           }
         }
       ]
@@ -5191,8 +9484,43 @@
           "email": {
             "address": "founders@apollofirst.xyz",
             "status": "guessed",
-            "confidence": 35,
-            "method": "yc_domain_pattern"
+            "confidence": 48,
+            "method": "mx_spf_dmarc_pattern",
+            "trace": {
+              "mxValid": true,
+              "mxExchange": "aspmx.l.google.com",
+              "mailProvider": "Google Workspace",
+              "hasSpf": true,
+              "hasDmarc": true,
+              "gravatarMatch": null,
+              "observedPattern": null,
+              "observedSource": null,
+              "smtpProbe": "port_25_blocked",
+              "candidates": [
+                {
+                  "address": "founders@apollofirst.xyz",
+                  "pattern": "role_alias",
+                  "status": "guessed",
+                  "confidence": 48,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "hello@apollofirst.xyz",
+                  "pattern": "role_alias",
+                  "status": "guessed",
+                  "confidence": 40,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                }
+              ]
+            }
           }
         }
       ]
@@ -5325,8 +9653,43 @@
           "email": {
             "address": "founders@cardboard.ai",
             "status": "guessed",
-            "confidence": 35,
-            "method": "yc_domain_pattern"
+            "confidence": 48,
+            "method": "mx_spf_dmarc_pattern",
+            "trace": {
+              "mxValid": true,
+              "mxExchange": "aspmx.l.google.com",
+              "mailProvider": "Google Workspace",
+              "hasSpf": true,
+              "hasDmarc": true,
+              "gravatarMatch": null,
+              "observedPattern": "security.txt (ishan@cardboard.ai)",
+              "observedSource": "https://cardboard.ai/.well-known/security.txt",
+              "smtpProbe": "port_25_blocked",
+              "candidates": [
+                {
+                  "address": "founders@cardboard.ai",
+                  "pattern": "role_alias",
+                  "status": "guessed",
+                  "confidence": 48,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "hello@cardboard.ai",
+                  "pattern": "role_alias",
+                  "status": "guessed",
+                  "confidence": 40,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                }
+              ]
+            }
           }
         }
       ]
@@ -5507,8 +9870,41 @@
           "email": {
             "address": "founders@rivia.ai",
             "status": "guessed",
-            "confidence": 35,
-            "method": "yc_domain_pattern"
+            "confidence": 48,
+            "method": "mx_spf_dmarc_pattern",
+            "trace": {
+              "mxValid": true,
+              "mxExchange": "aspmx.l.google.com",
+              "mailProvider": "Google Workspace",
+              "hasSpf": false,
+              "hasDmarc": true,
+              "gravatarMatch": null,
+              "observedPattern": null,
+              "observedSource": null,
+              "smtpProbe": "port_25_blocked",
+              "candidates": [
+                {
+                  "address": "founders@rivia.ai",
+                  "pattern": "role_alias",
+                  "status": "guessed",
+                  "confidence": 48,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "hello@rivia.ai",
+                  "pattern": "role_alias",
+                  "status": "guessed",
+                  "confidence": 40,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "DMARC"
+                  ]
+                }
+              ]
+            }
           }
         }
       ]
@@ -5857,8 +10253,43 @@
           "email": {
             "address": "founders@clear.in",
             "status": "guessed",
-            "confidence": 35,
-            "method": "yc_domain_pattern"
+            "confidence": 48,
+            "method": "mx_spf_dmarc_pattern",
+            "trace": {
+              "mxValid": true,
+              "mxExchange": "aspmx.l.google.com",
+              "mailProvider": "Google Workspace",
+              "hasSpf": true,
+              "hasDmarc": true,
+              "gravatarMatch": null,
+              "observedPattern": null,
+              "observedSource": null,
+              "smtpProbe": "port_25_blocked",
+              "candidates": [
+                {
+                  "address": "founders@clear.in",
+                  "pattern": "role_alias",
+                  "status": "guessed",
+                  "confidence": 48,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                },
+                {
+                  "address": "hello@clear.in",
+                  "pattern": "role_alias",
+                  "status": "guessed",
+                  "confidence": 40,
+                  "signals": [
+                    "MX:Google Workspace",
+                    "SPF",
+                    "DMARC"
+                  ]
+                }
+              ]
+            }
           }
         }
       ]

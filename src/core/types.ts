@@ -53,6 +53,24 @@ export interface StaticFounder {
     status: "published" | "verified" | "likely" | "guessed" | "unknown";
     confidence: number;
     method: string;
+    trace?: {
+      mxValid: boolean;
+      mxExchange: string | null;
+      mailProvider: string;
+      hasSpf: boolean;
+      hasDmarc: boolean;
+      gravatarMatch: string | null;
+      observedPattern: string | null;
+      observedSource: string | null;
+      smtpProbe: string;
+      candidates: Array<{
+        address: string;
+        pattern: string;
+        status: string;
+        confidence: number;
+        signals: string[];
+      }>;
+    };
   };
 }
 

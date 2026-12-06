@@ -1,0 +1,13 @@
+[koala:email-deep] Running 6-layer discovery & verification on 44 startups...
+[koala:email-deep] Outbound SMTP port 25 check (aspmx.l.google.com): BLOCKED/FILTERED by local network
+  [GRAVATAR VERIFIED] Nithin Kamath (Zerodha) -> nithin@zerodha.com
+  [GRAVATAR VERIFIED] Deepinder Goyal (Zomato) -> deepinder@zomato.com
+  [GRAVATAR VERIFIED] Swapnil Jain (Ather Energy) -> swapnil@atherenergy.com
+  [GRAVATAR VERIFIED] Abhinav Shashank (Innovaccer) -> abhinav.shashank@innovaccer.com
+
+[koala:email-deep] Summary:
+  Founders checked: 83
+  Gravatar HTTPS MD5 verified (port 443): 4
+  Domains with SPF: 42/44 | DMARC: 44/44
+  /.well-known/security.txt hits: 4
+  Outbound SMTP port 25: BLOCKED (honestly recorded)

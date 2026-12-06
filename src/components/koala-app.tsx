@@ -679,8 +679,48 @@ export function KoalaApp() {
               <strong>Reference Email (plain text, never auto-sent):</strong>{" "}
               <span className="font-mono font-bold">
                 {selectedEntry.founder.email.address}
+              </span>{" "}
+              <span className="text-neutral-600">
+                ({selectedEntry.founder.email.confidence}% · {selectedEntry.founder.email.method})
               </span>
             </div>
+            {selectedEntry.founder.email.trace && (
+              <div className="mt-2 border-2 border-black bg-neutral-50 p-3 space-y-2">
+                <div className="font-black uppercase text-[11px]">
+                  How Koala discovered &amp; verified this email (₹0 offline pipeline)
+                </div>
+                <div className="flex flex-wrap gap-1.5 text-[11px] font-mono">
+                  <span className="border border-black bg-white px-1.5 py-0.5">
+                    MX: {selectedEntry.founder.email.trace.mailProvider}
+                  </span>
+                  <span className={`border border-black px-1.5 py-0.5 ${selectedEntry.founder.email.trace.hasSpf ? "bg-[#4ade80]" : "bg-neutral-200"}`}>
+                    SPF: {selectedEntry.founder.email.trace.hasSpf ? "PASS" : "NONE"}
+                  </span>
+                  <span className={`border border-black px-1.5 py-0.5 ${selectedEntry.founder.email.trace.hasDmarc ? "bg-[#4ade80]" : "bg-neutral-200"}`}>
+                    DMARC: {selectedEntry.founder.email.trace.hasDmarc ? "PASS" : "NONE"}
+                  </span>
+                  <span className={`border border-black px-1.5 py-0.5 ${selectedEntry.founder.email.trace.gravatarMatch ? "bg-[#4ade80] font-bold" : "bg-white"}`}>
+                    Gravatar HTTPS: {selectedEntry.founder.email.trace.gravatarMatch ? "VERIFIED (HTTP 200)" : "No avatar"}
+                  </span>
+                  <span className="border border-black bg-neutral-200 px-1.5 py-0.5">
+                    SMTP Port 25: {selectedEntry.founder.email.trace.smtpProbe}
+                  </span>
+                </div>
+                <div className="space-y-1">
+                  {selectedEntry.founder.email.trace.candidates.map((c) => (
+                    <div key={c.address} className="flex items-center justify-between text-[11px] font-mono border-t border-black/15 pt-1">
+                      <span>
+                        <strong>{c.address}</strong>{" "}
+                        <span className="text-neutral-500">({c.pattern})</span>
+                      </span>
+                      <span className={`nb-badge ${STATUS_BADGE[c.status] || "bg-neutral-200"}`}>
+                        {c.status} {c.confidence}%
+                      </span>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            )}
             <div className="text-neutral-500">
               <strong>Source:</strong> {selectedEntry.startup.provenance}
             </div>
