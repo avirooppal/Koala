@@ -11,7 +11,9 @@ import {
   validateDraftClaims,
 } from "../src/modules/composer";
 import {
+  analyzeDraftSentences,
   parseCvProfileFields,
+  scoreAllOpenRolesInBrowser,
   scoreMatchInBrowser,
   validateDraftInBrowser,
   composeTemplateInBrowser,
@@ -278,5 +280,37 @@ describe("browser core engine (CV auto-fill, open-role matching, playbook valida
     );
     expect(bad.bannedPhrases.length).toBeGreaterThan(0);
     expect(bad.unsupportedClaims.length).toBeGreaterThan(0);
+
+    // PitchAngle + proofLink + sentence-level provenance
+    const shortDraft = composeTemplateInBrowser(
+      { ...profile, proofLink: "https://github.com/aarav" },
+      facts,
+      startup,
+      founder,
+      startup.openRoles[0],
+      "ultra_short"
+    );
+    expect(shortDraft.body).toContain("https://github.com/aarav");
+    expect(shortDraft.angle).toBe("ultra_short");
+
+    const sentences = analyzeDraftSentences(
+      "My background spans Python. I scaled payments by 500% at Stripe.",
+      facts,
+      "Sarvam AI",
+      "Vivek",
+      startup.openRoles
+    );
+    expect(sentences[0].status).toBe("backed");
+    expect(sentences[1].status).toBe("unsupported");
+
+    // expTier seniority guardrail & scoreBreakdown
+    const roleMatches = scoreAllOpenRolesInBrowser(
+      { ...profile, expTier: "0-1 yr" },
+      facts,
+      [{ ...startup, founders: [founder] }],
+      { python: 2 }
+    );
+    expect(roleMatches.length).toBe(1);
+    expect(roleMatches[0].scoreBreakdown.skillPts).toBeGreaterThan(0);
   });
 });

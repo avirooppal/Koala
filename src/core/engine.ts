@@ -3,6 +3,7 @@ import {
   FactKind,
   HrCompany,
   OpenRole,
+  PitchAngle,
   StaticFounder,
   StaticStartup,
   UserProfile,
@@ -415,7 +416,8 @@ export function composeTemplateInBrowser(
   userFacts: Fact[],
   startup: StaticStartup,
   founder: StaticFounder,
-  explicitRole?: OpenRole | null
+  explicitRole?: OpenRole | null,
+  angle: PitchAngle = "role_sniper"
 ) {
   const firstName = founder.name.split(" ")[0];
   const skills = userFacts
@@ -428,33 +430,71 @@ export function composeTemplateInBrowser(
     : findMatchingOpenRole(profile, userFacts, startup);
 
   const hook = startup.companyHook ? ` (${startup.companyHook.split(".")[0]})` : "";
-  const contextLine = roleHit
-    ? `I saw ${startup.name} is hiring for ${roleHit.role.title} (${roleHit.role.location}) — ${roleHit.role.url}.`
-    : `I've been following ${startup.name}${hook} and wanted to reach out regarding ${profile.targetRole || "engineering"} roles.`;
+  const proofUrlLine = profile.proofLink ? ` Here's my work: ${profile.proofLink}.` : "";
 
-  const proofLine =
-    skills.length > 0
-      ? `My background spans ${skills.join(", ")}${project ? `, and I recently ${project.value.replace(/^built\s+/i, "built ")}` : ""}, which aligns closely with what your team is building in ${startup.sector}.`
-      : project
-      ? `Recently I ${project.value.replace(/^built\s+/i, "built ")}, and I'm keen to bring that hands-on execution to ${startup.name}.`
-      : `I'm focusing on ${profile.targetRole || "engineering"} roles where I can contribute directly to shipping production systems.`;
-
-  const body = [
-    `Hi ${firstName},`,
-    ``,
-    contextLine,
-    ``,
-    proofLine,
-    ``,
-    `Would it be useful if I shared my portfolio and a short note on how I could contribute to this role?`,
-    ``,
-    `Best,`,
-    `${profile.name || "Candidate"}`,
-  ].join("\n");
-
-  const subject = roleHit
+  let body = "";
+  let subject = roleHit
     ? `${roleHit.role.title} — ${startup.name}`
     : `${profile.targetRole || "Reaching out"} — ${startup.name}`;
+
+  if (angle === "ultra_short") {
+    const line1 = roleHit
+      ? `Saw ${startup.name} is hiring for ${roleHit.role.title} (${roleHit.role.url}).`
+      : `Big fan of ${startup.name}${hook}.`;
+    const line2 = project
+      ? `Recently ${project.value.replace(/^built\s+/i, "built ")} (${skills.join(", ") || profile.targetRole || "engineering"}).${proofUrlLine}`
+      : `I build with ${skills.join(", ") || profile.targetRole || "modern stacks"}.${proofUrlLine}`;
+    body = `Hi ${firstName},\n\n${line1} ${line2}\n\nOpen to a quick 10-min chat this week?\n\nBest,\n${profile.name || "Candidate"}`;
+    subject = `Quick note: ${roleHit ? roleHit.role.title : startup.name}`;
+  } else if (angle === "project_proof") {
+    const projText = project
+      ? `I recently ${project.value.replace(/^built\s+/i, "built ")}`
+      : `I build production systems with ${skills.join(", ") || "Python and TypeScript"}`;
+    const roleRef = roleHit
+      ? `and noticed ${startup.name} is hiring for ${roleHit.role.title} (${roleHit.role.url}).`
+      : `and have been closely following ${startup.name}${hook}.`;
+    body = [
+      `Hi ${firstName},`,
+      ``,
+      `${projText} ${roleRef}`,
+      ``,
+      `${skills.length > 0 ? `My core stack is ${skills.join(", ")}.` : ""}${proofUrlLine}`.trim(),
+      ``,
+      `Would it be useful if I shared a 2-min walkthrough of what I could ship in my first 30 days?`,
+      ``,
+      `Best,`,
+      `${profile.name || "Candidate"}`,
+    ]
+      .filter((l, idx, arr) => !(l === "" && arr[idx - 1] === ""))
+      .join("\n");
+    subject = project
+      ? `${project.value.slice(0, 42)} -> ${startup.name}`
+      : `${skills.slice(0, 2).join(" + ") || "Builder"} for ${startup.name}`;
+  } else {
+    const contextLine = roleHit
+      ? `I saw ${startup.name} is hiring for ${roleHit.role.title} (${roleHit.role.location}) — ${roleHit.role.url}.`
+      : `I've been following ${startup.name}${hook} and wanted to reach out regarding ${profile.targetRole || "engineering"} roles.`;
+
+    const proofLine =
+      skills.length > 0
+        ? `My background spans ${skills.join(", ")}${project ? `, and I recently ${project.value.replace(/^built\s+/i, "built ")}` : ""}, which aligns closely with what your team is building in ${startup.sector}.${proofUrlLine}`
+        : project
+        ? `Recently I ${project.value.replace(/^built\s+/i, "built ")}, and I'm keen to bring that hands-on execution to ${startup.name}.${proofUrlLine}`
+        : `I'm focusing on ${profile.targetRole || "engineering"} roles where I can contribute directly to shipping production systems.${proofUrlLine}`;
+
+    body = [
+      `Hi ${firstName},`,
+      ``,
+      contextLine,
+      ``,
+      proofLine,
+      ``,
+      `Would it be useful if I shared my portfolio and a short note on how I could contribute to this role?`,
+      ``,
+      `Best,`,
+      `${profile.name || "Candidate"}`,
+    ].join("\n");
+  }
 
   const validation = validateDraftInBrowser(
     body,
@@ -464,7 +504,82 @@ export function composeTemplateInBrowser(
     startup.openRoles || []
   );
 
-  return { subject, body, ...validation };
+  return { subject, body, angle, ...validation };
+}
+
+export interface SentenceProvenance {
+  text: string;
+  status: "backed" | "neutral" | "unsupported";
+  matchedFacts: Array<{ id: string; value: string; source: string }>;
+}
+
+export function analyzeDraftSentences(
+  body: string,
+  userFacts: Fact[],
+  startupName: string,
+  founderName: string,
+  openRoles: OpenRole[] = []
+): SentenceProvenance[] {
+  const allFacts: Fact[] = [
+    ...userFacts,
+    ...openRoles.map((r) => ({
+      id: `role:${r.source}:${r.externalId}`,
+      kind: "open_role" as const,
+      value: r.title,
+      source: `ATS (${r.source})`,
+    })),
+  ];
+
+  const factTokens = allFacts.map((f) => ({
+    fact: f,
+    tokens: f.value
+      .toLowerCase()
+      .split(/[\s,./()-]+/)
+      .filter((t) => t.length > 2),
+  }));
+
+  const sentences = body
+    .split(/(?<=[.!?])\s+|\n+/)
+    .map((s) => s.trim())
+    .filter(Boolean);
+
+  return sentences.map((text) => {
+    const lower = text.toLowerCase();
+    const matchedFacts: Array<{ id: string; value: string; source: string }> = [];
+
+    for (const ft of factTokens) {
+      if (ft.tokens.some((tok) => lower.includes(tok))) {
+        matchedFacts.push({
+          id: ft.fact.id,
+          value: ft.fact.value,
+          source: ft.fact.source,
+        });
+      }
+    }
+
+    const isGreetingOrAsk =
+      lower.startsWith("hi ") ||
+      lower.startsWith("best") ||
+      lower.includes("15-min") ||
+      lower.includes("10-min") ||
+      lower.includes("chat") ||
+      lower.includes("portfolio") ||
+      (startupName && lower.includes(startupName.toLowerCase())) ||
+      (founderName && lower.includes(founderName.toLowerCase().split(" ")[0]));
+
+    const looksLikeClaim =
+      /\b(worked|interned|built|studied|graduated|scaled|led|raised|years|million|%)\b/i.test(
+        text
+      );
+
+    if (matchedFacts.length > 0) {
+      return { text, status: "backed", matchedFacts: matchedFacts.slice(0, 3) };
+    }
+    if (looksLikeClaim && !isGreetingOrAsk) {
+      return { text, status: "unsupported", matchedFacts: [] };
+    }
+    return { text, status: "neutral", matchedFacts: [] };
+  });
 }
 
 export function scoreHrCompanyMatch(
@@ -650,6 +765,13 @@ export interface RankedRoleMatch {
   founder: StaticFounder;
   score: number;
   reasons: Array<{ label: string; kind: string }>;
+  scoreBreakdown: {
+    skillPts: number;
+    semanticPts: number;
+    familyPts: number;
+    locationPts: number;
+    seniorityPenalty: number;
+  };
 }
 
 /**
@@ -668,9 +790,13 @@ export function scoreAllOpenRolesInBrowser(
     (f) => (f.kind === "skill" || f.kind === "interest") && f.value.length <= 32
   );
   const locationFacts = userFacts.filter((f) => f.kind === "location");
-  const isEntryOrJunior = !/\b(senior|staff|principal|director|vp|head|5\+|6\+|7\+|8\+)\b/i.test(
-    `${profile.targetRole} ${profile.rawCvText.slice(0, 800)}`
-  );
+  const isEntryOrJunior =
+    profile.expTier === "0-1 yr" ||
+    profile.expTier === "1-3 yrs" ||
+    (!profile.expTier &&
+      !/\b(senior|staff|principal|director|vp|head|5\+|6\+|7\+|8\+)\b/i.test(
+        `${profile.targetRole} ${profile.rawCvText.slice(0, 800)}`
+      ));
   const userSemanticText = `${profile.targetRole} ${skillFacts.map((s) => s.value).join(" ")} ${profile.offer}`;
 
   const results: RankedRoleMatch[] = [];
@@ -723,13 +849,13 @@ export function scoreAllOpenRolesInBrowser(
       // Require at least some real family or skill overlap
       if (famFit === 0 && matchedSkills.length === 0) continue;
 
-      let blended =
-        (0.45 * skillScore + 0.30 * semScore + 0.15 * famFit + 0.10 * locScore) * 100;
+      const skillPts = Math.round(0.45 * skillScore * 100);
+      const semanticPts = Math.round(0.30 * semScore * 100);
+      const familyPts = Math.round(0.15 * famFit * 100);
+      const locationPts = Math.round(0.10 * locScore * 100);
+      const seniorityPenalty = isEntryOrJunior && role.experienceLevel === "lead" ? -50 : 0;
 
-      // Seniority Guardrail
-      if (isEntryOrJunior && role.experienceLevel === "lead") {
-        blended -= 50;
-      }
+      const blended = skillPts + semanticPts + familyPts + locationPts + seniorityPenalty;
 
       const finalScore = Math.max(0, Math.min(98, Math.round(blended + 20)));
       if (finalScore < 30) continue;
@@ -751,6 +877,13 @@ export function scoreAllOpenRolesInBrowser(
         founder,
         score: finalScore,
         reasons: reasons.slice(0, 3),
+        scoreBreakdown: {
+          skillPts,
+          semanticPts,
+          familyPts,
+          locationPts,
+          seniorityPenalty,
+        },
       });
     }
   }

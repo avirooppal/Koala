@@ -14,6 +14,8 @@ export interface Fact {
   source: string;
 }
 
+export type ExpTier = "0-1 yr" | "1-3 yrs" | "3-5 yrs" | "5+ yrs";
+
 export interface UserProfile {
   name: string;
   email: string;
@@ -22,6 +24,8 @@ export interface UserProfile {
   offer: string;
   location: string;
   rawCvText: string;
+  expTier?: ExpTier;
+  proofLink?: string;
 }
 
 export interface OpenRole {
@@ -100,8 +104,18 @@ export interface StaticStartup {
   founders: StaticFounder[];
 }
 
+export type PitchAngle = "role_sniper" | "project_proof" | "ultra_short";
+
 export interface DraftRecord {
   founderId: string;
+  contactName?: string;
+  contactRole?: string;
+  companyName?: string;
+  domain?: string;
+  email?: string;
+  roleTitle?: string;
+  roleUrl?: string;
+  angle?: PitchAngle;
   subject: string;
   body: string;
   usedFactIds: string[];
@@ -113,9 +127,32 @@ export interface DraftRecord {
 
 export type ResponseStatus =
   | "Not yet"
+  | "Sent"
   | "Yes, replied"
   | "No reply"
   | "Meeting booked";
+
+export interface OutreachEvent {
+  type: string;
+  at: string;
+  note?: string;
+}
+
+export interface OutreachRecord {
+  contactId: string;
+  contactName: string;
+  contactRole: string;
+  companyName: string;
+  domain: string;
+  email: string;
+  roleTitle: string;
+  roleUrl: string;
+  status: ResponseStatus;
+  notes: string;
+  draftedAt: string;
+  sentAt?: string;
+  events: OutreachEvent[];
+}
 
 export interface HrCompany {
   id: string;
@@ -136,12 +173,14 @@ export interface HrCompany {
 }
 
 export interface KoalaLocalState {
-  step: number; // 1..6
+  step: number; // 1..4 (1: Background, 2: Discover, 3: Email Studio, 4: Track)
   profile: UserProfile;
   facts: Fact[];
   selectedFounderId: string;
+  shortlistIds: string[];
   drafts: Record<string, DraftRecord>;
   tracker: Record<string, ResponseStatus>;
+  outreach: Record<string, OutreachRecord>;
   hiddenIds?: string[];
   localHrUnmask?: Record<string, { name: string; email: string }>;
 }

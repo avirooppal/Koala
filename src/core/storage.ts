@@ -12,11 +12,16 @@ export const DEFAULT_STATE: KoalaLocalState = {
     offer: "",
     location: "",
     rawCvText: "",
+    expTier: "0-1 yr",
+    proofLink: "",
   },
   facts: [],
   selectedFounderId: "",
+  shortlistIds: [],
   drafts: {},
   tracker: {},
+  outreach: {},
+  hiddenIds: [],
 };
 
 export function loadLocalState(): KoalaLocalState {
@@ -24,7 +29,17 @@ export function loadLocalState(): KoalaLocalState {
   try {
     const raw = window.localStorage.getItem(STORAGE_KEY);
     if (!raw) return DEFAULT_STATE;
-    return { ...DEFAULT_STATE, ...JSON.parse(raw) };
+    const parsed = JSON.parse(raw);
+    const step = typeof parsed.step === "number" ? Math.min(4, Math.max(1, parsed.step)) : 1;
+    return {
+      ...DEFAULT_STATE,
+      ...parsed,
+      step,
+      profile: { ...DEFAULT_STATE.profile, ...(parsed.profile || {}) },
+      shortlistIds: Array.isArray(parsed.shortlistIds) ? parsed.shortlistIds : [],
+      outreach: parsed.outreach || {},
+      hiddenIds: Array.isArray(parsed.hiddenIds) ? parsed.hiddenIds : [],
+    };
   } catch {
     return DEFAULT_STATE;
   }
@@ -94,8 +109,21 @@ export async function idbLoadState(): Promise<KoalaLocalState> {
     const tx = db.transaction(IDB_STORE, "readonly");
     const req = tx.objectStore(IDB_STORE).get("app");
     req.onsuccess = () => {
-      if (req.result) resolve({ ...DEFAULT_STATE, ...req.result });
-      else resolve(loadLocalState());
+      if (req.result) {
+        const r = req.result;
+        const step = typeof r.step === "number" ? Math.min(4, Math.max(1, r.step)) : 1;
+        resolve({
+          ...DEFAULT_STATE,
+          ...r,
+          step,
+          profile: { ...DEFAULT_STATE.profile, ...(r.profile || {}) },
+          shortlistIds: Array.isArray(r.shortlistIds) ? r.shortlistIds : [],
+          outreach: r.outreach || {},
+          hiddenIds: Array.isArray(r.hiddenIds) ? r.hiddenIds : [],
+        });
+      } else {
+        resolve(loadLocalState());
+      }
     };
     req.onerror = () => resolve(loadLocalState());
   });
