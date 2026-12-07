@@ -8,7 +8,9 @@ import {
   Copy,
   Download,
   Mail,
+  Moon,
   Plus,
+  Sun,
   Trash2,
 } from "lucide-react";
 import {
@@ -83,6 +85,11 @@ export function KoalaApp() {
   const [newFactValue, setNewFactValue] = useState("");
   const [copiedMsg, setCopiedMsg] = useState("");
   const [parsingCv, setParsingCv] = useState(false);
+  const [darkMode, setDarkMode] = useState(false);
+
+  useEffect(() => {
+    document.documentElement.classList.toggle("dark", darkMode);
+  }, [darkMode]);
 
   const handleCvUpload = async (file: File | null) => {
     if (!file) return;
@@ -374,17 +381,21 @@ export function KoalaApp() {
       {/* Header: Step N of 6 + Back */}
       <header className="mb-6 flex flex-wrap items-center justify-between gap-4 border-b-2 border-black pb-4">
         <div className="flex items-center gap-3">
-          <div className="nb-card bg-[#fde047] px-3 py-1 text-xl font-black">
+          <div className="nb-card bg-[#fde047] text-[#111111] px-3 py-1 text-xl font-black">
             KOALA
           </div>
           <span className="text-sm font-black uppercase">
             Step {state.step} of 6: {STEP_TITLES[state.step - 1]}
           </span>
-          <span className="nb-badge bg-[#4ade80] hidden md:inline-block">
-            Privacy: 0 external calls
-          </span>
         </div>
         <div className="flex items-center gap-2">
+          <button
+            onClick={() => setDarkMode((d) => !d)}
+            className="nb-btn flex items-center gap-1 bg-white px-2.5 py-1.5 text-xs"
+            title="Toggle Dark Mode"
+          >
+            {darkMode ? <Sun className="h-3.5 w-3.5" /> : <Moon className="h-3.5 w-3.5" />}
+          </button>
           {state.step > 1 && (
             <button
               onClick={() => setStep(state.step - 1)}
@@ -411,33 +422,7 @@ export function KoalaApp() {
       {/* STEP 1: BACKGROUND */}
       {state.step === 1 && (
         <section className="nb-card p-6 space-y-4">
-          <div className="flex flex-wrap items-center justify-between gap-2">
-            <h1 className="text-xl font-black">Add your background</h1>
-            <button
-              type="button"
-              onClick={() => {
-                const sampleText =
-                  "Aarav Mehta\naarav@example.com\nAI Engineer | Bengaluru\nInterests: AI/ML, Fintech, SaaS\nBuilt a production RAG & LLM agent pipeline using Python, FastAPI, TypeScript, React, and Docker.";
-                const parsed = parseCvProfileFields(sampleText);
-                setState((p) => ({
-                  ...p,
-                  profile: {
-                    ...p.profile,
-                    name: parsed.name || "Aarav Mehta",
-                    email: parsed.email || "aarav@example.com",
-                    targetRole: parsed.targetRole || "AI Engineer",
-                    location: parsed.location || "Bengaluru",
-                    interests: parsed.interests || "AI/ML, Fintech",
-                    offer: parsed.offer || "Built a production RAG & LLM pipeline",
-                    rawCvText: sampleText,
-                  },
-                }));
-              }}
-              className="nb-btn bg-[#fde047] px-3 py-1 text-xs"
-            >
-              Try Sample AI Engineer CV
-            </button>
-          </div>
+          <h1 className="text-xl font-black">Add your background</h1>
           <div className="text-sm">
             <label className="mb-1 block font-bold">
               Upload CV (PDF / DOCX / TXT) — auto-fills form
