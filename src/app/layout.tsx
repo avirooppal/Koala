@@ -23,7 +23,7 @@ export default function RootLayout({
       </head>
       <body className="min-h-screen antialiased">
         <div className="border-b-2 border-black bg-[#fde047] px-4 py-2 text-center text-xs font-bold uppercase tracking-wider">
-          100% In-Browser & Draft-Only: Your CV, facts, and drafts never leave your device.
+          100% LOCAL IN YOUR BROWSER — YOUR CV &amp; DRAFTS NEVER LEAVE THIS DEVICE
         </div>
         <Providers>{children}</Providers>
       </body>

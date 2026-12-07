@@ -8,46 +8,5 @@ body {
 }
 
 h1, h2, h3, h4, h5, h6 {
-  color: var(--ink) !important;
-}
-
-html.dark {
-  --bg-base: #0f0f0f;
-  --bg-surface: #18181b;
-  --ink: #f4f4f5;
-  --shadow-card: 4px 4px 0px #000000;
-  --shadow-btn: 3px 3px 0px #000000;
-}
-
-html.dark .nb-card {
-  background: var(--bg-surface);
-  border-color: #3f3f46;
-  color: var(--ink);
-}
-
-html.dark .nb-input {
-  background: #27272a;
-  border-color: #52525b;
-  color: #f4f4f5;
-}
-
-html.dark .nb-btn {
-  border-color: #52525b;
-}
-
-html.dark .bg-white {
-  background-color: #18181b !important;
-  color: #f4f4f5 !important;
-}
-
-html.dark .bg-neutral-50,
-html.dark .bg-neutral-100 {
-  background-color: #27272a !important;
-  color: #f4f4f5 !important;
-}
-
-html.dark .text-neutral-600,
-html.dark .text-neutral-700,
-html.dark .text-neutral-800 {
-  color: #a1a1aa !important;
+  color: #111111 !important;
 }

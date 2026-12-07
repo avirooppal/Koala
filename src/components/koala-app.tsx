@@ -8,11 +8,11 @@ import {
   Copy,
   Download,
   Mail,
-  Moon,
   Plus,
-  Sun,
   Trash2,
+  Upload,
 } from "lucide-react";
+import { KoalaCompanion } from "./koala-companion";
 import {
   buildSubjectVariants,
   composeBumpEmail,
@@ -86,11 +86,10 @@ export function KoalaApp() {
   const [newFactValue, setNewFactValue] = useState("");
   const [copiedMsg, setCopiedMsg] = useState("");
   const [parsingCv, setParsingCv] = useState(false);
-  const [darkMode, setDarkMode] = useState(false);
-
-  useEffect(() => {
-    document.documentElement.classList.toggle("dark", darkMode);
-  }, [darkMode]);
+  const [uploadedFileName, setUploadedFileName] = useState("");
+  const [showRawCv, setShowRawCv] = useState(false);
+  const [expTier, setExpTier] = useState("0-1 yr");
+  const [proofLink, setProofLink] = useState("");
 
   const handleCvUpload = async (file: File | null) => {
     if (!file) return;
@@ -112,6 +111,9 @@ export function KoalaApp() {
       }
 
       const parsed = parseCvProfileFields(text);
+      setUploadedFileName(file.name);
+      const ghMatch = text.match(/https?:\/\/(?:github\.com|linkedin\.com\/in)\/[^\s)]+/i);
+      if (ghMatch && !proofLink) setProofLink(ghMatch[0]);
       setState((prev) => ({
         ...prev,
         profile: {
@@ -381,6 +383,7 @@ export function KoalaApp() {
 
   return (
     <div className="mx-auto max-w-5xl px-4 py-6">
+      <KoalaCompanion />
       {/* Header: Clickable 6-Step Progress Bar */}
       <header className="mb-6 space-y-3 border-b-2 border-black pb-4">
         <div className="flex flex-wrap items-center justify-between gap-4">
@@ -393,13 +396,6 @@ export function KoalaApp() {
             </span>
           </div>
           <div className="flex items-center gap-2">
-            <button
-              onClick={() => setDarkMode((d) => !d)}
-              className="nb-btn flex items-center gap-1 bg-white px-2.5 py-1.5 text-xs"
-              title="Toggle Dark Mode"
-            >
-              {darkMode ? <Sun className="h-3.5 w-3.5" /> : <Moon className="h-3.5 w-3.5" />}
-            </button>
             {state.step > 1 && (
               <button
                 onClick={() => setStep(state.step - 1)}
@@ -408,18 +404,22 @@ export function KoalaApp() {
                 <ArrowLeft className="h-3.5 w-3.5" /> Back
               </button>
             )}
-            <button
-              onClick={handleExportJson}
-              className="nb-btn bg-white px-3 py-1.5 text-xs"
-            >
-              Export JSON
-            </button>
-            <button
-              onClick={handleClearData}
-              className="nb-btn bg-[#fb923c] text-[#111111] px-3 py-1.5 text-xs"
-            >
-              Clear all my data
-            </button>
+            {(state.step > 1 || state.facts.length > 0 || Object.keys(state.drafts).length > 0) && (
+              <>
+                <button
+                  onClick={handleExportJson}
+                  className="nb-btn bg-white px-3 py-1.5 text-xs"
+                >
+                  Export JSON
+                </button>
+                <button
+                  onClick={handleClearData}
+                  className="nb-btn bg-[#fb923c] text-[#111111] px-3 py-1.5 text-xs"
+                >
+                  Clear all my data
+                </button>
+              </>
+            )}
           </div>
         </div>
         <nav className="flex flex-wrap gap-1.5">
@@ -443,27 +443,41 @@ export function KoalaApp() {
 
       {/* STEP 1: BACKGROUND */}
       {state.step === 1 && (
-        <section className="nb-card p-6 space-y-4">
+        <section className="nb-card p-6 space-y-5">
           <h1 className="text-xl font-black">Add your background</h1>
-          <div className="text-sm">
-            <label className="mb-1 block font-bold">
-              Upload CV (PDF / DOCX / TXT) — auto-fills form
-            </label>
+
+          {/* Neo-Brutalist Dropzone */}
+          <label
+            className={`flex cursor-pointer flex-col items-center justify-center gap-2 border-2 border-dashed border-black p-5 text-center transition-colors ${
+              uploadedFileName ? "bg-[#4ade80]" : "bg-[#FFFDF5] hover:bg-[#fef9c3]"
+            }`}
+          >
+            <Upload className="h-6 w-6 text-[#111111]" />
+            {parsingCv ? (
+              <span className="text-xs font-black">Parsing CV in browser...</span>
+            ) : uploadedFileName ? (
+              <span className="text-xs font-black">
+                ✓ Parsed {uploadedFileName} — form auto-filled
+              </span>
+            ) : (
+              <span className="text-xs font-bold">
+                Drop your CV here (PDF, DOCX, TXT) or click to browse
+              </span>
+            )}
             <input
               type="file"
               accept=".pdf,.docx,.txt"
               onChange={(e) => handleCvUpload(e.target.files?.[0] || null)}
-              className="nb-input w-full text-xs"
+              className="hidden"
             />
-            {parsingCv && (
-              <p className="mt-1 text-xs font-bold">Parsing CV in browser...</p>
-            )}
-          </div>
-          <div className="grid gap-3 md:grid-cols-2 text-sm">
+          </label>
+
+          <div className="grid gap-4 md:grid-cols-2 text-sm">
             <div>
               <label className="mb-1 block font-bold">Full Name</label>
               <input
                 className="nb-input w-full"
+                placeholder="e.g. Aviroop Das"
                 value={state.profile.name}
                 onChange={(e) =>
                   setState((p) => ({
@@ -475,10 +489,11 @@ export function KoalaApp() {
             </div>
             <div>
               <label className="mb-1 block font-bold">
-                Your Own Email (for self-test mailto)
+                Your Email (for previews &amp; sending)
               </label>
               <input
                 className="nb-input w-full"
+                placeholder="you@gmail.com"
                 value={state.profile.email}
                 onChange={(e) =>
                   setState((p) => ({
@@ -488,10 +503,12 @@ export function KoalaApp() {
                 }
               />
             </div>
-            <div>
-              <label className="mb-1 block font-bold">Target Role</label>
+
+            <div className="space-y-2">
+              <label className="block font-bold">Target Role</label>
               <input
                 className="nb-input w-full"
+                placeholder="e.g. Founding Full-Stack Engineer"
                 value={state.profile.targetRole}
                 onChange={(e) =>
                   setState((p) => ({
@@ -500,11 +517,74 @@ export function KoalaApp() {
                   }))
                 }
               />
+              <div className="flex flex-wrap gap-1.5">
+                {["Full-Stack", "Backend", "AI / ML", "Frontend", "Product"].map((r) => (
+                  <button
+                    key={r}
+                    type="button"
+                    onClick={() =>
+                      setState((p) => ({
+                        ...p,
+                        profile: { ...p.profile, targetRole: `${r} Engineer` },
+                      }))
+                    }
+                    className={`border border-black px-2 py-0.5 text-[11px] font-bold ${
+                      state.profile.targetRole.toLowerCase().includes(r.toLowerCase())
+                        ? "bg-[#fde047]"
+                        : "bg-white hover:bg-neutral-100"
+                    }`}
+                  >
+                    {r}
+                  </button>
+                ))}
+              </div>
+              <div className="flex gap-1 pt-1">
+                {["0-1 yr", "1-3 yrs", "3-5 yrs", "5+ yrs"].map((tier) => (
+                  <button
+                    key={tier}
+                    type="button"
+                    onClick={() => setExpTier(tier)}
+                    className={`flex-1 border border-black py-1 text-[11px] font-bold ${
+                      expTier === tier ? "bg-black text-white" : "bg-white"
+                    }`}
+                  >
+                    {tier}
+                  </button>
+                ))}
+              </div>
             </div>
-            <div>
-              <label className="mb-1 block font-bold">Preferred City</label>
+
+            <div className="space-y-2">
+              <label className="block font-bold">Preferred City</label>
+              <div className="flex flex-wrap gap-1.5">
+                {["Remote", "Bengaluru", "Delhi NCR", "Mumbai", "Hyderabad", "Pune", "Kolkata"].map(
+                  (city) => {
+                    const active = state.profile.location
+                      .toLowerCase()
+                      .includes(city.toLowerCase());
+                    return (
+                      <button
+                        key={city}
+                        type="button"
+                        onClick={() =>
+                          setState((p) => ({
+                            ...p,
+                            profile: { ...p.profile, location: city },
+                          }))
+                        }
+                        className={`border border-black px-2.5 py-1 text-xs font-bold ${
+                          active ? "bg-[#fde047]" : "bg-white hover:bg-neutral-100"
+                        }`}
+                      >
+                        {active ? `✓ ${city}` : city}
+                      </button>
+                    );
+                  }
+                )}
+              </div>
               <input
-                className="nb-input w-full"
+                className="nb-input w-full text-xs"
+                placeholder="Or type another city..."
                 value={state.profile.location}
                 onChange={(e) =>
                   setState((p) => ({
@@ -515,41 +595,68 @@ export function KoalaApp() {
               />
             </div>
           </div>
-          <div className="text-sm">
-            <label className="mb-1 block font-bold">
-              Interests (comma-separated)
-            </label>
-            <input
-              className="nb-input w-full"
-              value={state.profile.interests}
-              onChange={(e) =>
-                setState((p) => ({
-                  ...p,
-                  profile: { ...p.profile, interests: e.target.value },
-                }))
-              }
-            />
+
+          <div className="grid gap-4 md:grid-cols-2 text-sm">
+            <div>
+              <label className="mb-1 block font-bold">
+                Skills &amp; Interests (comma-separated)
+              </label>
+              <input
+                className="nb-input w-full"
+                placeholder="e.g. Python, TypeScript, RAG, Fintech"
+                value={state.profile.interests}
+                onChange={(e) =>
+                  setState((p) => ({
+                    ...p,
+                    profile: { ...p.profile, interests: e.target.value },
+                  }))
+                }
+              />
+            </div>
+            <div>
+              <label className="mb-1 block font-bold">
+                Proof Link (GitHub / Portfolio / LinkedIn)
+              </label>
+              <input
+                className="nb-input w-full"
+                placeholder="https://github.com/yourhandle"
+                value={proofLink}
+                onChange={(e) => setProofLink(e.target.value)}
+              />
+            </div>
           </div>
-          <div className="text-sm">
-            <label className="mb-1 block font-bold">CV Text (or paste)</label>
-            <textarea
-              rows={5}
-              className="nb-input w-full text-xs"
-              placeholder="Paste your CV text..."
-              value={state.profile.rawCvText}
-              onChange={(e) =>
-                setState((p) => ({
-                  ...p,
-                  profile: { ...p.profile, rawCvText: e.target.value },
-                }))
-              }
-            />
+
+          <div className="text-xs">
+            <button
+              type="button"
+              onClick={() => setShowRawCv((s) => !s)}
+              className="font-bold underline"
+            >
+              {showRawCv ? "▾ Hide raw CV text" : "▸ Or paste raw CV text manually"}
+            </button>
+            {showRawCv && (
+              <textarea
+                rows={4}
+                className="nb-input mt-2 w-full text-xs"
+                placeholder="Paste your CV text..."
+                value={state.profile.rawCvText}
+                onChange={(e) =>
+                  setState((p) => ({
+                    ...p,
+                    profile: { ...p.profile, rawCvText: e.target.value },
+                  }))
+                }
+              />
+            )}
           </div>
+
           <button
             onClick={handleExtractFacts}
-            className="nb-btn w-full bg-[#fde047] py-2.5 text-sm"
+            disabled={!state.profile.rawCvText.trim() && !state.profile.targetRole.trim()}
+            title="Upload a CV or enter a target role to continue"
+            className="nb-btn w-full bg-[#fde047] py-3 text-sm disabled:opacity-50"
           >
-            Extract Facts & Continue →
+            Extract Facts &amp; See {rankedRoles.length || "Matching"} Roles →
           </button>
         </section>
       )}
