@@ -427,9 +427,10 @@ export function composeTemplateInBrowser(
     ? { role: explicitRole, matchedOn: explicitRole.title }
     : findMatchingOpenRole(profile, userFacts, startup);
 
+  const hook = startup.companyHook ? ` (${startup.companyHook.split(".")[0]})` : "";
   const contextLine = roleHit
-    ? `I saw ${startup.name} is currently hiring for the ${roleHit.role.title} role (${roleHit.role.location}) — ${roleHit.role.url}.`
-    : `I've been following ${startup.name}'s work in ${startup.sector} and wanted to reach out regarding ${profile.targetRole || "engineering"} opportunities.`;
+    ? `I saw ${startup.name} is hiring for ${roleHit.role.title} (${roleHit.role.location}) — ${roleHit.role.url}.`
+    : `I've been following ${startup.name}${hook} and wanted to reach out regarding ${profile.targetRole || "engineering"} roles.`;
 
   const proofLine =
     skills.length > 0

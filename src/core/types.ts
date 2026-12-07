@@ -85,6 +85,7 @@ export interface StaticStartup {
   domain: string;
   website: string;
   description: string;
+  companyHook?: string;
   sector: string;
   stage: string;
   fundingPublic: string;

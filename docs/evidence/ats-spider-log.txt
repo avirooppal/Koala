@@ -1,0 +1,8 @@
+[koala:spider] Extracting companyHook for 21 active startups...
+[koala:spider] Spidering 60 YC Indian startup career pages for ATS links...
+  [SPIDER HIT] Razorpay (razorpay.com) -> greenhouse:razorpaysoftwareprivatelimited (13 roles)
+  [SPIDER HIT] Weekday (weekday.works) -> workable:weekday-1 (25 roles)
+  [SPIDER HIT] Bolna AI (bolna.ai) -> ashby:bolna (9 roles)
+  [SPIDER HIT] Cardboard (cardboard.ai) -> ashby:cardboard (7 roles)
+
+[koala:spider] Done: 7 companyHooks extracted, 4 new ATS boards discovered (+54 roles). Total active startups: 25, total open roles: 355.

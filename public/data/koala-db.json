@@ -1,6 +1,6 @@
 {
   "version": "6.0.0-dual-openleads",
-  "generatedAt": "2026-12-07T06:32:36.465Z",
+  "generatedAt": "2026-12-07T08:08:11.696Z",
   "stats": {
     "sheetRowsRead": 2109,
     "sheetRowsKept": 2047,
@@ -8,8 +8,8 @@
     "atsBoardsDetected": 16,
     "jsonLdCareersDetected": 0,
     "noPublicOpenings": 314,
-    "startupsWithOpenings": 21,
-    "openRoles": 301,
+    "startupsWithOpenings": 25,
+    "openRoles": 355,
     "softClosed": 0,
     "domainsWithLearnedPattern": 363,
     "patternObservationsUsed": 1935,
@@ -19,8 +19,10 @@
     "foundersResolvedViaOpenLeads": 21,
     "hrCompaniesTotal": 330,
     "hrContactsShipped": 1284,
-    "enrichedRoles": 301,
-    "uniqueSkillsIndexed": 2
+    "enrichedRoles": 355,
+    "uniqueSkillsIndexed": 2,
+    "companyHooksExtracted": 7,
+    "spiderDiscoveredBoards": 4
   },
   "startups": [
     {
@@ -561,7 +563,8 @@
             "method": "openleads:learned_pattern({first}.{last}, 13 obs)+mx"
           }
         }
-      ]
+      ],
+      "companyHook": "Quality medicines at the lowest prices & fastest delivery."
     },
     {
       "id": "st-cleartax-in",
@@ -1811,7 +1814,8 @@
             "method": "openleads:learned_pattern({first}.{last}, 6 obs)+mx"
           }
         }
-      ]
+      ],
+      "companyHook": "Pilgrim - Premium International Brand | No Animal Testing, No Harmful Chemicals, Natural, Vegan Friendly, FDA Approved."
     },
     {
       "id": "st-glance-com",
@@ -2219,7 +2223,8 @@
             "method": "openleads:learned_pattern({first}.{last}, 7 obs)+mx"
           }
         }
-      ]
+      ],
+      "companyHook": "Shop smarter with Glance —an intelligent shopping agent that understands your style, predicts trends, and delivers personalized shopping recommendations instantly."
     },
     {
       "id": "st-fplabs-tech",
@@ -3133,7 +3138,8 @@
             "method": "openleads:learned_pattern({first}, 2 obs)+mx"
           }
         }
-      ]
+      ],
+      "companyHook": "Watch the best movies, web series and shows online on STAGE. Enjoy diverse regional stories, powerful entertainment, HD streaming, and offline download access anytime. Start watching now!"
     },
     {
       "id": "st-onescore-app",
@@ -3384,7 +3390,8 @@
             "method": "openleads:learned_pattern({first}, 1 obs)+mx"
           }
         }
-      ]
+      ],
+      "companyHook": "Fi Money is a smart financial app offering savings accounts, credit cards, personal loans, and tools to manage your money better."
     },
     {
       "id": "st-angellistindia-com",
@@ -3858,7 +3865,8 @@
             "method": "openleads:learned_pattern({first}, 1 obs)+mx"
           }
         }
-      ]
+      ],
+      "companyHook": "Market access and infrastructure for investing in top-tier venture backed companies in India."
     },
     {
       "id": "st-seekout-com",
@@ -3975,7 +3983,8 @@
             "method": "openleads:learned_pattern({first}.{last}, 1 obs)+mx"
           }
         }
-      ]
+      ],
+      "companyHook": "SeekOut is the agentic AI recruiting platform used by 750+ organizations. Source from 1B+ profiles, screen applicants with AI, and engage candidates at scale."
     },
     {
       "id": "st-sarvam-ai",
@@ -6066,6 +6075,1144 @@
             "status": "likely",
             "confidence": 72,
             "method": "openleads:pattern({first})+mx"
+          }
+        }
+      ]
+    },
+    {
+      "id": "st-razorpay-com",
+      "name": "Razorpay",
+      "domain": "razorpay.com",
+      "website": "https://razorpay.com",
+      "description": "India's only full-stack financial solutions company for businesses.",
+      "companyHook": "Online Payments India: Start Accepting Payments Instantly with Razorpay",
+      "sector": "Fintech",
+      "stage": "YC Winter 2015",
+      "fundingPublic": "YC Winter 2015 (Y Combinator)",
+      "city": "Bengaluru",
+      "techStack": [],
+      "atsBoard": {
+        "provider": "greenhouse",
+        "boardId": "razorpaysoftwareprivatelimited"
+      },
+      "openRoles": [
+        {
+          "externalId": "4754926005",
+          "source": "greenhouse",
+          "title": "Communication Designer",
+          "team": "General",
+          "location": "Bengaluru",
+          "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4754926005",
+          "postedAt": "2026-11-18T03:38:21-05:00",
+          "firstSeen": "2026-12-07T08:08:11.696Z",
+          "lastSeen": "2026-12-07T08:08:11.696Z",
+          "status": "open",
+          "snippet": "Communication Designer (General, Bengaluru)",
+          "normalizedFamily": "general",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
+        },
+        {
+          "externalId": "4730552005",
+          "source": "greenhouse",
+          "title": "DevOps Enginer",
+          "team": "General",
+          "location": "Malaysia",
+          "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4730552005",
+          "postedAt": "2026-09-28T07:02:10-04:00",
+          "firstSeen": "2026-12-07T08:08:11.696Z",
+          "lastSeen": "2026-12-07T08:08:11.696Z",
+          "status": "open",
+          "snippet": "DevOps Enginer (General, Malaysia)",
+          "normalizedFamily": "general",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
+        },
+        {
+          "externalId": "4741222005",
+          "source": "greenhouse",
+          "title": "Lead Communication Designer",
+          "team": "General",
+          "location": "Bengaluru",
+          "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4741222005",
+          "postedAt": "2026-11-23T08:59:09-05:00",
+          "firstSeen": "2026-12-07T08:08:11.696Z",
+          "lastSeen": "2026-12-07T08:08:11.696Z",
+          "status": "open",
+          "snippet": "Lead Communication Designer (General, Bengaluru)",
+          "normalizedFamily": "general",
+          "experienceLevel": "senior",
+          "extractedSkills": [],
+          "isRemote": false
+        },
+        {
+          "externalId": "4744101005",
+          "source": "greenhouse",
+          "title": "Lead Database Administrator",
+          "team": "General",
+          "location": "Bengaluru",
+          "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4744101005",
+          "postedAt": "2026-10-19T05:20:50-04:00",
+          "firstSeen": "2026-12-07T08:08:11.696Z",
+          "lastSeen": "2026-12-07T08:08:11.696Z",
+          "status": "open",
+          "snippet": "Lead Database Administrator (General, Bengaluru)",
+          "normalizedFamily": "general",
+          "experienceLevel": "senior",
+          "extractedSkills": [],
+          "isRemote": false
+        },
+        {
+          "externalId": "4749790005",
+          "source": "greenhouse",
+          "title": "Manager, Events Marketing",
+          "team": "General",
+          "location": "Malaysia",
+          "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4749790005",
+          "postedAt": "2026-12-02T01:57:50-05:00",
+          "firstSeen": "2026-12-07T08:08:11.696Z",
+          "lastSeen": "2026-12-07T08:08:11.696Z",
+          "status": "open",
+          "snippet": "Manager, Events Marketing (General, Malaysia)",
+          "normalizedFamily": "general",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
+        },
+        {
+          "externalId": "4753870005",
+          "source": "greenhouse",
+          "title": "Manager, Risk Management",
+          "team": "General",
+          "location": "Malaysia",
+          "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4753870005",
+          "postedAt": "2026-11-16T05:01:59-05:00",
+          "firstSeen": "2026-12-07T08:08:11.696Z",
+          "lastSeen": "2026-12-07T08:08:11.696Z",
+          "status": "open",
+          "snippet": "Manager, Risk Management (General, Malaysia)",
+          "normalizedFamily": "general",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
+        },
+        {
+          "externalId": "4751768005",
+          "source": "greenhouse",
+          "title": "Product Manager II",
+          "team": "General",
+          "location": "Bengaluru",
+          "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4751768005",
+          "postedAt": "2026-11-25T06:20:39-05:00",
+          "firstSeen": "2026-12-07T08:08:11.696Z",
+          "lastSeen": "2026-12-07T08:08:11.696Z",
+          "status": "open",
+          "snippet": "Product Manager II (General, Bengaluru)",
+          "normalizedFamily": "product",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
+        },
+        {
+          "externalId": "4750360005",
+          "source": "greenhouse",
+          "title": "Product Manager II - AI",
+          "team": "General",
+          "location": "Bengaluru",
+          "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4750360005",
+          "postedAt": "2026-11-25T06:34:37-05:00",
+          "firstSeen": "2026-12-07T08:08:11.696Z",
+          "lastSeen": "2026-12-07T08:08:11.696Z",
+          "status": "open",
+          "snippet": "Product Manager II - AI (General, Bengaluru)",
+          "normalizedFamily": "ai-ml",
+          "experienceLevel": "mid",
+          "extractedSkills": [
+            "AI"
+          ],
+          "isRemote": false
+        },
+        {
+          "externalId": "4725604005",
+          "source": "greenhouse",
+          "title": "Senior Associate - Corporate Strategy",
+          "team": "General",
+          "location": "Bengaluru",
+          "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4725604005",
+          "postedAt": "2026-10-28T05:16:57-04:00",
+          "firstSeen": "2026-12-07T08:08:11.696Z",
+          "lastSeen": "2026-12-07T08:08:11.696Z",
+          "status": "open",
+          "snippet": "Senior Associate - Corporate Strategy (General, Bengaluru)",
+          "normalizedFamily": "general",
+          "experienceLevel": "senior",
+          "extractedSkills": [],
+          "isRemote": false
+        },
+        {
+          "externalId": "4759467005",
+          "source": "greenhouse",
+          "title": "Senior Associate, Emerging Business",
+          "team": "General",
+          "location": "Bengaluru",
+          "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4759467005",
+          "postedAt": "2026-12-02T01:57:03-05:00",
+          "firstSeen": "2026-12-07T08:08:11.696Z",
+          "lastSeen": "2026-12-07T08:08:11.696Z",
+          "status": "open",
+          "snippet": "Senior Associate, Emerging Business (General, Bengaluru)",
+          "normalizedFamily": "general",
+          "experienceLevel": "senior",
+          "extractedSkills": [],
+          "isRemote": false
+        },
+        {
+          "externalId": "4759910005",
+          "source": "greenhouse",
+          "title": "Senior Associate, Emerging Business",
+          "team": "General",
+          "location": "Bengaluru",
+          "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4759910005",
+          "postedAt": "2026-12-02T04:29:34-05:00",
+          "firstSeen": "2026-12-07T08:08:11.696Z",
+          "lastSeen": "2026-12-07T08:08:11.696Z",
+          "status": "open",
+          "snippet": "Senior Associate, Emerging Business (General, Bengaluru)",
+          "normalizedFamily": "general",
+          "experienceLevel": "senior",
+          "extractedSkills": [],
+          "isRemote": false
+        },
+        {
+          "externalId": "4759912005",
+          "source": "greenhouse",
+          "title": "Senior Associate, Emerging Business",
+          "team": "General",
+          "location": "Bengaluru",
+          "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4759912005",
+          "postedAt": "2026-12-04T08:00:13-05:00",
+          "firstSeen": "2026-12-07T08:08:11.696Z",
+          "lastSeen": "2026-12-07T08:08:11.696Z",
+          "status": "open",
+          "snippet": "Senior Associate, Emerging Business (General, Bengaluru)",
+          "normalizedFamily": "general",
+          "experienceLevel": "senior",
+          "extractedSkills": [],
+          "isRemote": false
+        },
+        {
+          "externalId": "4742859005",
+          "source": "greenhouse",
+          "title": "Senior Audit Finance",
+          "team": "General",
+          "location": "Malaysia",
+          "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4742859005",
+          "postedAt": "2026-10-13T22:42:41-04:00",
+          "firstSeen": "2026-12-07T08:08:11.696Z",
+          "lastSeen": "2026-12-07T08:08:11.696Z",
+          "status": "open",
+          "snippet": "Senior Audit Finance (General, Malaysia)",
+          "normalizedFamily": "general",
+          "experienceLevel": "senior",
+          "extractedSkills": [],
+          "isRemote": false
+        }
+      ],
+      "provenance": "Careers-page ATS spider (https://www.ycombinator.com/companies/razorpay)",
+      "sourceUrl": "https://www.ycombinator.com/companies/razorpay",
+      "retrievedAt": "2026-12-07T08:08:11.696Z",
+      "supportingSnippet": "Razorpay (YC Winter 2015, Bengaluru, KA, India): India's only full-stack financial solutions company for businesses.",
+      "founders": [
+        {
+          "id": "founder-razorpay-com",
+          "name": "Razorpay Founders",
+          "role": "Founding Team",
+          "roleType": "founder",
+          "bio": "India's only full-stack financial solutions company for businesses.",
+          "provenance": "https://www.ycombinator.com/companies/razorpay",
+          "sourceUrl": "https://www.ycombinator.com/companies/razorpay",
+          "retrievedAt": "2026-12-07T08:08:11.696Z",
+          "supportingSnippet": "Razorpay (YC Winter 2015, Bengaluru, KA, India): India's only full-stack financial solutions company for businesses.",
+          "facts": [
+            {
+              "id": "ff-razorpay.com-sector",
+              "kind": "interest",
+              "value": "Fintech",
+              "source": "https://www.ycombinator.com/companies/razorpay"
+            }
+          ],
+          "email": {
+            "address": "founders@razorpay.com",
+            "status": "likely",
+            "confidence": 65,
+            "method": "careers_spider+mx"
+          }
+        }
+      ]
+    },
+    {
+      "id": "st-weekday-works",
+      "name": "Weekday",
+      "domain": "weekday.works",
+      "website": "https://weekday.works",
+      "description": "AI recruiter that runs outbound sourcing campaigns to find top talent",
+      "companyHook": "Weekday is an AI sourcing agent for outbound recruiting in 2026. We reach passive candidates over email, WhatsApp, and phone at a 50%+ response rate.",
+      "sector": "SaaS",
+      "stage": "YC Winter 2021",
+      "fundingPublic": "YC Winter 2021 (Y Combinator)",
+      "city": "Bengaluru",
+      "techStack": [],
+      "atsBoard": {
+        "provider": "workable",
+        "boardId": "weekday-1"
+      },
+      "openRoles": [
+        {
+          "externalId": "2C09B31982",
+          "source": "workable",
+          "title": "2D Event Visualiser",
+          "team": "Weekday's Client via platform",
+          "location": "New Delhi",
+          "url": "https://apply.workable.com/j/2C09B31982",
+          "postedAt": "2026-12-01",
+          "firstSeen": "2026-12-07T08:08:11.696Z",
+          "lastSeen": "2026-12-07T08:08:11.696Z",
+          "status": "open",
+          "snippet": "2D Event Visualiser (Weekday's Client via platform, New Delhi)",
+          "normalizedFamily": "backend",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
+        },
+        {
+          "externalId": "68DDBBDAB2",
+          "source": "workable",
+          "title": "3D Artist - Modeling, Rigging, Animation & AI Training",
+          "team": "AI Training",
+          "location": "United States",
+          "url": "https://apply.workable.com/j/68DDBBDAB2",
+          "postedAt": "2026-11-17",
+          "firstSeen": "2026-12-07T08:08:11.696Z",
+          "lastSeen": "2026-12-07T08:08:11.696Z",
+          "status": "open",
+          "snippet": "3D Artist - Modeling, Rigging, Animation & AI Training (AI Training, United States)",
+          "normalizedFamily": "ai-ml",
+          "experienceLevel": "mid",
+          "extractedSkills": [
+            "AI"
+          ],
+          "isRemote": false
+        },
+        {
+          "externalId": "616E895961",
+          "source": "workable",
+          "title": "3D Creative Technologist, AI Expert",
+          "team": "AI Training",
+          "location": "United States",
+          "url": "https://apply.workable.com/j/616E895961",
+          "postedAt": "2026-11-27",
+          "firstSeen": "2026-12-07T08:08:11.696Z",
+          "lastSeen": "2026-12-07T08:08:11.696Z",
+          "status": "open",
+          "snippet": "3D Creative Technologist, AI Expert (AI Training, United States)",
+          "normalizedFamily": "ai-ml",
+          "experienceLevel": "mid",
+          "extractedSkills": [
+            "AI"
+          ],
+          "isRemote": false
+        },
+        {
+          "externalId": "3001BBE8C7",
+          "source": "workable",
+          "title": "5-Axis & Mill-Turn CAM Expert (Autodesk Fusion)",
+          "team": "AI Training",
+          "location": "United States",
+          "url": "https://apply.workable.com/j/3001BBE8C7",
+          "postedAt": "2026-12-07",
+          "firstSeen": "2026-12-07T08:08:11.696Z",
+          "lastSeen": "2026-12-07T08:08:11.696Z",
+          "status": "open",
+          "snippet": "5-Axis & Mill-Turn CAM Expert (Autodesk Fusion) (AI Training, United States)",
+          "normalizedFamily": "ai-ml",
+          "experienceLevel": "mid",
+          "extractedSkills": [
+            "AI"
+          ],
+          "isRemote": false
+        },
+        {
+          "externalId": "3001BBE8C7",
+          "source": "workable",
+          "title": "5-Axis & Mill-Turn CAM Expert (Autodesk Fusion)",
+          "team": "AI Training",
+          "location": "India",
+          "url": "https://apply.workable.com/j/3001BBE8C7",
+          "postedAt": "2026-12-07",
+          "firstSeen": "2026-12-07T08:08:11.696Z",
+          "lastSeen": "2026-12-07T08:08:11.696Z",
+          "status": "open",
+          "snippet": "5-Axis & Mill-Turn CAM Expert (Autodesk Fusion) (AI Training, India)",
+          "normalizedFamily": "ai-ml",
+          "experienceLevel": "mid",
+          "extractedSkills": [
+            "AI"
+          ],
+          "isRemote": false
+        },
+        {
+          "externalId": "4D05C2AB7B",
+          "source": "workable",
+          "title": "Account Director",
+          "team": "Weekday's Client via platform",
+          "location": "Dubai",
+          "url": "https://apply.workable.com/j/4D05C2AB7B",
+          "postedAt": "2026-08-18",
+          "firstSeen": "2026-12-07T08:08:11.696Z",
+          "lastSeen": "2026-12-07T08:08:11.696Z",
+          "status": "open",
+          "snippet": "Account Director (Weekday's Client via platform, Dubai)",
+          "normalizedFamily": "backend",
+          "experienceLevel": "lead",
+          "extractedSkills": [],
+          "isRemote": false
+        },
+        {
+          "externalId": "4358B9D2B9",
+          "source": "workable",
+          "title": "Account Director",
+          "team": "Weekday's Free Trial",
+          "location": "New York",
+          "url": "https://apply.workable.com/j/4358B9D2B9",
+          "postedAt": "2026-12-04",
+          "firstSeen": "2026-12-07T08:08:11.696Z",
+          "lastSeen": "2026-12-07T08:08:11.696Z",
+          "status": "open",
+          "snippet": "Account Director (Weekday's Free Trial, New York)",
+          "normalizedFamily": "general",
+          "experienceLevel": "lead",
+          "extractedSkills": [],
+          "isRemote": false
+        },
+        {
+          "externalId": "4358B9D2B9",
+          "source": "workable",
+          "title": "Account Director",
+          "team": "Weekday's Free Trial",
+          "location": "San Francisco",
+          "url": "https://apply.workable.com/j/4358B9D2B9",
+          "postedAt": "2026-12-04",
+          "firstSeen": "2026-12-07T08:08:11.696Z",
+          "lastSeen": "2026-12-07T08:08:11.696Z",
+          "status": "open",
+          "snippet": "Account Director (Weekday's Free Trial, San Francisco)",
+          "normalizedFamily": "general",
+          "experienceLevel": "lead",
+          "extractedSkills": [],
+          "isRemote": false
+        },
+        {
+          "externalId": "4358B9D2B9",
+          "source": "workable",
+          "title": "Account Director",
+          "team": "Weekday's Free Trial",
+          "location": "Toronto",
+          "url": "https://apply.workable.com/j/4358B9D2B9",
+          "postedAt": "2026-12-04",
+          "firstSeen": "2026-12-07T08:08:11.696Z",
+          "lastSeen": "2026-12-07T08:08:11.696Z",
+          "status": "open",
+          "snippet": "Account Director (Weekday's Free Trial, Toronto)",
+          "normalizedFamily": "general",
+          "experienceLevel": "lead",
+          "extractedSkills": [],
+          "isRemote": false
+        },
+        {
+          "externalId": "5B56074F69",
+          "source": "workable",
+          "title": "Account Director (Business Growth)",
+          "team": "Weekday's Client via platform",
+          "location": "Dubai",
+          "url": "https://apply.workable.com/j/5B56074F69",
+          "postedAt": "2026-08-26",
+          "firstSeen": "2026-12-07T08:08:11.696Z",
+          "lastSeen": "2026-12-07T08:08:11.696Z",
+          "status": "open",
+          "snippet": "Account Director (Business Growth) (Weekday's Client via platform, Dubai)",
+          "normalizedFamily": "backend",
+          "experienceLevel": "lead",
+          "extractedSkills": [],
+          "isRemote": false
+        },
+        {
+          "externalId": "22F5EB23F8",
+          "source": "workable",
+          "title": "Account Director (Enterprise)",
+          "team": "Weekday's Client via platform",
+          "location": "Dubai",
+          "url": "https://apply.workable.com/j/22F5EB23F8",
+          "postedAt": "2026-08-19",
+          "firstSeen": "2026-12-07T08:08:11.696Z",
+          "lastSeen": "2026-12-07T08:08:11.696Z",
+          "status": "open",
+          "snippet": "Account Director (Enterprise) (Weekday's Client via platform, Dubai)",
+          "normalizedFamily": "backend",
+          "experienceLevel": "lead",
+          "extractedSkills": [],
+          "isRemote": false
+        },
+        {
+          "externalId": "5F9E665227",
+          "source": "workable",
+          "title": "Account Director - Enterprise",
+          "team": "Weekday's Client via platform",
+          "location": "Dubai",
+          "url": "https://apply.workable.com/j/5F9E665227",
+          "postedAt": "2026-08-18",
+          "firstSeen": "2026-12-07T08:08:11.696Z",
+          "lastSeen": "2026-12-07T08:08:11.696Z",
+          "status": "open",
+          "snippet": "Account Director - Enterprise (Weekday's Client via platform, Dubai)",
+          "normalizedFamily": "backend",
+          "experienceLevel": "lead",
+          "extractedSkills": [],
+          "isRemote": false
+        },
+        {
+          "externalId": "0C3E843C6D",
+          "source": "workable",
+          "title": "Account Executive",
+          "team": "Weekday's Client via platform",
+          "location": "India",
+          "url": "https://apply.workable.com/j/0C3E843C6D",
+          "postedAt": "2026-12-03",
+          "firstSeen": "2026-12-07T08:08:11.696Z",
+          "lastSeen": "2026-12-07T08:08:11.696Z",
+          "status": "open",
+          "snippet": "Account Executive (Weekday's Client via platform, India)",
+          "normalizedFamily": "backend",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
+        },
+        {
+          "externalId": "BD91619A63",
+          "source": "workable",
+          "title": "Account Manager",
+          "team": "Weekday's Client via platform",
+          "location": "India",
+          "url": "https://apply.workable.com/j/BD91619A63",
+          "postedAt": "2026-08-17",
+          "firstSeen": "2026-12-07T08:08:11.696Z",
+          "lastSeen": "2026-12-07T08:08:11.696Z",
+          "status": "open",
+          "snippet": "Account Manager (Weekday's Client via platform, India)",
+          "normalizedFamily": "backend",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
+        },
+        {
+          "externalId": "865B1AB341",
+          "source": "workable",
+          "title": "Account Manager Intern",
+          "team": "Weekday's Internal Team",
+          "location": "India",
+          "url": "https://apply.workable.com/j/865B1AB341",
+          "postedAt": "2026-01-08",
+          "firstSeen": "2026-12-07T08:08:11.696Z",
+          "lastSeen": "2026-12-07T08:08:11.696Z",
+          "status": "open",
+          "snippet": "Account Manager Intern (Weekday's Internal Team, India)",
+          "normalizedFamily": "general",
+          "experienceLevel": "intern",
+          "extractedSkills": [],
+          "isRemote": false
+        },
+        {
+          "externalId": "9F03B1AFF1",
+          "source": "workable",
+          "title": "Accounting & Audit Expert",
+          "team": "Weekday's Client via platform",
+          "location": "United States",
+          "url": "https://apply.workable.com/j/9F03B1AFF1",
+          "postedAt": "2025-09-11",
+          "firstSeen": "2026-12-07T08:08:11.696Z",
+          "lastSeen": "2026-12-07T08:08:11.696Z",
+          "status": "open",
+          "snippet": "Accounting & Audit Expert (Weekday's Client via platform, United States)",
+          "normalizedFamily": "backend",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
+        },
+        {
+          "externalId": "A28503A337",
+          "source": "workable",
+          "title": "Accounting and Financial Reporting Manager",
+          "team": "Weekday's Client via platform",
+          "location": "Mumbai",
+          "url": "https://apply.workable.com/j/A28503A337",
+          "postedAt": "2026-12-05",
+          "firstSeen": "2026-12-07T08:08:11.696Z",
+          "lastSeen": "2026-12-07T08:08:11.696Z",
+          "status": "open",
+          "snippet": "Accounting and Financial Reporting Manager (Weekday's Client via platform, Mumbai)",
+          "normalizedFamily": "backend",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
+        },
+        {
+          "externalId": "1A21D4A02F",
+          "source": "workable",
+          "title": "Accounting and Financial Reporting Manager",
+          "team": "Weekday's Client via platform",
+          "location": "Mumbai",
+          "url": "https://apply.workable.com/j/1A21D4A02F",
+          "postedAt": "2026-12-05",
+          "firstSeen": "2026-12-07T08:08:11.696Z",
+          "lastSeen": "2026-12-07T08:08:11.696Z",
+          "status": "open",
+          "snippet": "Accounting and Financial Reporting Manager (Weekday's Client via platform, Mumbai)",
+          "normalizedFamily": "backend",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
+        },
+        {
+          "externalId": "B1FF90F9D4",
+          "source": "workable",
+          "title": "Accounting Professionals",
+          "team": "AI Training",
+          "location": "United States",
+          "url": "https://apply.workable.com/j/B1FF90F9D4",
+          "postedAt": "2026-11-23",
+          "firstSeen": "2026-12-07T08:08:11.696Z",
+          "lastSeen": "2026-12-07T08:08:11.696Z",
+          "status": "open",
+          "snippet": "Accounting Professionals (AI Training, United States)",
+          "normalizedFamily": "ai-ml",
+          "experienceLevel": "mid",
+          "extractedSkills": [
+            "AI"
+          ],
+          "isRemote": false
+        },
+        {
+          "externalId": "B1FF90F9D4",
+          "source": "workable",
+          "title": "Accounting Professionals",
+          "team": "AI Training",
+          "location": "India",
+          "url": "https://apply.workable.com/j/B1FF90F9D4",
+          "postedAt": "2026-11-23",
+          "firstSeen": "2026-12-07T08:08:11.696Z",
+          "lastSeen": "2026-12-07T08:08:11.696Z",
+          "status": "open",
+          "snippet": "Accounting Professionals (AI Training, India)",
+          "normalizedFamily": "ai-ml",
+          "experienceLevel": "mid",
+          "extractedSkills": [
+            "AI"
+          ],
+          "isRemote": false
+        },
+        {
+          "externalId": "18CBAE2C8B",
+          "source": "workable",
+          "title": "Accounts Executive",
+          "team": "Weekday's Client via platform",
+          "location": "Hyderabad",
+          "url": "https://apply.workable.com/j/18CBAE2C8B",
+          "postedAt": "2026-12-05",
+          "firstSeen": "2026-12-07T08:08:11.696Z",
+          "lastSeen": "2026-12-07T08:08:11.696Z",
+          "status": "open",
+          "snippet": "Accounts Executive (Weekday's Client via platform, Hyderabad)",
+          "normalizedFamily": "backend",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
+        },
+        {
+          "externalId": "B29C3D830C",
+          "source": "workable",
+          "title": "Accounts Payable Specialist",
+          "team": "Weekday's Client via platform",
+          "location": "Seward",
+          "url": "https://apply.workable.com/j/B29C3D830C",
+          "postedAt": "2026-11-21",
+          "firstSeen": "2026-12-07T08:08:11.696Z",
+          "lastSeen": "2026-12-07T08:08:11.696Z",
+          "status": "open",
+          "snippet": "Accounts Payable Specialist (Weekday's Client via platform, Seward)",
+          "normalizedFamily": "backend",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
+        },
+        {
+          "externalId": "F91CE6319E",
+          "source": "workable",
+          "title": "Accounts Receivable",
+          "team": "Weekday's Client via platform",
+          "location": "Ahmedabad",
+          "url": "https://apply.workable.com/j/F91CE6319E",
+          "postedAt": "2026-08-26",
+          "firstSeen": "2026-12-07T08:08:11.696Z",
+          "lastSeen": "2026-12-07T08:08:11.696Z",
+          "status": "open",
+          "snippet": "Accounts Receivable (Weekday's Client via platform, Ahmedabad)",
+          "normalizedFamily": "backend",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
+        },
+        {
+          "externalId": "D914B8166D",
+          "source": "workable",
+          "title": "Accounts Receivable & payable Specialist",
+          "team": "Weekday's Client via platform",
+          "location": "Delhi",
+          "url": "https://apply.workable.com/j/D914B8166D",
+          "postedAt": "2026-11-19",
+          "firstSeen": "2026-12-07T08:08:11.696Z",
+          "lastSeen": "2026-12-07T08:08:11.696Z",
+          "status": "open",
+          "snippet": "Accounts Receivable & payable Specialist (Weekday's Client via platform, Delhi)",
+          "normalizedFamily": "backend",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
+        },
+        {
+          "externalId": "D914B8166D",
+          "source": "workable",
+          "title": "Accounts Receivable & payable Specialist",
+          "team": "Weekday's Client via platform",
+          "location": "Gurugram",
+          "url": "https://apply.workable.com/j/D914B8166D",
+          "postedAt": "2026-11-19",
+          "firstSeen": "2026-12-07T08:08:11.696Z",
+          "lastSeen": "2026-12-07T08:08:11.696Z",
+          "status": "open",
+          "snippet": "Accounts Receivable & payable Specialist (Weekday's Client via platform, Gurugram)",
+          "normalizedFamily": "backend",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
+        }
+      ],
+      "provenance": "Careers-page ATS spider (https://www.ycombinator.com/companies/weekday)",
+      "sourceUrl": "https://www.ycombinator.com/companies/weekday",
+      "retrievedAt": "2026-12-07T08:08:11.696Z",
+      "supportingSnippet": "Weekday (YC Winter 2021, Bengaluru, KA, India; Remote): AI recruiter that runs outbound sourcing campaigns to find top talent",
+      "founders": [
+        {
+          "id": "founder-weekday-works",
+          "name": "Weekday Founders",
+          "role": "Founding Team",
+          "roleType": "founder",
+          "bio": "AI recruiter that runs outbound sourcing campaigns to find top talent",
+          "provenance": "https://www.ycombinator.com/companies/weekday",
+          "sourceUrl": "https://www.ycombinator.com/companies/weekday",
+          "retrievedAt": "2026-12-07T08:08:11.696Z",
+          "supportingSnippet": "Weekday (YC Winter 2021, Bengaluru, KA, India; Remote): AI recruiter that runs outbound sourcing campaigns to find top talent",
+          "facts": [
+            {
+              "id": "ff-weekday.works-sector",
+              "kind": "interest",
+              "value": "SaaS",
+              "source": "https://www.ycombinator.com/companies/weekday"
+            }
+          ],
+          "email": {
+            "address": "founders@weekday.works",
+            "status": "likely",
+            "confidence": 65,
+            "method": "careers_spider+mx"
+          }
+        }
+      ]
+    },
+    {
+      "id": "st-bolna-ai",
+      "name": "Bolna AI",
+      "domain": "bolna.ai",
+      "website": "https://bolna.ai",
+      "description": "Voice AI to enable India's next billion",
+      "companyHook": "Bolna is a conversational AI platform for AI voice agents that hold natural phone conversations in Hindi, English, Tamil and more. Start free, pay per minute.",
+      "sector": "SaaS",
+      "stage": "YC Fall 2025",
+      "fundingPublic": "YC Fall 2025 (Y Combinator)",
+      "city": "Bengaluru",
+      "techStack": [],
+      "atsBoard": {
+        "provider": "ashby",
+        "boardId": "bolna"
+      },
+      "openRoles": [
+        {
+          "externalId": "131e206f-3fd9-4905-9f4c-c3fdc4c32cc9",
+          "source": "ashby",
+          "title": "AI Solutions Engineer",
+          "team": "Business",
+          "location": "Bengaluru",
+          "url": "https://jobs.ashbyhq.com/bolna/131e206f-3fd9-4905-9f4c-c3fdc4c32cc9",
+          "postedAt": "2026-07-03T14:07:26.107+00:00",
+          "firstSeen": "2026-12-07T08:08:11.696Z",
+          "lastSeen": "2026-12-07T08:08:11.696Z",
+          "status": "open",
+          "snippet": "AI Solutions Engineer (Business, Bengaluru)",
+          "normalizedFamily": "ai-ml",
+          "experienceLevel": "mid",
+          "extractedSkills": [
+            "AI"
+          ],
+          "isRemote": false
+        },
+        {
+          "externalId": "3781a40c-abca-4c5a-881d-69b85ad08735",
+          "source": "ashby",
+          "title": "Enterprise Lead",
+          "team": "Business",
+          "location": "Delhi",
+          "url": "https://jobs.ashbyhq.com/bolna/3781a40c-abca-4c5a-881d-69b85ad08735",
+          "postedAt": "2026-11-17T02:13:13.225+00:00",
+          "firstSeen": "2026-12-07T08:08:11.696Z",
+          "lastSeen": "2026-12-07T08:08:11.696Z",
+          "status": "open",
+          "snippet": "Enterprise Lead (Business, Delhi)",
+          "normalizedFamily": "general",
+          "experienceLevel": "senior",
+          "extractedSkills": [],
+          "isRemote": false
+        },
+        {
+          "externalId": "2ceb7349-ccd0-46b8-957c-03321846cf59",
+          "source": "ashby",
+          "title": "IT & Compliance  Operations",
+          "team": "Engineering",
+          "location": "Bengaluru",
+          "url": "https://jobs.ashbyhq.com/bolna/2ceb7349-ccd0-46b8-957c-03321846cf59",
+          "postedAt": "2026-11-25T10:04:10.257+00:00",
+          "firstSeen": "2026-12-07T08:08:11.696Z",
+          "lastSeen": "2026-12-07T08:08:11.696Z",
+          "status": "open",
+          "snippet": "IT & Compliance  Operations (Engineering, Bengaluru)",
+          "normalizedFamily": "general",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
+        },
+        {
+          "externalId": "b193b75d-93b3-40b4-93fa-43a2c9d50583",
+          "source": "ashby",
+          "title": "GTM Associate",
+          "team": "Business",
+          "location": "Bengaluru",
+          "url": "https://jobs.ashbyhq.com/bolna/b193b75d-93b3-40b4-93fa-43a2c9d50583",
+          "postedAt": "2026-11-02T13:20:49.587+00:00",
+          "firstSeen": "2026-12-07T08:08:11.696Z",
+          "lastSeen": "2026-12-07T08:08:11.696Z",
+          "status": "open",
+          "snippet": "GTM Associate (Business, Bengaluru)",
+          "normalizedFamily": "general",
+          "experienceLevel": "entry",
+          "extractedSkills": [],
+          "isRemote": false
+        },
+        {
+          "externalId": "e18828d6-f33f-4530-9efe-0768d26cdfa5",
+          "source": "ashby",
+          "title": "Product Manager",
+          "team": "Product",
+          "location": "Bengaluru",
+          "url": "https://jobs.ashbyhq.com/bolna/e18828d6-f33f-4530-9efe-0768d26cdfa5",
+          "postedAt": "2026-11-04T17:25:32.479+00:00",
+          "firstSeen": "2026-12-07T08:08:11.696Z",
+          "lastSeen": "2026-12-07T08:08:11.696Z",
+          "status": "open",
+          "snippet": "Product Manager (Product, Bengaluru)",
+          "normalizedFamily": "product",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
+        },
+        {
+          "externalId": "13723577-e495-4ba5-b604-356d9465ff03",
+          "source": "ashby",
+          "title": "Conversation Quality Analyst",
+          "team": "Business",
+          "location": "Bengaluru",
+          "url": "https://jobs.ashbyhq.com/bolna/13723577-e495-4ba5-b604-356d9465ff03",
+          "postedAt": "2026-11-11T05:41:27.536+00:00",
+          "firstSeen": "2026-12-07T08:08:11.696Z",
+          "lastSeen": "2026-12-07T08:08:11.696Z",
+          "status": "open",
+          "snippet": "Conversation Quality Analyst (Business, Bengaluru)",
+          "normalizedFamily": "general",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
+        },
+        {
+          "externalId": "a95b26d8-00d6-496f-a9b3-290d09273de7",
+          "source": "ashby",
+          "title": "Senior Product Engineer, Backend",
+          "team": "Engineering",
+          "location": "Bengaluru",
+          "url": "https://jobs.ashbyhq.com/bolna/a95b26d8-00d6-496f-a9b3-290d09273de7",
+          "postedAt": "2026-11-27T14:21:13.149+00:00",
+          "firstSeen": "2026-12-07T08:08:11.696Z",
+          "lastSeen": "2026-12-07T08:08:11.696Z",
+          "status": "open",
+          "snippet": "Senior Product Engineer, Backend (Engineering, Bengaluru)",
+          "normalizedFamily": "backend",
+          "experienceLevel": "senior",
+          "extractedSkills": [],
+          "isRemote": false
+        },
+        {
+          "externalId": "f7cc2d1d-5fae-494e-9c5f-06404f82f43b",
+          "source": "ashby",
+          "title": "Product Engineer, Backend",
+          "team": "Engineering",
+          "location": "Bengaluru",
+          "url": "https://jobs.ashbyhq.com/bolna/f7cc2d1d-5fae-494e-9c5f-06404f82f43b",
+          "postedAt": "2026-11-27T14:21:13.011+00:00",
+          "firstSeen": "2026-12-07T08:08:11.696Z",
+          "lastSeen": "2026-12-07T08:08:11.696Z",
+          "status": "open",
+          "snippet": "Product Engineer, Backend (Engineering, Bengaluru)",
+          "normalizedFamily": "backend",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
+        },
+        {
+          "externalId": "dae9d4f0-fcef-478d-a774-86e80eb437ac",
+          "source": "ashby",
+          "title": "Product Engineer, Voice AI",
+          "team": "Engineering",
+          "location": "Bengaluru",
+          "url": "https://jobs.ashbyhq.com/bolna/dae9d4f0-fcef-478d-a774-86e80eb437ac",
+          "postedAt": "2026-11-27T14:20:04.225+00:00",
+          "firstSeen": "2026-12-07T08:08:11.696Z",
+          "lastSeen": "2026-12-07T08:08:11.696Z",
+          "status": "open",
+          "snippet": "Product Engineer, Voice AI (Engineering, Bengaluru)",
+          "normalizedFamily": "ai-ml",
+          "experienceLevel": "mid",
+          "extractedSkills": [
+            "AI"
+          ],
+          "isRemote": false
+        }
+      ],
+      "provenance": "Careers-page ATS spider (https://www.ycombinator.com/companies/bolna-ai)",
+      "sourceUrl": "https://www.ycombinator.com/companies/bolna-ai",
+      "retrievedAt": "2026-12-07T08:08:11.696Z",
+      "supportingSnippet": "Bolna AI (YC Fall 2025, Bengaluru, KA, India): Voice AI to enable India's next billion",
+      "founders": [
+        {
+          "id": "founder-bolna-ai",
+          "name": "Bolna AI Founders",
+          "role": "Founding Team",
+          "roleType": "founder",
+          "bio": "Voice AI to enable India's next billion",
+          "provenance": "https://www.ycombinator.com/companies/bolna-ai",
+          "sourceUrl": "https://www.ycombinator.com/companies/bolna-ai",
+          "retrievedAt": "2026-12-07T08:08:11.696Z",
+          "supportingSnippet": "Bolna AI (YC Fall 2025, Bengaluru, KA, India): Voice AI to enable India's next billion",
+          "facts": [
+            {
+              "id": "ff-bolna.ai-sector",
+              "kind": "interest",
+              "value": "SaaS",
+              "source": "https://www.ycombinator.com/companies/bolna-ai"
+            }
+          ],
+          "email": {
+            "address": "founders@bolna.ai",
+            "status": "likely",
+            "confidence": 65,
+            "method": "careers_spider+mx"
+          }
+        }
+      ]
+    },
+    {
+      "id": "st-cardboard-ai",
+      "name": "Cardboard",
+      "domain": "cardboard.ai",
+      "website": "https://cardboard.ai",
+      "description": "AI video editor (raw footage into finished videos)",
+      "companyHook": "An agentic AI video editor for you and your team, in your browser and on your Mac. Describe your edit and Cardboard cuts, captions, reframes, and composes it.",
+      "sector": "SaaS",
+      "stage": "YC Winter 2026",
+      "fundingPublic": "YC Winter 2026 (Y Combinator)",
+      "city": "Bengaluru",
+      "techStack": [],
+      "atsBoard": {
+        "provider": "ashby",
+        "boardId": "cardboard"
+      },
+      "openRoles": [
+        {
+          "externalId": "71a37ec3-d1df-4769-b018-a1c8f986bc1f",
+          "source": "ashby",
+          "title": "Backend Engineer",
+          "team": "Tech",
+          "location": "Bengaluru",
+          "url": "https://jobs.ashbyhq.com/cardboard/71a37ec3-d1df-4769-b018-a1c8f986bc1f",
+          "postedAt": "2026-08-13T08:11:17.881+00:00",
+          "firstSeen": "2026-12-07T08:08:11.696Z",
+          "lastSeen": "2026-12-07T08:08:11.696Z",
+          "status": "open",
+          "snippet": "Backend Engineer (Tech, Bengaluru)",
+          "normalizedFamily": "backend",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
+        },
+        {
+          "externalId": "921e0575-f829-4721-923d-36c2a8d6c7c7",
+          "source": "ashby",
+          "title": "Founding Designer",
+          "team": "Design",
+          "location": "Bengaluru",
+          "url": "https://jobs.ashbyhq.com/cardboard/921e0575-f829-4721-923d-36c2a8d6c7c7",
+          "postedAt": "2026-06-20T12:35:52.703+00:00",
+          "firstSeen": "2026-12-07T08:08:11.696Z",
+          "lastSeen": "2026-12-07T08:08:11.696Z",
+          "status": "open",
+          "snippet": "Founding Designer (Design, Bengaluru)",
+          "normalizedFamily": "general",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
+        },
+        {
+          "externalId": "8ef0724c-e8f8-48ca-9f11-e21096b7474c",
+          "source": "ashby",
+          "title": "Founding Design Engineer",
+          "team": "Tech",
+          "location": "Bengaluru",
+          "url": "https://jobs.ashbyhq.com/cardboard/8ef0724c-e8f8-48ca-9f11-e21096b7474c",
+          "postedAt": "2026-06-22T11:31:57.236+00:00",
+          "firstSeen": "2026-12-07T08:08:11.696Z",
+          "lastSeen": "2026-12-07T08:08:11.696Z",
+          "status": "open",
+          "snippet": "Founding Design Engineer (Tech, Bengaluru)",
+          "normalizedFamily": "general",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
+        },
+        {
+          "externalId": "744b9881-cf83-4b20-b6dd-5ef8e8082e62",
+          "source": "ashby",
+          "title": "Product Engineer (Fullstack)",
+          "team": "Tech",
+          "location": "Bengaluru",
+          "url": "https://jobs.ashbyhq.com/cardboard/744b9881-cf83-4b20-b6dd-5ef8e8082e62",
+          "postedAt": "2026-08-26T18:44:09.204+00:00",
+          "firstSeen": "2026-12-07T08:08:11.696Z",
+          "lastSeen": "2026-12-07T08:08:11.696Z",
+          "status": "open",
+          "snippet": "Product Engineer (Fullstack) (Tech, Bengaluru)",
+          "normalizedFamily": "fullstack",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
+        },
+        {
+          "externalId": "2aa3c489-f09e-4b92-b338-67dc86feec7d",
+          "source": "ashby",
+          "title": "Senior Applied ML Engineer, Evals & Data",
+          "team": "Tech",
+          "location": "Bengaluru",
+          "url": "https://jobs.ashbyhq.com/cardboard/2aa3c489-f09e-4b92-b338-67dc86feec7d",
+          "postedAt": "2026-08-15T11:14:50.917+00:00",
+          "firstSeen": "2026-12-07T08:08:11.696Z",
+          "lastSeen": "2026-12-07T08:08:11.696Z",
+          "status": "open",
+          "snippet": "Senior Applied ML Engineer, Evals & Data (Tech, Bengaluru)",
+          "normalizedFamily": "ai-ml",
+          "experienceLevel": "senior",
+          "extractedSkills": [
+            "ML"
+          ],
+          "isRemote": false
+        },
+        {
+          "externalId": "15059bdf-1221-42a1-b5b5-ea7e4f92f52f",
+          "source": "ashby",
+          "title": "Open Application",
+          "team": "Open Application",
+          "location": "Bengaluru",
+          "url": "https://jobs.ashbyhq.com/cardboard/15059bdf-1221-42a1-b5b5-ea7e4f92f52f",
+          "postedAt": "2026-09-29T12:48:45.723+00:00",
+          "firstSeen": "2026-12-07T08:08:11.696Z",
+          "lastSeen": "2026-12-07T08:08:11.696Z",
+          "status": "open",
+          "snippet": "Open Application (Open Application, Bengaluru)",
+          "normalizedFamily": "general",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
+        },
+        {
+          "externalId": "a18a5b6c-8b4a-4418-be14-55235744313f",
+          "source": "ashby",
+          "title": "Product Engineer (Mobile)",
+          "team": "Tech",
+          "location": "Bengaluru",
+          "url": "https://jobs.ashbyhq.com/cardboard/a18a5b6c-8b4a-4418-be14-55235744313f",
+          "postedAt": "2026-10-03T08:27:06.524+00:00",
+          "firstSeen": "2026-12-07T08:08:11.696Z",
+          "lastSeen": "2026-12-07T08:08:11.696Z",
+          "status": "open",
+          "snippet": "Product Engineer (Mobile) (Tech, Bengaluru)",
+          "normalizedFamily": "fullstack",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
+        }
+      ],
+      "provenance": "Careers-page ATS spider (https://www.ycombinator.com/companies/cardboard)",
+      "sourceUrl": "https://www.ycombinator.com/companies/cardboard",
+      "retrievedAt": "2026-12-07T08:08:11.696Z",
+      "supportingSnippet": "Cardboard (YC Winter 2026, Bengaluru, KA, India): AI video editor (raw footage into finished videos)",
+      "founders": [
+        {
+          "id": "founder-cardboard-ai",
+          "name": "Cardboard Founders",
+          "role": "Founding Team",
+          "roleType": "founder",
+          "bio": "AI video editor (raw footage into finished videos)",
+          "provenance": "https://www.ycombinator.com/companies/cardboard",
+          "sourceUrl": "https://www.ycombinator.com/companies/cardboard",
+          "retrievedAt": "2026-12-07T08:08:11.696Z",
+          "supportingSnippet": "Cardboard (YC Winter 2026, Bengaluru, KA, India): AI video editor (raw footage into finished videos)",
+          "facts": [
+            {
+              "id": "ff-cardboard.ai-sector",
+              "kind": "interest",
+              "value": "SaaS",
+              "source": "https://www.ycombinator.com/companies/cardboard"
+            }
+          ],
+          "email": {
+            "address": "founders@cardboard.ai",
+            "status": "likely",
+            "confidence": 65,
+            "method": "careers_spider+mx"
           }
         }
       ]
@@ -19022,7 +20169,7 @@
     }
   ],
   "skillWeights": {
-    "ai": 3.628,
-    "ml": 5.014
+    "ai": 3.039,
+    "ml": 4.774
   }
 }
