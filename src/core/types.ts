@@ -141,5 +141,6 @@ export interface KoalaLocalState {
   selectedFounderId: string;
   drafts: Record<string, DraftRecord>;
   tracker: Record<string, ResponseStatus>;
+  hiddenIds?: string[];
   localHrUnmask?: Record<string, { name: string; email: string }>;
 }

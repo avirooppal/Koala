@@ -81,6 +81,7 @@ export function KoalaApp() {
   const [maxDaysAgo, setMaxDaysAgo] = useState<number>(0); // 0 = all live
   const [searchQ, setSearchQ] = useState("");
   const [selectedRole, setSelectedRole] = useState<OpenRole | null>(null);
+  const [mobilePreview, setMobilePreview] = useState(false);
   const [newFactKind, setNewFactKind] = useState<FactKind>("skill");
   const [newFactValue, setNewFactValue] = useState("");
   const [copiedMsg, setCopiedMsg] = useState("");
@@ -169,9 +170,11 @@ export function KoalaApp() {
         const hay = `${item.role.title} ${item.startup.name} ${item.founder.name} ${item.startup.sector} ${item.startup.city}`.toLowerCase();
         if (!hay.includes(searchQ.toLowerCase())) return false;
       }
+      const roleKey = `${item.startup.id}-${item.role.source}-${item.role.externalId}`;
+      if (state.hiddenIds?.includes(roleKey)) return false;
       return true;
     });
-  }, [startups, state.profile, state.facts, skillWeights, sectorFilter, cityFilter, maxDaysAgo, searchQ]);
+  }, [startups, state.profile, state.facts, state.hiddenIds, skillWeights, sectorFilter, cityFilter, maxDaysAgo, searchQ]);
 
   const rankedPeople = useMemo(() => {
     const list: ReturnType<typeof scoreMatchInBrowser>[] = [];
@@ -378,45 +381,64 @@ export function KoalaApp() {
 
   return (
     <div className="mx-auto max-w-5xl px-4 py-6">
-      {/* Header: Step N of 6 + Back */}
-      <header className="mb-6 flex flex-wrap items-center justify-between gap-4 border-b-2 border-black pb-4">
-        <div className="flex items-center gap-3">
-          <div className="nb-card bg-[#fde047] text-[#111111] px-3 py-1 text-xl font-black">
-            KOALA
+      {/* Header: Clickable 6-Step Progress Bar */}
+      <header className="mb-6 space-y-3 border-b-2 border-black pb-4">
+        <div className="flex flex-wrap items-center justify-between gap-4">
+          <div className="flex items-center gap-3">
+            <div className="nb-card bg-[#fde047] text-[#111111] px-3 py-1 text-xl font-black">
+              KOALA
+            </div>
+            <span className="text-sm font-black uppercase">
+              Step {state.step} of 6: {STEP_TITLES[state.step - 1]}
+            </span>
           </div>
-          <span className="text-sm font-black uppercase">
-            Step {state.step} of 6: {STEP_TITLES[state.step - 1]}
-          </span>
-        </div>
-        <div className="flex items-center gap-2">
-          <button
-            onClick={() => setDarkMode((d) => !d)}
-            className="nb-btn flex items-center gap-1 bg-white px-2.5 py-1.5 text-xs"
-            title="Toggle Dark Mode"
-          >
-            {darkMode ? <Sun className="h-3.5 w-3.5" /> : <Moon className="h-3.5 w-3.5" />}
-          </button>
-          {state.step > 1 && (
+          <div className="flex items-center gap-2">
             <button
-              onClick={() => setStep(state.step - 1)}
-              className="nb-btn flex items-center gap-1 bg-white px-3 py-1.5 text-xs"
+              onClick={() => setDarkMode((d) => !d)}
+              className="nb-btn flex items-center gap-1 bg-white px-2.5 py-1.5 text-xs"
+              title="Toggle Dark Mode"
             >
-              <ArrowLeft className="h-3.5 w-3.5" /> Back
+              {darkMode ? <Sun className="h-3.5 w-3.5" /> : <Moon className="h-3.5 w-3.5" />}
             </button>
-          )}
-          <button
-            onClick={handleExportJson}
-            className="nb-btn bg-white px-3 py-1.5 text-xs"
-          >
-            Export JSON
-          </button>
-          <button
-            onClick={handleClearData}
-            className="nb-btn bg-[#fb923c] px-3 py-1.5 text-xs"
-          >
-            Clear all my data
-          </button>
+            {state.step > 1 && (
+              <button
+                onClick={() => setStep(state.step - 1)}
+                className="nb-btn flex items-center gap-1 bg-white px-3 py-1.5 text-xs"
+              >
+                <ArrowLeft className="h-3.5 w-3.5" /> Back
+              </button>
+            )}
+            <button
+              onClick={handleExportJson}
+              className="nb-btn bg-white px-3 py-1.5 text-xs"
+            >
+              Export JSON
+            </button>
+            <button
+              onClick={handleClearData}
+              className="nb-btn bg-[#fb923c] text-[#111111] px-3 py-1.5 text-xs"
+            >
+              Clear all my data
+            </button>
+          </div>
         </div>
+        <nav className="flex flex-wrap gap-1.5">
+          {STEP_TITLES.map((title, idx) => {
+            const num = idx + 1;
+            const active = state.step === num;
+            return (
+              <button
+                key={title}
+                onClick={() => setStep(num)}
+                className={`nb-btn px-2.5 py-1 text-xs ${
+                  active ? "bg-[#fde047] text-[#111111]" : "bg-white"
+                }`}
+              >
+                {num}. {title}
+              </button>
+            );
+          })}
+        </nav>
       </header>
 
       {/* STEP 1: BACKGROUND */}
@@ -802,19 +824,33 @@ export function KoalaApp() {
                             Apply ↗
                           </a>
                         </div>
-                        <button
-                          onClick={() => {
-                            setSelectedRole(role);
-                            setState((p) => ({
-                              ...p,
-                              selectedFounderId: item.founder.id,
-                              step: 4,
-                            }));
-                          }}
-                          className="text-xs font-bold underline text-[#111111]"
-                        >
-                          Details →
-                        </button>
+                        <div className="flex items-center gap-2">
+                          <button
+                            onClick={() => {
+                              const roleKey = `${item.startup.id}-${role.source}-${role.externalId}`;
+                              setState((p) => ({
+                                ...p,
+                                hiddenIds: [...(p.hiddenIds || []), roleKey],
+                              }));
+                            }}
+                            className="text-[11px] text-neutral-500 hover:underline"
+                          >
+                            Hide
+                          </button>
+                          <button
+                            onClick={() => {
+                              setSelectedRole(role);
+                              setState((p) => ({
+                                ...p,
+                                selectedFounderId: item.founder.id,
+                                step: 4,
+                              }));
+                            }}
+                            className="text-xs font-bold underline text-[#111111]"
+                          >
+                            Details →
+                          </button>
+                        </div>
                       </div>
                     </div>
                   );
@@ -1009,14 +1045,34 @@ export function KoalaApp() {
           <section className="nb-card p-5 space-y-4">
             <div className="flex items-center justify-between">
               <h2 className="text-xl font-black">Review & Edit Email</h2>
-              <span
-                className={`nb-badge ${
-                  activeDraft.wordCount <= 150 ? "bg-[#4ade80]" : "bg-[#fb923c]"
-                }`}
-              >
-                {activeDraft.wordCount} words
-              </span>
+              <div className="flex items-center gap-2">
+                <button
+                  type="button"
+                  onClick={() => setMobilePreview((m) => !m)}
+                  className="nb-btn bg-white px-2.5 py-0.5 text-[11px]"
+                >
+                  {mobilePreview ? "Editor View" : "Mobile Preview (360px)"}
+                </button>
+                <span
+                  className={`nb-badge ${
+                    activeDraft.wordCount <= 150 ? "bg-[#4ade80] text-[#111111]" : "bg-[#fb923c] text-[#111111]"
+                  }`}
+                >
+                  {activeDraft.wordCount} words
+                </span>
+              </div>
             </div>
+
+            {mobilePreview && (
+              <div className="mx-auto w-[360px] max-w-full border-2 border-black bg-white p-4 text-xs text-[#111111] space-y-2">
+                <div className="font-bold border-b border-black/20 pb-1">
+                  {activeDraft.subject}
+                </div>
+                <div className="whitespace-pre-wrap leading-relaxed">
+                  {activeDraft.body}
+                </div>
+              </div>
+            )}
 
             {activeDraft.unsupportedClaims.length > 0 && (
               <div className="border-2 border-black bg-[#fb923c] p-3 text-xs font-bold">
