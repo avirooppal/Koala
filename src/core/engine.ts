@@ -619,6 +619,22 @@ const FAMILY_ADJACENCY: Record<string, Record<string, number>> = {
   product: { product: 1.0 },
 };
 
+export function isIndiaOrRemoteRole(location: string): boolean {
+  const l = (location || "").toLowerCase();
+  if (!l || l === "india" || l === "remote") return true;
+  if (
+    /\b(india|bengaluru|bangalore|mumbai|delhi|ncr|gurugram|gurgaon|noida|hyderabad|pune|chennai|kolkata|ahmedabad|jaipur|kochi|indore|bhavnagar|patna|chandigarh)\b/i.test(
+      l
+    )
+  ) {
+    return true;
+  }
+  if (/\b(us|usa|united states|uk|london|tokyo|japan|mexico|latam|canada|germany|berlin|san francisco|new york|austin|seattle|san mateo|los angeles|singapore|dubai)\b/i.test(l)) {
+    return false;
+  }
+  return true;
+}
+
 export function detectRoleFamily(text: string): string {
   const l = (text || "").toLowerCase();
   for (const [fam, kws] of Object.entries(ROLE_FAMILY_MAP)) {
@@ -664,6 +680,7 @@ export function scoreAllOpenRolesInBrowser(
 
     for (const role of startup.openRoles || []) {
       if (role.status !== "open") continue;
+      if (!isIndiaOrRemoteRole(role.location)) continue;
 
       const roleFam = role.normalizedFamily || detectRoleFamily(`${role.title} ${role.team}`);
       const hay = `${role.title} ${role.team} ${role.location} ${role.snippet || ""}`.toLowerCase();
