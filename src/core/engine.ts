@@ -529,3 +529,25 @@ export function scoreHrCompanyMatch(
     reasons: reasons.slice(0, 3),
   };
 }
+
+export function composeBumpEmail(
+  founderName: string,
+  startupName: string,
+  roleTitle: string,
+  userName: string
+): { subject: string; body: string } {
+  const first = founderName.split(" ")[0];
+  return {
+    subject: `Re: ${roleTitle || startupName} — quick follow-up`,
+    body: [
+      `Hi ${first},`,
+      ``,
+      `Bumping this once in case it got buried — still very keen on the ${roleTitle || "engineering"} role at ${startupName}.`,
+      ``,
+      `Happy to send a 2-min Loom or portfolio link if helpful.`,
+      ``,
+      `Best,`,
+      `${userName || "Candidate"}`,
+    ].join("\n"),
+  };
+}

@@ -12,6 +12,7 @@ import {
   Trash2,
 } from "lucide-react";
 import {
+  composeBumpEmail,
   composeTemplateInBrowser,
   extractFactsInBrowser,
   parseCvProfileFields,
@@ -21,11 +22,12 @@ import {
 } from "@/core/engine";
 import {
   buildEmlContent,
+  buildGmailComposeUrl,
   buildSelfMailtoLink,
-  clearLocalState,
   DEFAULT_STATE,
-  loadLocalState,
-  saveLocalState,
+  idbClearState,
+  idbLoadState,
+  idbSaveState,
 } from "@/core/storage";
 import {
   Fact,
@@ -117,8 +119,10 @@ export function KoalaApp() {
   };
 
   useEffect(() => {
-    setState(loadLocalState());
-    setHydrated(true);
+    idbLoadState().then((loaded) => {
+      setState(loaded);
+      setHydrated(true);
+    });
     const basePath = process.env.NEXT_PUBLIC_BASE_PATH || "";
     fetch(`${basePath}/data/koala-db.json`)
       .then((r) => r.json())
@@ -131,7 +135,7 @@ export function KoalaApp() {
   }, []);
 
   useEffect(() => {
-    if (hydrated) saveLocalState(state);
+    if (hydrated) idbSaveState(state);
   }, [state, hydrated]);
 
   const rankedPeople = useMemo(() => {
@@ -327,7 +331,7 @@ export function KoalaApp() {
   };
 
   const handleClearData = () => {
-    clearLocalState();
+    idbClearState();
     setState(DEFAULT_STATE);
   };
 
@@ -341,6 +345,9 @@ export function KoalaApp() {
           </div>
           <span className="text-sm font-black uppercase">
             Step {state.step} of 6: {STEP_TITLES[state.step - 1]}
+          </span>
+          <span className="nb-badge bg-[#4ade80] hidden md:inline-block">
+            Privacy: 0 external calls
           </span>
         </div>
         <div className="flex items-center gap-2">
@@ -370,7 +377,33 @@ export function KoalaApp() {
       {/* STEP 1: BACKGROUND */}
       {state.step === 1 && (
         <section className="nb-card p-6 space-y-4">
-          <h1 className="text-xl font-black">Add your background</h1>
+          <div className="flex flex-wrap items-center justify-between gap-2">
+            <h1 className="text-xl font-black">Add your background</h1>
+            <button
+              type="button"
+              onClick={() => {
+                const sampleText =
+                  "Aarav Mehta\naarav@example.com\nAI Engineer | Bengaluru\nInterests: AI/ML, Fintech, SaaS\nBuilt a production RAG & LLM agent pipeline using Python, FastAPI, TypeScript, React, and Docker.";
+                const parsed = parseCvProfileFields(sampleText);
+                setState((p) => ({
+                  ...p,
+                  profile: {
+                    ...p.profile,
+                    name: parsed.name || "Aarav Mehta",
+                    email: parsed.email || "aarav@example.com",
+                    targetRole: parsed.targetRole || "AI Engineer",
+                    location: parsed.location || "Bengaluru",
+                    interests: parsed.interests || "AI/ML, Fintech",
+                    offer: parsed.offer || "Built a production RAG & LLM pipeline",
+                    rawCvText: sampleText,
+                  },
+                }));
+              }}
+              className="nb-btn bg-[#fde047] px-3 py-1 text-xs"
+            >
+              Try Sample AI Engineer CV
+            </button>
+          </div>
           <div className="text-sm">
             <label className="mb-1 block font-bold">
               Upload CV (PDF / DOCX / TXT) — auto-fills form
@@ -968,15 +1001,42 @@ export function KoalaApp() {
 
             <div className="flex flex-wrap gap-2">
               <a
+                href={buildGmailComposeUrl(
+                  selectedEntry?.founder.email.address || "",
+                  activeDraft.subject,
+                  activeDraft.body
+                )}
+                target="_blank"
+                rel="noreferrer"
+                className="nb-btn flex items-center gap-1.5 bg-[#4ade80] px-3 py-2 text-xs text-[#111111]"
+              >
+                <Mail className="h-3.5 w-3.5" /> Open in Gmail
+              </a>
+              <a
                 href={buildSelfMailtoLink(
                   state.profile.email,
                   activeDraft.subject,
                   activeDraft.body
                 )}
-                className="nb-btn flex items-center gap-1.5 bg-[#fde047] px-3 py-2 text-xs"
+                className="nb-btn flex items-center gap-1.5 bg-[#fde047] px-3 py-2 text-xs text-[#111111]"
               >
-                <Mail className="h-3.5 w-3.5" /> Open in my mail app
+                Test to Myself
               </a>
+              <button
+                type="button"
+                onClick={() => {
+                  const bump = composeBumpEmail(
+                    selectedEntry?.founder.name || "there",
+                    selectedEntry?.startup.name || "your team",
+                    selectedEntry?.matchedRole?.title || state.profile.targetRole,
+                    state.profile.name
+                  );
+                  handleDraftChange(bump.subject, bump.body);
+                }}
+                className="nb-btn bg-white px-3 py-2 text-xs text-[#111111]"
+              >
+                Day-4 Bump
+              </button>
               <button
                 onClick={() => {
                   const eml = buildEmlContent(
@@ -1076,7 +1136,54 @@ export function KoalaApp() {
       {/* STEP 6: TRACK */}
       {state.step === 6 && (
         <section className="nb-card p-6 space-y-4">
-          <h2 className="text-xl font-black">Outreach Tracker</h2>
+          <div className="flex flex-wrap items-center justify-between gap-2">
+            <h2 className="text-xl font-black">Outreach Tracker</h2>
+            <button
+              onClick={() => {
+                const rows = ["Contact,Company,Status"];
+                for (const fid of Object.keys(state.drafts)) {
+                  const person = rankedPeople.find((p) => p.founder.id === fid);
+                  rows.push(
+                    `"${person?.founder.name || fid}","${person?.startup.name || ""}","${state.tracker[fid] || "Not yet"}"`
+                  );
+                }
+                const blob = new Blob([rows.join("\n")], { type: "text/csv" });
+                const url = URL.createObjectURL(blob);
+                const a = document.createElement("a");
+                a.href = url;
+                a.download = "koala-tracker.csv";
+                a.click();
+                URL.revokeObjectURL(url);
+              }}
+              className="nb-btn bg-white px-3 py-1.5 text-xs"
+            >
+              Export CSV
+            </button>
+          </div>
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-2 text-xs">
+            <div className="border-2 border-black bg-neutral-50 p-2">
+              <div className="font-bold text-neutral-600">Drafted</div>
+              <div className="text-lg font-black">{Object.keys(state.drafts).length}</div>
+            </div>
+            <div className="border-2 border-black bg-[#fde047] p-2">
+              <div className="font-bold">Replied</div>
+              <div className="text-lg font-black">
+                {Object.values(state.tracker).filter((v) => v === "Yes, replied").length}
+              </div>
+            </div>
+            <div className="border-2 border-black bg-[#4ade80] p-2">
+              <div className="font-bold">Meetings</div>
+              <div className="text-lg font-black">
+                {Object.values(state.tracker).filter((v) => v === "Meeting booked").length}
+              </div>
+            </div>
+            <div className="border-2 border-black bg-white p-2">
+              <div className="font-bold text-neutral-600">No reply</div>
+              <div className="text-lg font-black">
+                {Object.values(state.tracker).filter((v) => v === "No reply").length}
+              </div>
+            </div>
+          </div>
           {Object.keys(state.drafts).length === 0 ? (
             <div className="border-2 border-dashed border-black p-6 text-center text-sm">
               No drafts yet.

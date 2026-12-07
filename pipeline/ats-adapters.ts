@@ -1,6 +1,6 @@
 import { PoliteHttpClient } from "./http";
 
-export type AtsProvider = "greenhouse" | "lever" | "ashby";
+export type AtsProvider = "greenhouse" | "lever" | "ashby" | "workable" | "recruitee";
 
 export interface NormalizedRole {
   externalId: string;
@@ -139,8 +139,74 @@ export const ashbyAdapter: AtsAdapter = {
   },
 };
 
+/**
+ * Workable public Widget API (unauthenticated read-only JSON):
+ * https://apply.workable.com/api/v1/widget/accounts/{slug}
+ */
+export const workableAdapter: AtsAdapter = {
+  provider: "workable",
+  endpointFor(boardId: string) {
+    return `https://apply.workable.com/api/v1/widget/accounts/${encodeURIComponent(boardId)}`;
+  },
+  async fetchRoles(http, boardId) {
+    const res = await http.get(this.endpointFor(boardId), { maxRetries: 1 });
+    if (!res.ok) return null;
+    try {
+      const data = JSON.parse(res.text) as { jobs?: Array<any> };
+      if (!Array.isArray(data.jobs)) return null;
+      return data.jobs
+        .filter((j) => j.shortcode && j.title && j.url)
+        .map((j) => ({
+          externalId: String(j.shortcode),
+          source: "workable" as const,
+          title: String(j.title).trim(),
+          team: j.department || "General",
+          location: j.city || j.country || "India",
+          url: String(j.url),
+          postedAt: j.published_on || "",
+        }));
+    } catch {
+      return null;
+    }
+  },
+};
+
+/**
+ * Recruitee public Offers API (unauthenticated read-only JSON):
+ * https://{slug}.recruitee.com/api/offers/
+ */
+export const recruiteeAdapter: AtsAdapter = {
+  provider: "recruitee",
+  endpointFor(boardId: string) {
+    return `https://${encodeURIComponent(boardId)}.recruitee.com/api/offers/`;
+  },
+  async fetchRoles(http, boardId) {
+    const res = await http.get(this.endpointFor(boardId), { maxRetries: 1 });
+    if (!res.ok) return null;
+    try {
+      const data = JSON.parse(res.text) as { offers?: Array<any> };
+      if (!Array.isArray(data.offers)) return null;
+      return data.offers
+        .filter((o) => o.id && o.title && o.careers_url)
+        .map((o) => ({
+          externalId: String(o.id),
+          source: "recruitee" as const,
+          title: String(o.title).trim(),
+          team: o.department || "General",
+          location: o.city || o.country || "India",
+          url: String(o.careers_url),
+          postedAt: o.published_at || "",
+        }));
+    } catch {
+      return null;
+    }
+  },
+};
+
 export const ATS_REGISTRY: Record<AtsProvider, AtsAdapter> = {
   greenhouse: greenhouseAdapter,
   lever: leverAdapter,
   ashby: ashbyAdapter,
+  workable: workableAdapter,
+  recruitee: recruiteeAdapter,
 };
