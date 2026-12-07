@@ -1,0 +1,40 @@
+# Per-Domain Email Pattern Flywheel Report (OpenLeads-Inspired)
+Generated: 2026-12-07T06:06:23.728Z
+Observed real emails scanned: 2050
+Emails matched to a template: 1935
+Unique Indian company domains with learned pattern: 363
+Active startups in koala-db.json upgraded: 14
+
+## Top 30 Learned Domain Patterns (Zero PII — Templates Only)
+| Domain | Learned Pattern | Observations |
+|---|---|---|
+| `pw.live` | `{first}.{last}` | 44 |
+| `kpmg.com` | `{first}{last}` | 39 |
+| `acko.com` | `{first}.{last}` | 33 |
+| `lightfinance.com` | `{first}.{last}` | 32 |
+| `bhanzu.com` | `{first}.{last}` | 23 |
+| `imarticus.com` | `{first}.{last}` | 22 |
+| `pocketfm.com` | `{first}.{last}` | 21 |
+| `incred.com` | `{first}.{last}` | 20 |
+| `leadsquared.com` | `{first}.{last}` | 19 |
+| `wakefit.co` | `{first}.{last}` | 19 |
+| `matter.in` | `{first}.{last}` | 17 |
+| `coindcx.com` | `{first}.{last}` | 17 |
+| `hurix.com` | `{first}.{last}` | 17 |
+| `renewbuy.com` | `{first}.{last}` | 16 |
+| `sindhujamicrocredit.com` | `{first}.{last}` | 16 |
+| `collegedekho.com` | `{first}.{last}` | 16 |
+| `caratlane.com` | `{first}.{l}` | 16 |
+| `dotpe.in` | `{first}.{last}` | 14 |
+| `sunstone.in` | `{first}.{last}` | 13 |
+| `squadstack.com` | `{first}.{last}` | 13 |
+| `zeno.health` | `{first}.{last}` | 13 |
+| `thirdwavecoffee.in` | `{first}.{last}` | 13 |
+| `capillarytech.com` | `{first}.{last}` | 12 |
+| `aequs.com` | `{first}.{last}` | 12 |
+| `kreditbee.in` | `{first}.{last}` | 12 |
+| `credgenics.com` | `{first}.{last}` | 12 |
+| `thesleepcompany.in` | `{first}.{last}` | 11 |
+| `medikabazaar.com` | `{first}.{last}` | 11 |
+| `bluetokaicoffee.com` | `{first}` | 11 |
+| `kalelogistics.com` | `{first}.{last}` | 11 |

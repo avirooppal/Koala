@@ -10,7 +10,10 @@
     "noPublicOpenings": 314,
     "startupsWithOpenings": 16,
     "openRoles": 186,
-    "softClosed": 0
+    "softClosed": 0,
+    "domainsWithLearnedPattern": 363,
+    "patternObservationsUsed": 1935,
+    "startupsUpgradedByFlywheel": 14
   },
   "startups": [
     {
@@ -147,8 +150,8 @@
           "email": {
             "address": "d***@lightfinance.com",
             "status": "likely",
-            "confidence": 75,
-            "method": "masked_public_hr_sheet+mx",
+            "confidence": 88,
+            "method": "openleads_pattern_flywheel+mx",
             "sourceListStatus": "extrapolated",
             "isLikelyToEngage": "",
             "alternatesCount": 32,
@@ -159,7 +162,7 @@
               "hasSpf": false,
               "hasDmarc": false,
               "gravatarMatch": null,
-              "observedPattern": "status from source list: extrapolated",
+              "observedPattern": "Learned domain pattern: {first}.{last} (32 observed contacts)",
               "observedSource": "https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240",
               "smtpProbe": "port_25_blocked",
               "candidates": [
@@ -404,8 +407,8 @@
           "email": {
             "address": "s***@pocketfm.com",
             "status": "likely",
-            "confidence": 75,
-            "method": "masked_public_hr_sheet+mx",
+            "confidence": 88,
+            "method": "openleads_pattern_flywheel+mx",
             "sourceListStatus": "verified",
             "isLikelyToEngage": "",
             "alternatesCount": 21,
@@ -416,7 +419,7 @@
               "hasSpf": false,
               "hasDmarc": false,
               "gravatarMatch": null,
-              "observedPattern": "status from source list: verified",
+              "observedPattern": "Learned domain pattern: {first}.{last} (21 observed contacts)",
               "observedSource": "https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240",
               "smtpProbe": "port_25_blocked",
               "candidates": [
@@ -505,8 +508,8 @@
           "email": {
             "address": "r***@zeno.health",
             "status": "likely",
-            "confidence": 75,
-            "method": "masked_public_hr_sheet+mx",
+            "confidence": 88,
+            "method": "openleads_pattern_flywheel+mx",
             "sourceListStatus": "verified",
             "isLikelyToEngage": "",
             "alternatesCount": 14,
@@ -517,7 +520,7 @@
               "hasSpf": false,
               "hasDmarc": false,
               "gravatarMatch": null,
-              "observedPattern": "status from source list: verified",
+              "observedPattern": "Learned domain pattern: {first}.{last} (13 observed contacts)",
               "observedSource": "https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240",
               "smtpProbe": "port_25_blocked",
               "candidates": [
@@ -905,8 +908,8 @@
           "email": {
             "address": "b***@clear.in",
             "status": "likely",
-            "confidence": 75,
-            "method": "masked_public_hr_sheet+mx",
+            "confidence": 88,
+            "method": "openleads_pattern_flywheel+mx",
             "sourceListStatus": "verified",
             "isLikelyToEngage": "",
             "alternatesCount": 12,
@@ -917,7 +920,7 @@
               "hasSpf": false,
               "hasDmarc": false,
               "gravatarMatch": null,
-              "observedPattern": "status from source list: verified",
+              "observedPattern": "Learned domain pattern: {first}.{last} (3 observed contacts)",
               "observedSource": "https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240",
               "smtpProbe": "port_25_blocked",
               "candidates": [
@@ -1006,8 +1009,8 @@
           "email": {
             "address": "r***@scaler.com",
             "status": "likely",
-            "confidence": 75,
-            "method": "masked_public_hr_sheet+mx",
+            "confidence": 88,
+            "method": "openleads_pattern_flywheel+mx",
             "sourceListStatus": "verified",
             "isLikelyToEngage": "",
             "alternatesCount": 12,
@@ -1018,7 +1021,7 @@
               "hasSpf": false,
               "hasDmarc": false,
               "gravatarMatch": null,
-              "observedPattern": "status from source list: verified",
+              "observedPattern": "Learned domain pattern: {first}.{last} (8 observed contacts)",
               "observedSource": "https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240",
               "smtpProbe": "port_25_blocked",
               "candidates": [
@@ -1341,8 +1344,8 @@
           "email": {
             "address": "m***@leapfinance.com",
             "status": "likely",
-            "confidence": 75,
-            "method": "masked_public_hr_sheet+mx",
+            "confidence": 88,
+            "method": "openleads_pattern_flywheel+mx",
             "sourceListStatus": "verified",
             "isLikelyToEngage": "",
             "alternatesCount": 13,
@@ -1353,7 +1356,7 @@
               "hasSpf": false,
               "hasDmarc": false,
               "gravatarMatch": null,
-              "observedPattern": "status from source list: verified",
+              "observedPattern": "Learned domain pattern: {first}.{last} (5 observed contacts)",
               "observedSource": "https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240",
               "smtpProbe": "port_25_blocked",
               "candidates": [
@@ -1611,8 +1614,8 @@
           "email": {
             "address": "a***@discoverpilgrim.com",
             "status": "likely",
-            "confidence": 75,
-            "method": "masked_public_hr_sheet+mx",
+            "confidence": 88,
+            "method": "openleads_pattern_flywheel+mx",
             "sourceListStatus": "verified",
             "isLikelyToEngage": "",
             "alternatesCount": 8,
@@ -1623,7 +1626,7 @@
               "hasSpf": false,
               "hasDmarc": false,
               "gravatarMatch": null,
-              "observedPattern": "status from source list: verified",
+              "observedPattern": "Learned domain pattern: {first}.{last} (6 observed contacts)",
               "observedSource": "https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240",
               "smtpProbe": "port_25_blocked",
               "candidates": [
@@ -1959,8 +1962,8 @@
           "email": {
             "address": "m***@glance.com",
             "status": "likely",
-            "confidence": 75,
-            "method": "masked_public_hr_sheet+mx",
+            "confidence": 88,
+            "method": "openleads_pattern_flywheel+mx",
             "sourceListStatus": "verified",
             "isLikelyToEngage": "",
             "alternatesCount": 6,
@@ -1971,7 +1974,7 @@
               "hasSpf": false,
               "hasDmarc": false,
               "gravatarMatch": null,
-              "observedPattern": "status from source list: verified",
+              "observedPattern": "Learned domain pattern: {first}.{last} (7 observed contacts)",
               "observedSource": "https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240",
               "smtpProbe": "port_25_blocked",
               "candidates": [
@@ -2086,8 +2089,8 @@
           "email": {
             "address": "k***@fplabs.tech",
             "status": "likely",
-            "confidence": 75,
-            "method": "masked_public_hr_sheet+mx",
+            "confidence": 88,
+            "method": "openleads_pattern_flywheel+mx",
             "sourceListStatus": "verified",
             "isLikelyToEngage": "",
             "alternatesCount": 7,
@@ -2098,7 +2101,7 @@
               "hasSpf": false,
               "hasDmarc": false,
               "gravatarMatch": null,
-              "observedPattern": "status from source list: verified",
+              "observedPattern": "Learned domain pattern: {first} (5 observed contacts)",
               "observedSource": "https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240",
               "smtpProbe": "port_25_blocked",
               "candidates": [
@@ -2317,8 +2320,8 @@
           "email": {
             "address": "r***@staybloom.com",
             "status": "likely",
-            "confidence": 75,
-            "method": "masked_public_hr_sheet+mx",
+            "confidence": 88,
+            "method": "openleads_pattern_flywheel+mx",
             "sourceListStatus": "extrapolated",
             "isLikelyToEngage": "",
             "alternatesCount": 6,
@@ -2329,7 +2332,7 @@
               "hasSpf": false,
               "hasDmarc": false,
               "gravatarMatch": null,
-              "observedPattern": "status from source list: extrapolated",
+              "observedPattern": "Learned domain pattern: {first}.{last} (5 observed contacts)",
               "observedSource": "https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240",
               "smtpProbe": "port_25_blocked",
               "candidates": [
@@ -2405,8 +2408,8 @@
           "email": {
             "address": "p***@zolostays.com",
             "status": "likely",
-            "confidence": 75,
-            "method": "masked_public_hr_sheet+mx",
+            "confidence": 88,
+            "method": "openleads_pattern_flywheel+mx",
             "sourceListStatus": "verified",
             "isLikelyToEngage": "",
             "alternatesCount": 4,
@@ -2417,7 +2420,7 @@
               "hasSpf": false,
               "hasDmarc": false,
               "gravatarMatch": null,
-              "observedPattern": "status from source list: verified",
+              "observedPattern": "Learned domain pattern: {first}.{l} (3 observed contacts)",
               "observedSource": "https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240",
               "smtpProbe": "port_25_blocked",
               "candidates": [
@@ -2805,8 +2808,8 @@
           "email": {
             "address": "n***@stage.in",
             "status": "likely",
-            "confidence": 75,
-            "method": "masked_public_hr_sheet+mx",
+            "confidence": 80,
+            "method": "openleads_pattern_flywheel+mx",
             "sourceListStatus": "verified",
             "isLikelyToEngage": "",
             "alternatesCount": 2,
@@ -2817,7 +2820,7 @@
               "hasSpf": false,
               "hasDmarc": false,
               "gravatarMatch": null,
-              "observedPattern": "status from source list: verified",
+              "observedPattern": "Learned domain pattern: {first} (2 observed contacts)",
               "observedSource": "https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240",
               "smtpProbe": "port_25_blocked",
               "candidates": [
@@ -2932,8 +2935,8 @@
           "email": {
             "address": "s***@onescore.app",
             "status": "likely",
-            "confidence": 75,
-            "method": "masked_public_hr_sheet+mx",
+            "confidence": 88,
+            "method": "openleads_pattern_flywheel+mx",
             "sourceListStatus": "verified",
             "isLikelyToEngage": "",
             "alternatesCount": 2,
@@ -2944,7 +2947,7 @@
               "hasSpf": false,
               "hasDmarc": false,
               "gravatarMatch": null,
-              "observedPattern": "status from source list: verified",
+              "observedPattern": "Learned domain pattern: {first}.{last} (3 observed contacts)",
               "observedSource": "https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240",
               "smtpProbe": "port_25_blocked",
               "candidates": [
@@ -3599,8 +3602,8 @@
           "email": {
             "address": "s***@seekout.com",
             "status": "likely",
-            "confidence": 75,
-            "method": "masked_public_hr_sheet+mx",
+            "confidence": 80,
+            "method": "openleads_pattern_flywheel+mx",
             "sourceListStatus": "verified",
             "isLikelyToEngage": "",
             "alternatesCount": 0,
@@ -3611,7 +3614,7 @@
               "hasSpf": false,
               "hasDmarc": false,
               "gravatarMatch": null,
-              "observedPattern": "status from source list: verified",
+              "observedPattern": "Learned domain pattern: {first}.{last} (1 observed contacts)",
               "observedSource": "https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240",
               "smtpProbe": "port_25_blocked",
               "candidates": [
