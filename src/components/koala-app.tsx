@@ -12,6 +12,7 @@ import {
   Trash2,
 } from "lucide-react";
 import {
+  buildSubjectVariants,
   composeBumpEmail,
   composeTemplateInBrowser,
   extractFactsInBrowser,
@@ -73,6 +74,7 @@ export function KoalaApp() {
   const [matchTab, setMatchTab] = useState<"jobs" | "hr">("jobs");
   const [sectorFilter, setSectorFilter] = useState("");
   const [cityFilter, setCityFilter] = useState("");
+  const [maxDaysAgo, setMaxDaysAgo] = useState<number>(0); // 0 = all live
   const [searchQ, setSearchQ] = useState("");
   const [selectedRole, setSelectedRole] = useState<OpenRole | null>(null);
   const [newFactKind, setNewFactKind] = useState<FactKind>("skill");
@@ -150,6 +152,12 @@ export function KoalaApp() {
         if (!item.passedFit) return false;
         if (sectorFilter && item.startup.sector !== sectorFilter) return false;
         if (cityFilter && item.startup.city !== cityFilter) return false;
+        if (maxDaysAgo > 0 && item.matchedRole?.postedAt) {
+          const ageDays =
+            (Date.now() - new Date(item.matchedRole.postedAt).getTime()) /
+            (1000 * 60 * 60 * 24);
+          if (ageDays > maxDaysAgo) return false;
+        }
         if (searchQ) {
           const roleTitles = (item.matchingRoles || []).map((r) => r.title).join(" ");
           const hay = `${item.startup.name} ${item.founder.name} ${item.startup.sector} ${item.startup.city} ${roleTitles}`.toLowerCase();
@@ -158,7 +166,7 @@ export function KoalaApp() {
         return true;
       })
       .sort((a, b) => b.score - a.score);
-  }, [startups, state.profile, state.facts, sectorFilter, cityFilter, searchQ]);
+  }, [startups, state.profile, state.facts, sectorFilter, cityFilter, maxDaysAgo, searchQ]);
 
   const matchedHrCompanies = useMemo(() => {
     return hrCompanies
@@ -658,6 +666,16 @@ export function KoalaApp() {
                   <option value="EdTech">EdTech</option>
                   <option value="HealthTech">HealthTech</option>
                 </select>
+                <select
+                  className="nb-input py-1 text-xs font-bold"
+                  value={maxDaysAgo}
+                  onChange={(e) => setMaxDaysAgo(Number(e.target.value))}
+                >
+                  <option value={0}>All live</option>
+                  <option value={7}>Last 7 days</option>
+                  <option value={14}>Last 14 days</option>
+                  <option value={30}>Last 30 days</option>
+                </select>
               </div>
               <span className="font-mono font-bold text-[#111111]">
                 {matchTab === "jobs"
@@ -874,9 +892,21 @@ export function KoalaApp() {
                 {selectedEntry.founder.email.address}
               </div>
             </div>
-            <span className="nb-badge bg-[#fde047] text-[#111111]">
-              {selectedEntry.founder.email.confidence}% · {selectedEntry.founder.email.status}
-            </span>
+            <div className="flex items-center gap-2">
+              <a
+                href={`https://www.linkedin.com/search/results/people/?keywords=${encodeURIComponent(
+                  `${selectedEntry.founder.name} ${selectedEntry.startup.name}`
+                )}`}
+                target="_blank"
+                rel="noreferrer"
+                className="nb-btn bg-white px-2.5 py-1 text-[11px] text-[#111111]"
+              >
+                LinkedIn Search ↗
+              </a>
+              <span className="nb-badge bg-[#fde047] text-[#111111]">
+                {selectedEntry.founder.email.confidence}% · {selectedEntry.founder.email.status}
+              </span>
+            </div>
           </div>
 
           {/* Matching Open Roles */}
@@ -974,9 +1004,27 @@ export function KoalaApp() {
             )}
 
             <div>
-              <label className="mb-1 block text-xs font-bold uppercase">
-                Subject
-              </label>
+              <div className="mb-1 flex items-center justify-between">
+                <label className="text-xs font-bold uppercase">Subject</label>
+                <button
+                  type="button"
+                  onClick={() => {
+                    const proj = state.facts.find((f) => f.kind === "project")?.value;
+                    const { subjectA, subjectB } = buildSubjectVariants(
+                      selectedEntry?.matchedRole?.title || state.profile.targetRole,
+                      selectedEntry?.startup.name || "",
+                      proj
+                    );
+                    handleDraftChange(
+                      activeDraft.subject === subjectA ? subjectB : subjectA,
+                      activeDraft.body
+                    );
+                  }}
+                  className="text-[11px] font-bold underline"
+                >
+                  Swap Subject A/B
+                </button>
+              </div>
               <input
                 className="nb-input w-full text-sm font-semibold"
                 value={activeDraft.subject}
