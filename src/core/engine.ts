@@ -598,3 +598,144 @@ export function buildSubjectVariants(
       : `Quick note on ${roleTitle || startupName}`,
   };
 }
+
+const ROLE_FAMILY_MAP: Record<string, string[]> = {
+  "ai-ml": ["ai", "ml", "machine learning", "llm", "genai", "nlp", "data scientist", "rag", "agent"],
+  backend: ["backend", "back-end", "distributed", "platform", "infrastructure", "api", "systems"],
+  fullstack: ["full stack", "fullstack", "full-stack", "product engineer", "founding engineer", "software engineer", "sde"],
+  frontend: ["frontend", "front-end", "ui engineer", "react", "next.js", "web developer"],
+  data: ["data engineer", "analytics engineer", "etl", "spark", "kafka", "pipeline"],
+  mobile: ["android", "ios", "react native", "flutter", "mobile"],
+  product: ["product manager", "apm", "associate product", "founder's office", "chief of staff"],
+};
+
+const FAMILY_ADJACENCY: Record<string, Record<string, number>> = {
+  "ai-ml": { "ai-ml": 1.0, fullstack: 0.65, backend: 0.65, data: 0.7 },
+  backend: { backend: 1.0, fullstack: 0.75, "ai-ml": 0.55, data: 0.7 },
+  fullstack: { fullstack: 1.0, backend: 0.75, frontend: 0.75, "ai-ml": 0.55 },
+  frontend: { frontend: 1.0, fullstack: 0.75, mobile: 0.45 },
+  data: { data: 1.0, backend: 0.7, "ai-ml": 0.7 },
+  mobile: { mobile: 1.0, frontend: 0.45, fullstack: 0.4 },
+  product: { product: 1.0 },
+};
+
+export function detectRoleFamily(text: string): string {
+  const l = (text || "").toLowerCase();
+  for (const [fam, kws] of Object.entries(ROLE_FAMILY_MAP)) {
+    if (kws.some((k) => hasWholeWord(l, k))) return fam;
+  }
+  return "general";
+}
+
+export interface RankedRoleMatch {
+  role: OpenRole;
+  startup: StaticStartup;
+  founder: StaticFounder;
+  score: number;
+  reasons: Array<{ label: string; kind: string }>;
+}
+
+/**
+ * Role-first 4-signal scoring engine:
+ * 0.45 * Skill IDF + 0.30 * Semantic Cosine + 0.15 * Role Family Fit + 0.10 * Location/Remote Fit
+ * Plus Seniority Guardrail (-50 for Staff/Principal/Director/VP/Head when user is junior/entry).
+ */
+export function scoreAllOpenRolesInBrowser(
+  profile: UserProfile,
+  userFacts: Fact[],
+  startups: StaticStartup[],
+  skillWeights: Record<string, number> = {}
+): RankedRoleMatch[] {
+  const userFam = detectRoleFamily(profile.targetRole || "");
+  const skillFacts = userFacts.filter(
+    (f) => (f.kind === "skill" || f.kind === "interest") && f.value.length <= 32
+  );
+  const locationFacts = userFacts.filter((f) => f.kind === "location");
+  const isEntryOrJunior = !/\b(senior|staff|principal|director|vp|head|5\+|6\+|7\+|8\+)\b/i.test(
+    `${profile.targetRole} ${profile.rawCvText.slice(0, 800)}`
+  );
+  const userSemanticText = `${profile.targetRole} ${skillFacts.map((s) => s.value).join(" ")} ${profile.offer}`;
+
+  const results: RankedRoleMatch[] = [];
+
+  for (const startup of startups) {
+    const founder = startup.founders?.[0];
+    if (!founder) continue;
+
+    for (const role of startup.openRoles || []) {
+      if (role.status !== "open") continue;
+
+      const roleFam = role.normalizedFamily || detectRoleFamily(`${role.title} ${role.team}`);
+      const hay = `${role.title} ${role.team} ${role.location} ${role.snippet || ""}`.toLowerCase();
+
+      // 1. Role Family Fit (0..1)
+      const famFit =
+        userFam === "general"
+          ? 0.3
+          : FAMILY_ADJACENCY[userFam]?.[roleFam] ?? (roleFam === "general" ? 0.15 : 0);
+
+      // 2. Skill IDF Score (0..1)
+      let idfSum = 0;
+      const matchedSkills: string[] = [];
+      for (const sf of skillFacts) {
+        const expanded = expandTerm(sf.value);
+        if (expanded.some((t) => hasWholeWord(hay, t))) {
+          const w = skillWeights[sf.value.toLowerCase()] ?? 2.0;
+          idfSum += w;
+          if (!matchedSkills.includes(sf.value)) matchedSkills.push(sf.value);
+        }
+      }
+      const skillScore = Math.min(1, idfSum / 5.0);
+
+      // 3. Semantic Cosine (0..1)
+      const roleSemanticText = `${role.title} ${role.team} ${(role.extractedSkills || []).join(" ")} ${startup.sector}`;
+      const semScore = semanticCosineSimilarity(userSemanticText, roleSemanticText);
+
+      // 4. Location / Remote Fit (0..1)
+      let locScore = role.isRemote ? 0.6 : 0;
+      let matchedLoc = role.isRemote ? "Remote" : "";
+      for (const lf of locationFacts) {
+        if (hay.includes(lf.value.toLowerCase()) || startup.city.toLowerCase().includes(lf.value.toLowerCase())) {
+          locScore = 1.0;
+          matchedLoc = lf.value;
+          break;
+        }
+      }
+
+      // Require at least some real family or skill overlap
+      if (famFit === 0 && matchedSkills.length === 0) continue;
+
+      let blended =
+        (0.45 * skillScore + 0.30 * semScore + 0.15 * famFit + 0.10 * locScore) * 100;
+
+      // Seniority Guardrail
+      if (isEntryOrJunior && role.experienceLevel === "lead") {
+        blended -= 50;
+      }
+
+      const finalScore = Math.max(0, Math.min(98, Math.round(blended + 20)));
+      if (finalScore < 30) continue;
+
+      const reasons: Array<{ label: string; kind: string }> = [];
+      if (famFit >= 0.65 && profile.targetRole) {
+        reasons.push({ label: `Fits: ${profile.targetRole}`, kind: "open_role" });
+      }
+      for (const ms of matchedSkills.slice(0, 2)) {
+        reasons.push({ label: `✓ ${ms}`, kind: "skill" });
+      }
+      if (matchedLoc) {
+        reasons.push({ label: matchedLoc, kind: "location" });
+      }
+
+      results.push({
+        role,
+        startup,
+        founder,
+        score: finalScore,
+        reasons: reasons.slice(0, 3),
+      });
+    }
+  }
+
+  return results.sort((a, b) => b.score - a.score);
+}

@@ -36,6 +36,10 @@ export interface OpenRole {
   lastSeen: string;
   status: "open" | "closed";
   snippet?: string;
+  normalizedFamily?: string;
+  experienceLevel?: "intern" | "entry" | "mid" | "senior" | "lead";
+  extractedSkills?: string[];
+  isRemote?: boolean;
 }
 
 export interface StaticFounder {

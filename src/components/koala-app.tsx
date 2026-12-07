@@ -17,6 +17,7 @@ import {
   composeTemplateInBrowser,
   extractFactsInBrowser,
   parseCvProfileFields,
+  scoreAllOpenRolesInBrowser,
   scoreHrCompanyMatch,
   scoreMatchInBrowser,
   validateDraftInBrowser,
@@ -69,6 +70,7 @@ export function KoalaApp() {
   const [hydrated, setHydrated] = useState(false);
   const [startups, setStartups] = useState<StaticStartup[]>([]);
   const [hrCompanies, setHrCompanies] = useState<HrCompany[]>([]);
+  const [skillWeights, setSkillWeights] = useState<Record<string, number>>({});
   const [dbGeneratedAt, setDbGeneratedAt] = useState<string>("");
   const [loadingDb, setLoadingDb] = useState(true);
   const [matchTab, setMatchTab] = useState<"jobs" | "hr">("jobs");
@@ -131,6 +133,7 @@ export function KoalaApp() {
       .then((d) => {
         setStartups(d.startups || []);
         setHrCompanies(d.hrCompanies || []);
+        setSkillWeights(d.skillWeights || {});
         setDbGeneratedAt(d.generatedAt || "");
       })
       .finally(() => setLoadingDb(false));
@@ -139,6 +142,29 @@ export function KoalaApp() {
   useEffect(() => {
     if (hydrated) idbSaveState(state);
   }, [state, hydrated]);
+
+  const rankedRoles = useMemo(() => {
+    return scoreAllOpenRolesInBrowser(
+      state.profile,
+      state.facts,
+      startups,
+      skillWeights
+    ).filter((item) => {
+      if (sectorFilter && item.startup.sector !== sectorFilter) return false;
+      if (cityFilter && item.startup.city !== cityFilter) return false;
+      if (maxDaysAgo > 0 && item.role.postedAt) {
+        const ageDays =
+          (Date.now() - new Date(item.role.postedAt).getTime()) /
+          (1000 * 60 * 60 * 24);
+        if (ageDays > maxDaysAgo) return false;
+      }
+      if (searchQ) {
+        const hay = `${item.role.title} ${item.startup.name} ${item.founder.name} ${item.startup.sector} ${item.startup.city}`.toLowerCase();
+        if (!hay.includes(searchQ.toLowerCase())) return false;
+      }
+      return true;
+    });
+  }, [startups, state.profile, state.facts, skillWeights, sectorFilter, cityFilter, maxDaysAgo, searchQ]);
 
   const rankedPeople = useMemo(() => {
     const list: ReturnType<typeof scoreMatchInBrowser>[] = [];
@@ -679,7 +705,7 @@ export function KoalaApp() {
               </div>
               <span className="font-mono font-bold text-[#111111]">
                 {matchTab === "jobs"
-                  ? `${rankedPeople.length} job matches`
+                  ? `${rankedRoles.length} matching open roles`
                   : `${matchedHrCompanies.length} matching companies`}{" "}
                 · as of {dbGeneratedAt ? dbGeneratedAt.slice(0, 10) : "today"}
               </span>
@@ -689,7 +715,7 @@ export function KoalaApp() {
           {loadingDb ? (
             <div className="nb-card p-6 text-sm font-bold text-[#111111]">Loading matches...</div>
           ) : matchTab === "jobs" ? (
-            rankedPeople.length === 0 ? (
+            rankedRoles.length === 0 ? (
               <div className="nb-card p-8 text-center space-y-3 text-[#111111]">
                 <div className="text-lg font-black">No matching openings right now</div>
                 <p className="text-xs text-neutral-700">
@@ -703,13 +729,13 @@ export function KoalaApp() {
                 </button>
               </div>
             ) : (
-              /* 3-column Job + Founder Match Cards (OpenLeads Founder Email) */
+              /* 3-column Ranked Open Roles + Founder Email Cards */
               <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
-                {rankedPeople.map((item) => {
-                  const role = item.matchedRole!;
+                {rankedRoles.slice(0, 60).map((item) => {
+                  const role = item.role;
                   return (
                     <div
-                      key={item.founder.id}
+                      key={`${item.startup.id}-${role.source}-${role.externalId}`}
                       className="nb-card flex flex-col justify-between p-4 bg-white text-[#111111]"
                     >
                       <div className="space-y-2.5">
@@ -752,7 +778,32 @@ export function KoalaApp() {
                       <div className="mt-4 flex items-center justify-between gap-2 pt-2 border-t border-black/15">
                         <div className="flex gap-1.5">
                           <button
-                            onClick={() => handleOpenDraftFor(item, role)}
+                            onClick={() => {
+                              const composed = composeTemplateInBrowser(
+                                state.profile,
+                                state.facts,
+                                item.startup,
+                                item.founder,
+                                role
+                              );
+                              setState((prev) => ({
+                                ...prev,
+                                selectedFounderId: item.founder.id,
+                                step: 5,
+                                drafts: {
+                                  ...prev.drafts,
+                                  [item.founder.id]: {
+                                    founderId: item.founder.id,
+                                    ...composed,
+                                    updatedAt: new Date().toISOString(),
+                                  },
+                                },
+                                tracker: {
+                                  ...prev.tracker,
+                                  [item.founder.id]: prev.tracker[item.founder.id] || "Not yet",
+                                },
+                              }));
+                            }}
                             className="nb-btn bg-[#fde047] text-[#111111] px-2.5 py-1 text-xs"
                           >
                             Draft Email

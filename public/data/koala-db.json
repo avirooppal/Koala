@@ -18,7 +18,9 @@
     "jobsAndFoundersStartups": 21,
     "foundersResolvedViaOpenLeads": 21,
     "hrCompaniesTotal": 330,
-    "hrContactsShipped": 1284
+    "hrContactsShipped": 1284,
+    "enrichedRoles": 301,
+    "uniqueSkillsIndexed": 2
   },
   "startups": [
     {
@@ -48,7 +50,11 @@
           "snippet": "Software Engineer (Engineering, Austin)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "fullstack",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "b86d419f-628b-413e-9eef-9caa6a095f38",
@@ -61,7 +67,11 @@
           "snippet": "Technical Partner Manager (Partner, Austin)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "8ffe0b2d-a5b6-4bd5-bb17-927d4f0a87ef",
@@ -74,7 +84,11 @@
           "snippet": "Partner Growth (Partner, Austin)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "19a5b030-50f0-4053-a227-595860e96eed",
@@ -87,7 +101,11 @@
           "snippet": "Channel Partnerships (GTM, Austin)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "e31ae276-cd5a-4dc0-9dbf-6b15428b9cbd",
@@ -100,7 +118,11 @@
           "snippet": "Product Designer (Design, Austin)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "7128356c-f87a-453c-8154-8ae1c9201a13",
@@ -113,7 +135,11 @@
           "snippet": "Sales, Enterprise (Sales, Austin)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "fd7672ce-59f9-49d3-bb74-ea65100af93a",
@@ -126,7 +152,11 @@
           "snippet": "Sales, Home Electrification (Sales, Austin)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         }
       ],
       "provenance": "HR Sheet row #27 (https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240) + ashby public openings",
@@ -188,7 +218,11 @@
           "snippet": "Audio Engineer (Overall, Tokyo)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "5035aacc-6c5d-4218-8f15-b2e92d0dbca3",
@@ -201,7 +235,11 @@
           "snippet": "Content Lead (Overall, Jakarta)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "senior",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "2436065b-281d-4347-8366-9a60b99dc5a5",
@@ -214,7 +252,11 @@
           "snippet": "Director - Analytics (Overall, Bangalore)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "lead",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "b3a0c5ff-6ece-424d-86e2-a7596c89757c",
@@ -227,7 +269,11 @@
           "snippet": "Freelance Video Quality Reviewer – (LATAM) (Overall, Mexico)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "75f88e94-dcd7-4660-b16b-3dd91909d64f",
@@ -240,7 +286,11 @@
           "snippet": "Japanese Localization Writer / QC (Overall, Tokyo)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "9de8a84c-533e-48af-8c0a-be1d443c50dd",
@@ -253,7 +303,13 @@
           "snippet": "Junior Writer: Spanish Proofreading & AI Localization (Latam) (Overall, Mexico)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "ai-ml",
+          "experienceLevel": "entry",
+          "extractedSkills": [
+            "AI"
+          ],
+          "isRemote": false
         },
         {
           "externalId": "5b82d0d8-4ca5-4d87-ad95-eb5b8e5fb9c8",
@@ -266,7 +322,11 @@
           "snippet": "Manager - Business Finance (Business Finance, Bangalore)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "3098c4e6-ac62-4d80-8dd9-fd6dd551d8db",
@@ -279,7 +339,11 @@
           "snippet": "Promo Lead (Overall, Tokyo)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "senior",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "0abe1e3e-2ed2-4d19-ad98-038392968139",
@@ -292,7 +356,11 @@
           "snippet": "Promo Writer (Overall, Mexico)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "34dee5b4-d5cc-492d-aa62-78523592b32c",
@@ -305,7 +373,11 @@
           "snippet": "Proof Listener (Overall, Tokyo)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "aacc3da8-433c-4e33-85e3-1cb1c960acf0",
@@ -318,7 +390,11 @@
           "snippet": "Scriptwriter (Localization) (Overall, Tokyo)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "42840862-9392-43df-b97e-d11d55f8f017",
@@ -331,7 +407,11 @@
           "snippet": "Senior Writer (Overall, Mexico)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "senior",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "29398024-8c5c-47e0-bfc8-d481be961e3b",
@@ -344,7 +424,11 @@
           "snippet": "Video Editor - Spanish Content (Overall, Mexico)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "8b55a480-f790-4d52-96ad-bf88e690a231",
@@ -357,7 +441,11 @@
           "snippet": "Video Quality Control Reviewer Freelancer (Overall, Brazil)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         }
       ],
       "provenance": "HR Sheet row #1357 (https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240) + lever public openings",
@@ -419,7 +507,11 @@
           "snippet": "Senior Manager Legal & Partnerships, Germany (Growth & Marketing , Germany)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "senior",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "74e3d457-8209-486a-acc2-e4bebbd603d1",
@@ -432,7 +524,11 @@
           "snippet": "Senior Manager Legal & Partnerships, Germany (DE) (Growth & Marketing , Germany)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "senior",
+          "extractedSkills": [],
+          "isRemote": false
         }
       ],
       "provenance": "HR Sheet row #263 (https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240) + ashby public openings",
@@ -494,7 +590,11 @@
           "snippet": "Business Development Representative (C1 - B2B) (General, New York, New York, United States)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "8381596",
@@ -507,7 +607,11 @@
           "snippet": "Corporate Counsel, Privacy (General, New York, New York, United States)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "8405637",
@@ -520,7 +624,11 @@
           "snippet": "Director, Business Development - Healthcare (General, New York, New York, United States)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "lead",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "8385720",
@@ -533,7 +641,11 @@
           "snippet": "Director, Content Marketing (CLEAR1 - B2B) (General, New York, New York, United States)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "lead",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "8100202",
@@ -546,7 +658,11 @@
           "snippet": "Director, Engineering (Web & Mobile) (General, New York, NY, United States )",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "mobile",
+          "experienceLevel": "lead",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "8385718",
@@ -559,7 +675,11 @@
           "snippet": "Director, Field and Partner Marketing (CLEAR1 - B2B) (General, New York, New York, United States)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "lead",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "8403265",
@@ -572,7 +692,11 @@
           "snippet": "Director, Field Recruiting (General, New York, New York, United States)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "lead",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "8442203",
@@ -585,7 +709,11 @@
           "snippet": "Director, Field Sales (General, New York, New York, United States)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "lead",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "8442205",
@@ -598,7 +726,11 @@
           "snippet": "Director, Frontline Sales Performance (General, New York, New York, United States)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "lead",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "8402857",
@@ -611,7 +743,11 @@
           "snippet": "Director, GovTech Business Development - State & Local (CLEAR1 - B2B) (General, Washington, DC, United States)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "lead",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "8357840",
@@ -624,7 +760,11 @@
           "snippet": "Director, GovTech Sales - State & Local (CLEAR1 - B2B) (General, Washington, DC, United States)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "lead",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "8287262",
@@ -637,7 +777,11 @@
           "snippet": "Director of Engineering, Members (General, New York, NY, United States )",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "lead",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "8319346",
@@ -650,7 +794,11 @@
           "snippet": "Director of Product, Mobile (General, New York, New York, United States)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "mobile",
+          "experienceLevel": "lead",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "8381400",
@@ -663,7 +811,11 @@
           "snippet": "Director, Performance Marketing (General, New York, New York, United States)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "lead",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "8442206",
@@ -676,7 +828,11 @@
           "snippet": "Director, Sales Performance & Field Strategy (General, New York, New York, United States)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "lead",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "8365329",
@@ -689,7 +845,11 @@
           "snippet": "Director, Security Compliance (General, New York, NY, United States)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "lead",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "8199797",
@@ -702,7 +862,11 @@
           "snippet": "Director, Technical Recruiting (General, New York, New York, United States)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "lead",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "8421615",
@@ -715,7 +879,11 @@
           "snippet": "Implementation Manager - Commercial (General, New York, New York, United States)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "8303226",
@@ -728,7 +896,11 @@
           "snippet": "Manager, Compensation & Equity (General, New York, New York, United States)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "8385712",
@@ -741,7 +913,11 @@
           "snippet": "Manager, Marketing Operations (CLEAR1 - B2B) (General, New York, New York, United States)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "8281356",
@@ -754,7 +930,11 @@
           "snippet": "Manager, Member Care (General, Orlando, Florida, United States)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "8282804",
@@ -767,7 +947,11 @@
           "snippet": "Manager, Member Care (General, Las Vegas, Nevada, United States)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "8262132",
@@ -780,7 +964,11 @@
           "snippet": "Manager,  Product Design (General, New York, New York, United States)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "8350145",
@@ -793,7 +981,11 @@
           "snippet": "Product Marketing Manager (B2C) (General, New York, New York, United States)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "8351369",
@@ -806,7 +998,11 @@
           "snippet": "Sales Development Representative (C1 - B2B) (General, New York, New York, United States)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         }
       ],
       "provenance": "HR Sheet row #120 (https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240) + greenhouse public openings",
@@ -868,7 +1064,11 @@
           "snippet": "GTM Engineer (Operations, New York (Hybrid))",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "4f203f49-909c-4a28-b615-d94ff50d8eb5",
@@ -881,7 +1081,11 @@
           "snippet": "General Manager, Scaler Energy (Operations, New York)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         }
       ],
       "provenance": "HR Sheet row #426 (https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240) + ashby public openings",
@@ -943,7 +1147,11 @@
           "snippet": "Senior Technical Implementation Manager (Client Operations & Success, US (Remote))",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "senior",
+          "extractedSkills": [],
+          "isRemote": true
         },
         {
           "externalId": "6c8938b2-c5d2-4ef0-b60c-fb0bac27708b",
@@ -956,7 +1164,11 @@
           "snippet": "RVP, Enterprise Sales Executive (Sales, US (Remote))",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": true
         },
         {
           "externalId": "0989a2e4-b0f3-4284-babf-a4dcdb437a7e",
@@ -969,7 +1181,11 @@
           "snippet": "Strategic Client Success Manager (Eastern Time Zone) (Client Operations & Success, US (Remote))",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": true
         },
         {
           "externalId": "5bdffab1-d26a-4256-9789-1466ffc1fa2b",
@@ -982,7 +1198,11 @@
           "snippet": "Director, Member Growth Operations (Clinical Operations, New York City)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "lead",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "bb7fde3a-f2a4-47ed-be4d-a5663f2c29ec",
@@ -995,7 +1215,11 @@
           "snippet": "Clinical Strategy & Operations Manager (Clinical Operations, New York City)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "4d1502d3-72ba-4bcf-bf19-f9f13059f85a",
@@ -1008,7 +1232,11 @@
           "snippet": "Medical Director, Clinical Partnerships (Clinical Strategy and Affairs, US (Remote))",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "lead",
+          "extractedSkills": [],
+          "isRemote": true
         },
         {
           "externalId": "6ab06775-cc14-4754-a545-96fcbc02eb4a",
@@ -1021,7 +1249,11 @@
           "snippet": "SVP, Health Plans (Sales, US (Remote))",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": true
         },
         {
           "externalId": "02d448e8-6b0c-4fa2-8b48-5b9f070e9b7e",
@@ -1034,7 +1266,11 @@
           "snippet": "Technical Product Manager, Data Platform (Product Management, US (Remote))",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "backend",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": true
         },
         {
           "externalId": "e5eb1aaf-c9bd-4e18-8bb6-44b28c920364",
@@ -1047,7 +1283,11 @@
           "snippet": "RCM Analyst (Finance, Remote, US (excluding AK, CA, CO, NY, WA))",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": true
         },
         {
           "externalId": "8bed5447-9848-4888-bc2b-f6fc7dcdecc8",
@@ -1060,7 +1300,11 @@
           "snippet": "Head of Data Science & Analytics (Engineering & Analytics, US (Remote))",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "lead",
+          "extractedSkills": [],
+          "isRemote": true
         },
         {
           "externalId": "9d30a587-f44b-42fe-bd7b-ccab387a1c92",
@@ -1073,7 +1317,11 @@
           "snippet": "Senior Solutions Architect (Growth Strategy and Operations, US (Remote))",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "senior",
+          "extractedSkills": [],
+          "isRemote": true
         },
         {
           "externalId": "12304ca3-9230-4432-8f8a-d0fdbb82c427",
@@ -1086,7 +1334,11 @@
           "snippet": "Senior Software Engineer (Engineering & Analytics, US (Remote))",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "fullstack",
+          "experienceLevel": "senior",
+          "extractedSkills": [],
+          "isRemote": true
         },
         {
           "externalId": "83a4db00-3983-443e-acdb-56dfacd8c6cc",
@@ -1099,7 +1351,11 @@
           "snippet": "Lead Clinical Pharmacist, Oncology Programs (Clinical Strategy and Affairs, US (Remote))",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "senior",
+          "extractedSkills": [],
+          "isRemote": true
         },
         {
           "externalId": "de66912f-d10f-47f7-a745-73c825e27301",
@@ -1112,7 +1368,11 @@
           "snippet": "Manager, Client Strategy & Operations (Client Operations & Success, US (Remote))",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": true
         },
         {
           "externalId": "3b897c63-803b-4580-892c-21f70fa59de0",
@@ -1125,7 +1385,11 @@
           "snippet": "Commercial Strategy & Analytics Manager (Growth Strategy and Operations, New York City)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "931f30cf-993a-4829-8f24-998e897375ae",
@@ -1138,7 +1402,11 @@
           "snippet": "Lead Recruiter (People, US (Remote))",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "senior",
+          "extractedSkills": [],
+          "isRemote": true
         },
         {
           "externalId": "8e9fb56c-e601-41cb-988c-37f45d2f4b03",
@@ -1151,7 +1419,11 @@
           "snippet": "Partner Success Manager, Manufacturer & Specialty Partnerships (Life Sciences, US (Remote))",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": true
         },
         {
           "externalId": "2c6f0e83-5fbc-4d9d-b0fc-9f7e6f9cc94c",
@@ -1164,7 +1436,11 @@
           "snippet": "Care Guide Team Lead (Clinical Operations, US (Remote))",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "senior",
+          "extractedSkills": [],
+          "isRemote": true
         },
         {
           "externalId": "6f9c295d-8133-4928-9c86-08ad3c7bc164",
@@ -1177,7 +1453,11 @@
           "snippet": "People Operations Lead (People, US (Remote))",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "senior",
+          "extractedSkills": [],
+          "isRemote": true
         },
         {
           "externalId": "1d953ad6-c173-4a07-9f43-4cae003d4a05",
@@ -1190,7 +1470,11 @@
           "snippet": "Recruiting Coordinator (People, Remote, US (Excluding CA, WA))",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": true
         }
       ],
       "provenance": "HR Sheet row #237 (https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240) + ashby public openings",
@@ -1252,7 +1536,11 @@
           "snippet": "Mechanical Engineer (Engineering, Los Angeles, CA)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "db09bfa2-f5ba-4a91-a684-c7abdbb0cdce",
@@ -1265,7 +1553,11 @@
           "snippet": "Electrical Engineer (Engineering, Los Angeles, CA)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "5f184ea7-fe78-4f71-8823-a26852c09237",
@@ -1278,7 +1570,11 @@
           "snippet": "Molecular Biologist (Science, Redwood City, CA / Los Angeles, CA)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "28f26f84-ae60-4e09-b28c-11b27b8845fe",
@@ -1291,7 +1587,11 @@
           "snippet": "Systems Integration Engineer (Science, Los Angeles, CA)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "backend",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "caa54fe4-c6d2-47b8-80f2-6ad061bdd71c",
@@ -1304,7 +1604,11 @@
           "snippet": "Bioinformatics Engineer (Science, Redwood City, CA / Los Angeles, CA)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "a098f362-dd18-49fc-936e-b69eab1d29d1",
@@ -1317,7 +1621,11 @@
           "snippet": "Research Associate (Science, Redwood City, CA / Los Angeles, CA)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "entry",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "2e922bb2-e83d-4d4d-8a56-ce1fdd3c6431",
@@ -1330,7 +1638,11 @@
           "snippet": "Mechatronics Engineer (Engineering, Los Angeles, CA)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "460a48a8-1656-48f3-8404-b7775cfa1c9f",
@@ -1343,7 +1655,11 @@
           "snippet": "Prototyping Engineer (Engineering, Los Angeles, CA)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "84d94467-6379-4159-bd32-8ee5b1790087",
@@ -1356,7 +1672,11 @@
           "snippet": "Facilities Director (Operations, Los Angeles, CA)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "lead",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "3b660bdd-67a9-40bc-8781-4a852d3283ff",
@@ -1369,7 +1689,11 @@
           "snippet": "Supply Chain Manager (Operations, Los Angeles, CA)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "8ff789e9-4cac-4782-8e99-a281b6ce180c",
@@ -1382,7 +1706,11 @@
           "snippet": "Executive Assistant (Operations, Los Angeles, CA)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "83bb0389-0bac-44fa-8fce-cd8e1e1b8fe5",
@@ -1395,7 +1723,11 @@
           "snippet": "Head of Talent (Operations, Los Angeles, CA)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "lead",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "1f51ba3a-cca3-41ef-8a8f-a56651cc78d5",
@@ -1408,7 +1740,11 @@
           "snippet": "Government Ops Lead (Government, Los Angeles, CA)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "senior",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "6e014dc9-deb6-4c5b-85ac-015f2e8c0cff",
@@ -1421,7 +1757,11 @@
           "snippet": "Government Relations Lead (Government, Washington, D.C.)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "senior",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "0f9bd015-a750-4036-85ea-ae2cf7e9eb6d",
@@ -1434,7 +1774,11 @@
           "snippet": "Pathfinder (Other, Los Angeles, CA)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         }
       ],
       "provenance": "HR Sheet row #443 (https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240) + ashby public openings",
@@ -1496,7 +1840,11 @@
           "snippet": "Applied Scientist III - Recommendation Systems (General, Bangalore)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "ai-ml",
+          "experienceLevel": "senior",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "7528898",
@@ -1509,7 +1857,11 @@
           "snippet": "Applied Scientist II - Recommendation (General, Bangalore)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "ai-ml",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "8020106",
@@ -1522,7 +1874,11 @@
           "snippet": "Growth Lead (User Acquisition/ Performance / CRM) – Tokyo, Japan (General, Tokyo)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "senior",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "8405273",
@@ -1535,7 +1891,11 @@
           "snippet": "Lead - Content Strategy & Ops (General, Tokyo - Japan)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "senior",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "7903950",
@@ -1548,7 +1908,11 @@
           "snippet": "Lead - Taxation (General, Bangalore)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "senior",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "8020122",
@@ -1561,7 +1925,11 @@
           "snippet": "Manager, Product Marketing - Tokyo, Japan (General, Tokyo)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "8127301",
@@ -1574,7 +1942,11 @@
           "snippet": "Program Manager, Partner Launches & Delivery (General, New York)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "8054888",
@@ -1587,7 +1959,11 @@
           "snippet": "SDE III - Data Engineering (General, Bangalore)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "fullstack",
+          "experienceLevel": "senior",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "7213752",
@@ -1600,7 +1976,11 @@
           "snippet": "SDE IV - GPU Engineer (General, Bangalore)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "fullstack",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "8413106",
@@ -1613,7 +1993,11 @@
           "snippet": "Senior Analyst- Ad Monetization (General, Bangalore)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "senior",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "8176794",
@@ -1626,7 +2010,11 @@
           "snippet": "Senior Associate - FP&A (General, Bangalore)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "senior",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "7491302",
@@ -1639,7 +2027,11 @@
           "snippet": "Senior Manager Applied Science - Recommendations (General, Bangalore)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "senior",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "8020217",
@@ -1652,7 +2044,11 @@
           "snippet": "Senior Manager, Brand & Consumer Marketing - Tokyo, Japan (General, japan)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "senior",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "7992217",
@@ -1665,7 +2061,11 @@
           "snippet": "Senior Manager - Channel Sales & Partnerships (General, San Mateo, CA)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "senior",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "8048188",
@@ -1678,7 +2078,11 @@
           "snippet": "Senior Manager – Integrated Consumer Marketing (General, New York, NY)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "senior",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "7938526",
@@ -1691,7 +2095,11 @@
           "snippet": "Senior Manager, Strategy and Operations - Tokyo - Japan (General, Tokyo)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "senior",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "8337703",
@@ -1704,7 +2112,11 @@
           "snippet": "Senior Product Manager - Glance TV - GTM (General, Bangalore)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "product",
+          "experienceLevel": "senior",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "8020136",
@@ -1717,7 +2129,11 @@
           "snippet": "Senior Product Manager – Tokyo, Japan (General, Tokyo)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "product",
+          "experienceLevel": "senior",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "8020128",
@@ -1730,7 +2146,13 @@
           "snippet": "Senior Visual Designer, Glance AI - Tokyo - Japan (General, Tokyo)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "ai-ml",
+          "experienceLevel": "senior",
+          "extractedSkills": [
+            "AI"
+          ],
+          "isRemote": false
         },
         {
           "externalId": "7528884",
@@ -1743,7 +2165,11 @@
           "snippet": "Staff Applied Scientist - I (General, Bangalore)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "ai-ml",
+          "experienceLevel": "lead",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "8300089",
@@ -1756,7 +2182,11 @@
           "snippet": "Staff Engineer – Ad Monetization (General, Bengaluru)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "lead",
+          "extractedSkills": [],
+          "isRemote": false
         }
       ],
       "provenance": "HR Sheet row #654 (https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240) + greenhouse public openings",
@@ -1818,7 +2248,11 @@
           "snippet": "Create your own role (Member of Technical Staff, Palo Alto)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "e6656d2a-1fb2-4132-b16d-671672a2b87f",
@@ -1831,7 +2265,11 @@
           "snippet": "Research Engineer/Scientist, Human-Computer Interaction (Member of Technical Staff, Palo Alto)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "74f03df9-a788-483c-a4f5-3679010c376c",
@@ -1844,7 +2282,11 @@
           "snippet": "Research Engineer/Scientist, Infrastructure (Member of Technical Staff, Palo Alto)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "backend",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "236f15f2-4234-4aaa-b99b-bf94f8c9f711",
@@ -1857,7 +2299,11 @@
           "snippet": "Head of Product (Member of Technical Staff, Palo Alto)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "lead",
+          "extractedSkills": [],
+          "isRemote": false
         }
       ],
       "provenance": "HR Sheet row #752 (https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240) + ashby public openings",
@@ -1919,7 +2365,11 @@
           "snippet": "Director of Brand & Social | Poppy & Peonies (Poppy & Peonies, Remote Role)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "lead",
+          "extractedSkills": [],
+          "isRemote": true
         },
         {
           "externalId": "9901ce9c-47ab-44d4-9e97-fe090a5829a1",
@@ -1932,7 +2382,11 @@
           "snippet": "Director of Ecommerce | Poppy & Peonies (Poppy & Peonies, Remote Role)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "lead",
+          "extractedSkills": [],
+          "isRemote": true
         },
         {
           "externalId": "94c95636-c1f4-45ae-b543-a794436e0550",
@@ -1945,7 +2399,11 @@
           "snippet": "Director of Planning | Poppy & Peonies (Poppy & Peonies, Remote)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "lead",
+          "extractedSkills": [],
+          "isRemote": true
         },
         {
           "externalId": "054abcad-8fb1-466e-b911-e33f1f503813",
@@ -1958,7 +2416,11 @@
           "snippet": "Ecommerce Manager | Poppy & Peonies (Poppy & Peonies, Remote,)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": true
         },
         {
           "externalId": "9e9a3ccd-5cd0-4728-a811-8405fde1d13a",
@@ -1971,7 +2433,11 @@
           "snippet": "Event Manager | The Forum (The Forum, Vancouver)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "92d2d8b8-f069-4632-b438-97da579beb68",
@@ -1984,7 +2450,11 @@
           "snippet": "Print & Textile Designer (Poppy & Peonies, Remote Role)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": true
         },
         {
           "externalId": "756be723-5ccc-411f-9cd5-d0dac1d9955c",
@@ -1997,7 +2467,11 @@
           "snippet": "Senior Merchant | Poppy & Peonies (Poppy & Peonies, Remote Role)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "senior",
+          "extractedSkills": [],
+          "isRemote": true
         },
         {
           "externalId": "4c84ca27-5772-4d9d-814f-0e695e0e88ae",
@@ -2010,7 +2484,11 @@
           "snippet": "Social Content Lead | Poppy & Peonies (Poppy & Peonies, Remote Role)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "senior",
+          "extractedSkills": [],
+          "isRemote": true
         },
         {
           "externalId": "72d05d6c-1bd9-4ead-9d74-3f0fbdb5164f",
@@ -2023,7 +2501,11 @@
           "snippet": "SØTT | Chief Tasting Officer (SØTT, Reykjavík)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "lead",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "68e5e241-3624-4262-a667-2d9a93a7eec2",
@@ -2036,7 +2518,11 @@
           "snippet": "SØTT | Sweet Sommelier (SØTT, Reykjavík)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "fc67790a-1b8a-4c5c-b77b-e103bd693fb7",
@@ -2049,7 +2535,11 @@
           "snippet": "VP of Growth| Poppy & Peonies (Poppy & Peonies, Remote Role)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "lead",
+          "extractedSkills": [],
+          "isRemote": true
         },
         {
           "externalId": "6edfc1ef-c19e-4de1-8f6c-d256c063bc44",
@@ -2062,7 +2552,11 @@
           "snippet": "VP of Marketing | Poppy & Peonies (Poppy & Peonies, Remote Role)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "lead",
+          "extractedSkills": [],
+          "isRemote": true
         }
       ],
       "provenance": "HR Sheet row #100 (https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240) + lever public openings",
@@ -2124,7 +2618,11 @@
           "snippet": "Compliance Officer (General, Toronto, Ontario, Canada)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         }
       ],
       "provenance": "HR Sheet row #493 (https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240) + greenhouse public openings",
@@ -2186,7 +2684,11 @@
           "snippet": "Actuarial - Model Development and Production - Associate (General, Boston; Des Moines)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "entry",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "6251185004",
@@ -2199,7 +2701,11 @@
           "snippet": "Actuarial - Valuation - Associate (General, Boston)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "entry",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "6262304004",
@@ -2212,7 +2718,13 @@
           "snippet": "AI Engineer - AI, Data & Platforms - Assistant Vice President/Vice President (General, Gurugram)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "ai-ml",
+          "experienceLevel": "mid",
+          "extractedSkills": [
+            "AI"
+          ],
+          "isRemote": false
         },
         {
           "externalId": "6221218004",
@@ -2225,7 +2737,13 @@
           "snippet": "AI Engineer – Technology – VP (General, Dublin)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "ai-ml",
+          "experienceLevel": "lead",
+          "extractedSkills": [
+            "AI"
+          ],
+          "isRemote": false
         },
         {
           "externalId": "4021306004",
@@ -2238,7 +2756,11 @@
           "snippet": "Americas Experienced Talent Community (General, Americas)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "4021324004",
@@ -2251,7 +2773,11 @@
           "snippet": "APAC Experienced Talent Community (General, APAC)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "6266235004",
@@ -2264,7 +2790,11 @@
           "snippet": "Associate, Actuary (General, Bermuda)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "entry",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "6277539004",
@@ -2277,7 +2807,11 @@
           "snippet": "Associate Actuary, Insurance Risk Modeling (General, New York, New York, United States)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "entry",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "6277528004",
@@ -2290,7 +2824,11 @@
           "snippet": "Associate Actuary, Insurance Risk Modeling (General, Des Moines)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "entry",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "5977229004",
@@ -2303,7 +2841,11 @@
           "snippet": "Associate, Insurance Strategy and M&A Team (General, New York, New York, United States)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "entry",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "6210691004",
@@ -2316,7 +2858,11 @@
           "snippet": "Brand Strategist, Marketing - Vice President (General, Boston)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "6217086004",
@@ -2329,7 +2875,11 @@
           "snippet": "Capstone Human Capital Center - Principal (General, New York, New York, United States)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "lead",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "6229669004",
@@ -2342,7 +2892,11 @@
           "snippet": "Chief of Staff – Individual Markets - Director (General, Des Moines; New York, New York, United States; Wayne)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "product",
+          "experienceLevel": "lead",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "6007433004",
@@ -2355,7 +2909,11 @@
           "snippet": "Client Care Advocate 1 (General, Multiple Offices )",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "6240453004",
@@ -2368,7 +2926,11 @@
           "snippet": "Client Reporting - Operations - Senior Analyst (General, Dublin)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "senior",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "5792739004",
@@ -2381,7 +2943,11 @@
           "snippet": "C&M - US Credit Solutions Group (Private Credit/Direct Lending) - Associate/Analyst (General, New York, New York, United States)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "entry",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "6231850004",
@@ -2394,7 +2960,11 @@
           "snippet": "Co-Investments & Partnerships - Associate / Principal (General, London, England, United Kingdom)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "lead",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "6255433004",
@@ -2407,7 +2977,11 @@
           "snippet": "Communications - EMEA Wealth - Assistant Vice President (General, London, England, United Kingdom)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "6123358004",
@@ -2420,7 +2994,11 @@
           "snippet": "Communications - Insurance Lead - Principal (General, New York, New York, United States)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "lead",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "6271107004",
@@ -2433,7 +3011,11 @@
           "snippet": "Company Secretary – Legal – Senior Analyst (General, Dublin)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "senior",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "6225110004",
@@ -2446,7 +3028,11 @@
           "snippet": "Compliance - Financial Crimes Officer - Principal (General, Boston)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "lead",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "6119771004",
@@ -2459,7 +3045,11 @@
           "snippet": "Corporate Services and Real Estate - Global Security and Operational Resilience - Principal (General, Boston)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "lead",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "6264868004",
@@ -2472,7 +3062,11 @@
           "snippet": "Data Engineer - Assistant Vice President (General, Gurugram)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "data",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "6264863004",
@@ -2485,7 +3079,11 @@
           "snippet": "Data Engineer - Principal (General, Gurugram)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "data",
+          "experienceLevel": "lead",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "6092632004",
@@ -2498,7 +3096,11 @@
           "snippet": "Data Operations - Distribution Data Enablement Lead (General, New York, New York, United States)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "senior",
+          "extractedSkills": [],
+          "isRemote": false
         }
       ],
       "provenance": "HR Sheet row #1424 (https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240) + greenhouse public openings",
@@ -2560,7 +3162,11 @@
           "snippet": "Create your own role (Member of Technical Staff, Palo Alto)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "e6656d2a-1fb2-4132-b16d-671672a2b87f",
@@ -2573,7 +3179,11 @@
           "snippet": "Research Engineer/Scientist, Human-Computer Interaction (Member of Technical Staff, Palo Alto)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "74f03df9-a788-483c-a4f5-3679010c376c",
@@ -2586,7 +3196,11 @@
           "snippet": "Research Engineer/Scientist, Infrastructure (Member of Technical Staff, Palo Alto)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "backend",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "236f15f2-4234-4aaa-b99b-bf94f8c9f711",
@@ -2599,7 +3213,11 @@
           "snippet": "Head of Product (Member of Technical Staff, Palo Alto)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "lead",
+          "extractedSkills": [],
+          "isRemote": false
         }
       ],
       "provenance": "HR Sheet row #1463 (https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240) + ashby public openings",
@@ -2661,7 +3279,11 @@
           "snippet": "Lead Analytics Engineer (Data, New York, NY)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "data",
+          "experienceLevel": "senior",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "164bba6a-45cd-4f4f-8191-62feb5566e25",
@@ -2674,7 +3296,11 @@
           "snippet": "Lead Data Scientist (Data, New York, NY)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "ai-ml",
+          "experienceLevel": "senior",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "42e4453b-0882-4b01-ac5a-a385d15c9026",
@@ -2687,7 +3313,11 @@
           "snippet": "Senior Director, Strategic Partnerships & Business Development (Marketing, Remote)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "lead",
+          "extractedSkills": [],
+          "isRemote": true
         },
         {
           "externalId": "5d418fa3-ce6b-470c-a755-c6016cd5ff55",
@@ -2700,7 +3330,11 @@
           "snippet": "Staff Antenna/ RF Systems Engineer (Hardware, Boston, MA OR New York, NY)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "backend",
+          "experienceLevel": "lead",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "38e53368-4e7c-45c7-901b-ba805a90ba4f",
@@ -2713,7 +3347,11 @@
           "snippet": "Strategic Finance Associate (Finance, New York, NY)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "entry",
+          "extractedSkills": [],
+          "isRemote": false
         }
       ],
       "provenance": "HR Sheet row #1190 (https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240) + lever public openings",
@@ -2775,7 +3413,11 @@
           "snippet": "Chief Compliance Officer, Meridian Platform Securities (Legal, San Francisco, CA)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "backend",
+          "experienceLevel": "lead",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "a89005f1-2bfe-4891-9344-fd075ae727db",
@@ -2788,7 +3430,11 @@
           "snippet": "Engineering Manager, Nova (Engineering, San Francisco, CA)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "40987700-5701-4ca9-972a-98e550b30d75",
@@ -2801,7 +3447,11 @@
           "snippet": "Financial Partnerships Lead (Business Operations, San Francisco, CA)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "senior",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "56a24ae1-bb5e-44e0-a552-a8fd10473f1d",
@@ -2814,7 +3464,11 @@
           "snippet": "Fund Accounting Operations Support (Philippines) (Fund Accounting, Fully Remote)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": true
         },
         {
           "externalId": "ce696994-cb43-4a93-871a-6994ea0c73c2",
@@ -2827,7 +3481,11 @@
           "snippet": "Fund Accounting Senior Associate (Fund Accounting, New York City, NY)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "senior",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "58e7ed23-a1a7-4e65-8fe9-52279f634755",
@@ -2840,7 +3498,11 @@
           "snippet": "Fund Accounting Senior Manager (Fund Accounting, New York City, NY)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "senior",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "57f557ed-df02-4e5f-80aa-d426af67e297",
@@ -2853,7 +3515,11 @@
           "snippet": "Fund Migrations Senior Associate (Fund Accounting, New York City, NY)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "senior",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "54b56325-3eea-4568-80c1-d804c2e6cf64",
@@ -2866,7 +3532,11 @@
           "snippet": "Growth Lead, USVC (Asset Management, New York City, NY)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "senior",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "61594493-8045-425a-84d0-69d61a58331b",
@@ -2879,7 +3549,11 @@
           "snippet": "Head of Engineering, Foundations (Engineering, San Francisco, CA)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "lead",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "ab1be5ed-ac5d-4781-a51d-fb2587fe9f24",
@@ -2892,7 +3566,11 @@
           "snippet": "Head of Fund Operations (Fund Operations, San Francisco, CA)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "lead",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "4ae6fc7f-7aa4-4e81-b6c2-dc2f6e73027d",
@@ -2905,7 +3583,11 @@
           "snippet": "Lead Infrastructure Security Engineer (Security & IT Operations, San Francisco, CA)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "backend",
+          "experienceLevel": "senior",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "081113b1-c74f-4341-b6c3-e96128165bac",
@@ -2918,7 +3600,11 @@
           "snippet": "Lead Product Security Engineer (Security & IT Operations, San Francisco, CA)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "senior",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "da3c23d7-95a1-4e5c-b6eb-1b3b41861bda",
@@ -2931,7 +3617,11 @@
           "snippet": "Legal Counsel, Funds (Legal, San Francisco, CA)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "f8c25e74-d369-40be-bf61-3248567325e8",
@@ -2944,7 +3634,11 @@
           "snippet": "Limited Partner Relations Specialist (Customer Relations, New York City, NY)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "7db555f5-5222-4047-97a6-95cf75976f80",
@@ -2957,7 +3651,11 @@
           "snippet": "Principal Recruiter (People & Talent, San Francisco, CA)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "lead",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "d21159a8-631c-47c0-bffe-27025c4caf03",
@@ -2970,7 +3668,11 @@
           "snippet": "Product Design Lead (Product & Design, San Francisco, CA)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "senior",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "bf9be18f-b592-4602-9cc6-7edaff671994",
@@ -2983,7 +3685,11 @@
           "snippet": "Product Designer, Funds (Product & Design, San Francisco, CA)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "29385730-46e1-4e99-8e32-a61a30d27cef",
@@ -2996,7 +3702,11 @@
           "snippet": "Product Designer, Nova (Product & Design, San Francisco, CA)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "9c9563ca-8d48-4b5c-aa23-f75b743f0404",
@@ -3009,7 +3719,11 @@
           "snippet": "Product Manager, Banking Foundations (Product & Design, San Francisco, CA)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "product",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "2e6fd0cb-06a7-47b2-b789-947cbd284c13",
@@ -3022,7 +3736,11 @@
           "snippet": "Product Manager, Identity and Subscriptions (Product & Design, San Francisco, CA)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "product",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "4cd1232d-979e-4d37-82e9-dc9720fbfd97",
@@ -3035,7 +3753,11 @@
           "snippet": "Product Manager, Institutional (Product & Design, San Francisco, CA)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "product",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "eaff4af6-8947-40da-89a3-9b41271c032b",
@@ -3048,7 +3770,11 @@
           "snippet": "Sales Development Representative (Sales, San Francisco, CA)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "9870a63b-ac75-436b-b1a6-a2fb006afd1c",
@@ -3061,7 +3787,11 @@
           "snippet": "Senior Software Engineer, Accounting (Engineering, San Francisco, CA)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "fullstack",
+          "experienceLevel": "senior",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "3793d37e-e687-4109-9927-39777013a3f4",
@@ -3074,7 +3804,11 @@
           "snippet": "Senior Software Engineer, Funds (Engineering, San Francisco, CA)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "fullstack",
+          "experienceLevel": "senior",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "68928f0e-cb1b-4a94-9a9f-e880e6a755e2",
@@ -3087,7 +3821,11 @@
           "snippet": "Senior Software Engineer, Nova Product (Engineering, San Francisco, CA)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "fullstack",
+          "experienceLevel": "senior",
+          "extractedSkills": [],
+          "isRemote": false
         }
       ],
       "provenance": "HR Sheet row #103 (https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240) + lever public openings",
@@ -3149,7 +3887,11 @@
           "snippet": "Join Our Talent Community! (General, Remote / Bellevue, WA)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": true
         },
         {
           "externalId": "8034229003",
@@ -3162,7 +3904,11 @@
           "snippet": "Senior Product Designer (Remote) (General, Remote)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "senior",
+          "extractedSkills": [],
+          "isRemote": true
         },
         {
           "externalId": "8205889003",
@@ -3175,7 +3921,11 @@
           "snippet": "Senior Product Marketing Manager (General, Hybrid / Bellevue, WA)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "senior",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "8156622003",
@@ -3188,7 +3938,11 @@
           "snippet": "Senior Software Engineer - Fullstack (General, Bangalore, Karnataka, India)",
           "firstSeen": "2026-12-07T05:52:13.894Z",
           "lastSeen": "2026-12-07T05:52:13.894Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "fullstack",
+          "experienceLevel": "senior",
+          "extractedSkills": [],
+          "isRemote": false
         }
       ],
       "provenance": "HR Sheet row #1923 (https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240) + greenhouse public openings",
@@ -3249,7 +4003,11 @@
           "postedAt": "2026-04-17T11:46:39.214+00:00",
           "firstSeen": "2026-12-06T19:11:01.268Z",
           "lastSeen": "2026-12-06T19:11:01.268Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "f46a00ea-a25b-478d-92b9-7a2deb129f5b",
@@ -3261,7 +4019,11 @@
           "postedAt": "2026-12-03T11:39:16.950+00:00",
           "firstSeen": "2026-12-06T19:11:01.268Z",
           "lastSeen": "2026-12-06T19:11:01.268Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "backend",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "7c42207a-bb56-413c-839f-9ad692df840e",
@@ -3273,7 +4035,11 @@
           "postedAt": "2026-04-17T11:56:48.684+00:00",
           "firstSeen": "2026-12-06T19:11:01.268Z",
           "lastSeen": "2026-12-06T19:11:01.268Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "ai-ml",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "dc047f4f-97be-4bb3-a9f1-cebbfc4de3e6",
@@ -3285,7 +4051,11 @@
           "postedAt": "2026-04-17T11:59:15.600+00:00",
           "firstSeen": "2026-12-06T19:11:01.268Z",
           "lastSeen": "2026-12-06T19:11:01.268Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "ai-ml",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "b2201b5e-1e96-497a-962c-bca1768f75fd",
@@ -3297,7 +4067,11 @@
           "postedAt": "2026-04-17T12:01:22.644+00:00",
           "firstSeen": "2026-12-06T19:11:01.268Z",
           "lastSeen": "2026-12-06T19:11:01.268Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "backend",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "c4bb3b2c-7608-4d57-8761-650b4222ac13",
@@ -3309,7 +4083,11 @@
           "postedAt": "2026-11-19T08:33:12.352+00:00",
           "firstSeen": "2026-12-06T19:11:01.268Z",
           "lastSeen": "2026-12-06T19:11:01.268Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "product",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "87d5a5af-ea7d-4b94-a0fa-81dc64e54907",
@@ -3321,7 +4099,11 @@
           "postedAt": "2026-04-17T20:02:28.261+00:00",
           "firstSeen": "2026-12-06T19:11:01.268Z",
           "lastSeen": "2026-12-06T19:11:01.268Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "e7f783e8-6378-4158-97d5-48a397a91698",
@@ -3333,7 +4115,13 @@
           "postedAt": "2026-04-17T20:08:16.547+00:00",
           "firstSeen": "2026-12-06T19:11:01.268Z",
           "lastSeen": "2026-12-06T19:11:01.268Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "ai-ml",
+          "experienceLevel": "mid",
+          "extractedSkills": [
+            "ML"
+          ],
+          "isRemote": false
         },
         {
           "externalId": "3e3b1ad5-99bb-42e6-9093-8953b89e552b",
@@ -3345,7 +4133,11 @@
           "postedAt": "2026-04-17T20:10:15.854+00:00",
           "firstSeen": "2026-12-06T19:11:01.268Z",
           "lastSeen": "2026-12-06T19:11:01.268Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "lead",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "10a352d0-a65b-4599-8998-e09deef34349",
@@ -3357,7 +4149,11 @@
           "postedAt": "2026-04-17T20:10:41.942+00:00",
           "firstSeen": "2026-12-06T19:11:01.268Z",
           "lastSeen": "2026-12-06T19:11:01.268Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "frontend",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "79bb725b-83d4-400c-a207-e2b0a7ccec68",
@@ -3369,7 +4165,11 @@
           "postedAt": "2026-05-19T03:45:42.145+00:00",
           "firstSeen": "2026-12-06T19:11:01.268Z",
           "lastSeen": "2026-12-06T19:11:01.268Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "0632eb6b-e99c-4e31-9a6a-c3bd36fc8512",
@@ -3381,7 +4181,11 @@
           "postedAt": "2026-05-07T06:47:11.483+00:00",
           "firstSeen": "2026-12-06T19:11:01.268Z",
           "lastSeen": "2026-12-06T19:11:01.268Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "10f11bb2-fe15-4743-9b3f-81da6743ea6a",
@@ -3393,7 +4197,11 @@
           "postedAt": "2026-05-12T14:36:10.352+00:00",
           "firstSeen": "2026-12-06T19:11:01.268Z",
           "lastSeen": "2026-12-06T19:11:01.268Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "backend",
+          "experienceLevel": "lead",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "48b2c236-a7e7-475d-b98b-4eb942e85dc7",
@@ -3405,7 +4213,11 @@
           "postedAt": "2026-05-21T06:34:24.832+00:00",
           "firstSeen": "2026-12-06T19:11:01.268Z",
           "lastSeen": "2026-12-06T19:11:01.268Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "backend",
+          "experienceLevel": "lead",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "ae56bf44-44fd-4966-afe0-eeaceb3bfb20",
@@ -3417,7 +4229,11 @@
           "postedAt": "2026-06-03T17:13:12.117+00:00",
           "firstSeen": "2026-12-06T19:11:01.268Z",
           "lastSeen": "2026-12-06T19:11:01.268Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "e1dd678f-6e25-48b4-82d8-a1a7d10a78d6",
@@ -3429,7 +4245,11 @@
           "postedAt": "2026-06-26T09:18:02.474+00:00",
           "firstSeen": "2026-12-06T19:11:01.268Z",
           "lastSeen": "2026-12-06T19:11:01.268Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "backend",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "fcb15601-6440-41f7-aa79-b9992057a4b2",
@@ -3441,7 +4261,13 @@
           "postedAt": "2026-06-29T08:51:22.501+00:00",
           "firstSeen": "2026-12-06T19:11:01.268Z",
           "lastSeen": "2026-12-06T19:11:01.268Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "ai-ml",
+          "experienceLevel": "mid",
+          "extractedSkills": [
+            "AI"
+          ],
+          "isRemote": false
         },
         {
           "externalId": "12d53c76-3b0a-4ced-8320-aa746e962648",
@@ -3453,7 +4279,11 @@
           "postedAt": "2026-07-05T16:33:02.400+00:00",
           "firstSeen": "2026-12-06T19:11:01.268Z",
           "lastSeen": "2026-12-06T19:11:01.268Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "12fddb90-b98a-44bd-b9a0-76d679391618",
@@ -3465,7 +4295,11 @@
           "postedAt": "2026-11-13T12:43:55.401+00:00",
           "firstSeen": "2026-12-06T19:11:01.268Z",
           "lastSeen": "2026-12-06T19:11:01.268Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "72783205-b637-4431-9a0e-676a8223b063",
@@ -3477,7 +4311,11 @@
           "postedAt": "2026-08-10T06:26:37.057+00:00",
           "firstSeen": "2026-12-06T19:11:01.268Z",
           "lastSeen": "2026-12-06T19:11:01.268Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "backend",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "7d2faba2-21a1-4a8a-aff5-f708a6959195",
@@ -3489,7 +4327,11 @@
           "postedAt": "2026-08-10T06:33:05.030+00:00",
           "firstSeen": "2026-12-06T19:11:01.268Z",
           "lastSeen": "2026-12-06T19:11:01.268Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "backend",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "d2d593e6-be5a-4431-b1fa-86f18d1c7edf",
@@ -3501,7 +4343,11 @@
           "postedAt": "2026-12-03T06:09:06.340+00:00",
           "firstSeen": "2026-12-06T19:11:01.268Z",
           "lastSeen": "2026-12-06T19:11:01.268Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "backend",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "17d13aaa-2faf-40de-82e5-da894ead0856",
@@ -3513,7 +4359,11 @@
           "postedAt": "2026-08-19T08:56:02.833+00:00",
           "firstSeen": "2026-12-06T19:11:01.268Z",
           "lastSeen": "2026-12-06T19:11:01.268Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "senior",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "6e8354d0-8e75-4e31-a361-21dfd91bfdfa",
@@ -3525,7 +4375,11 @@
           "postedAt": "2026-09-08T08:48:19.074+00:00",
           "firstSeen": "2026-12-06T19:11:01.268Z",
           "lastSeen": "2026-12-06T19:11:01.268Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "9f15eec1-96c9-440f-8baf-dcb8b3d55568",
@@ -3537,7 +4391,11 @@
           "postedAt": "2026-08-25T10:00:22.203+00:00",
           "firstSeen": "2026-12-06T19:11:01.268Z",
           "lastSeen": "2026-12-06T19:11:01.268Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         }
       ],
       "provenance": "Wikipedia CC BY-SA 4.0 (https://en.wikipedia.org/wiki/Sarvam_AI) + ashby ATS",
@@ -3598,7 +4456,11 @@
           "postedAt": "2026-12-04T07:34:52.627Z",
           "firstSeen": "2026-12-06T19:09:03.606Z",
           "lastSeen": "2026-12-06T19:11:01.268Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "senior",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "552abb0b-e76d-4902-aedb-ca2290536744",
@@ -3610,7 +4472,11 @@
           "postedAt": "2026-11-15T18:42:38.149Z",
           "firstSeen": "2026-12-06T19:09:03.606Z",
           "lastSeen": "2026-12-06T19:11:01.268Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "senior",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "6641f782-c6cd-483d-8a8a-b852b6445389",
@@ -3622,7 +4488,11 @@
           "postedAt": "2026-11-15T18:59:42.581Z",
           "firstSeen": "2026-12-06T19:09:03.606Z",
           "lastSeen": "2026-12-06T19:11:01.268Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "senior",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "a05d6a6e-6923-4fae-a1e0-ebe93fe4ec0a",
@@ -3634,7 +4504,11 @@
           "postedAt": "2026-11-19T11:41:39.171Z",
           "firstSeen": "2026-12-06T19:09:03.606Z",
           "lastSeen": "2026-12-06T19:11:01.268Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "feb33510-9ea7-4b69-b69d-87a41f7c2c2c",
@@ -3646,7 +4520,11 @@
           "postedAt": "2026-07-31T11:34:47.768Z",
           "firstSeen": "2026-12-06T19:09:03.606Z",
           "lastSeen": "2026-12-06T19:11:01.268Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "4c41d1d2-ed6b-4726-95b8-beb76999ee26",
@@ -3658,7 +4536,11 @@
           "postedAt": "2026-09-15T18:40:47.426Z",
           "firstSeen": "2026-12-06T19:09:03.606Z",
           "lastSeen": "2026-12-06T19:11:01.268Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "senior",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "09bf75ae-2f97-424e-8d75-4c15eff218b7",
@@ -3670,7 +4552,11 @@
           "postedAt": "2026-05-07T07:34:49.273Z",
           "firstSeen": "2026-12-06T19:09:03.606Z",
           "lastSeen": "2026-12-06T19:11:01.268Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "frontend",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "7c317d05-b1ff-443f-975a-5b96e2728ac5",
@@ -3682,7 +4568,11 @@
           "postedAt": "2026-05-07T06:30:58.627Z",
           "firstSeen": "2026-12-06T19:09:03.606Z",
           "lastSeen": "2026-12-06T19:11:01.268Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "frontend",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "cf8e7e47-2871-405f-8e19-aa95fa5e6996",
@@ -3694,7 +4584,11 @@
           "postedAt": "2026-05-07T06:27:10.692Z",
           "firstSeen": "2026-12-06T19:09:03.606Z",
           "lastSeen": "2026-12-06T19:11:01.268Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "frontend",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "536dfd25-8537-4e2c-854a-6ccbfd471983",
@@ -3706,7 +4600,11 @@
           "postedAt": "2026-08-06T11:53:05.826Z",
           "firstSeen": "2026-12-06T19:09:03.606Z",
           "lastSeen": "2026-12-06T19:11:01.268Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "a809ac20-1c8b-4d63-a442-181de253a577",
@@ -3718,7 +4616,11 @@
           "postedAt": "2026-09-08T10:11:03.395Z",
           "firstSeen": "2026-12-06T19:09:03.606Z",
           "lastSeen": "2026-12-06T19:11:01.268Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "0196d8f3-c3dd-40a0-b2d2-ef364c727733",
@@ -3730,7 +4632,11 @@
           "postedAt": "2026-04-13T10:37:13.900Z",
           "firstSeen": "2026-12-06T19:09:03.606Z",
           "lastSeen": "2026-12-06T19:11:01.268Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "5d98a246-ca94-4c4f-bb63-c77e236d047b",
@@ -3742,7 +4648,11 @@
           "postedAt": "2026-04-13T10:35:12.350Z",
           "firstSeen": "2026-12-06T19:09:03.606Z",
           "lastSeen": "2026-12-06T19:11:01.268Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "6cfdd7f0-f4c0-4cb5-9eee-43fe837cbeca",
@@ -3754,7 +4664,11 @@
           "postedAt": "2026-04-21T11:24:17.205Z",
           "firstSeen": "2026-12-06T19:09:03.606Z",
           "lastSeen": "2026-12-06T19:11:01.268Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "8ebc681f-a5c4-4544-a900-f10a5ccafafb",
@@ -3766,7 +4680,11 @@
           "postedAt": "2026-04-13T10:38:57.279Z",
           "firstSeen": "2026-12-06T19:09:03.606Z",
           "lastSeen": "2026-12-06T19:11:01.268Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "8f638723-e8c3-4280-a78f-944fb5b95aaa",
@@ -3778,7 +4696,11 @@
           "postedAt": "2026-10-19T06:33:23.174Z",
           "firstSeen": "2026-12-06T19:09:03.606Z",
           "lastSeen": "2026-12-06T19:11:01.268Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "8c27b885-4792-4577-8339-a82a027be124",
@@ -3790,7 +4712,11 @@
           "postedAt": "2026-09-01T07:01:09.748Z",
           "firstSeen": "2026-12-06T19:09:03.606Z",
           "lastSeen": "2026-12-06T19:11:01.268Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "ca3cbeaf-58a5-41db-8e62-4ffeaa059588",
@@ -3802,7 +4728,11 @@
           "postedAt": "2026-11-26T06:52:30.833Z",
           "firstSeen": "2026-12-06T19:09:03.606Z",
           "lastSeen": "2026-12-06T19:11:01.268Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "20d54134-b6e5-4816-8da9-42e3a3ed8f57",
@@ -3814,7 +4744,11 @@
           "postedAt": "2026-08-27T10:37:05.717Z",
           "firstSeen": "2026-12-06T19:09:03.606Z",
           "lastSeen": "2026-12-06T19:11:01.268Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "entry",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "df935f72-9721-414e-9a3b-e20a679fef07",
@@ -3826,7 +4760,11 @@
           "postedAt": "2026-10-03T10:16:54.266Z",
           "firstSeen": "2026-12-06T19:09:03.606Z",
           "lastSeen": "2026-12-06T19:11:01.268Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "entry",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "ab166330-5876-488e-b90c-749df6e871b1",
@@ -3838,7 +4776,11 @@
           "postedAt": "2026-08-21T08:28:11.101Z",
           "firstSeen": "2026-12-06T19:09:03.606Z",
           "lastSeen": "2026-12-06T19:11:01.268Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "837c89a3-3598-410c-a0a3-3af4927a42ed",
@@ -3850,7 +4792,11 @@
           "postedAt": "2026-07-22T07:58:09.659Z",
           "firstSeen": "2026-12-06T19:09:03.606Z",
           "lastSeen": "2026-12-06T19:11:01.268Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "8ea991c7-69ba-4e18-9d8f-10165b7586e6",
@@ -3862,7 +4808,11 @@
           "postedAt": "2026-05-26T04:55:57.121Z",
           "firstSeen": "2026-12-06T19:09:03.606Z",
           "lastSeen": "2026-12-06T19:11:01.268Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "7b89d34b-9a61-43e2-b336-1d33941f3dd9",
@@ -3874,7 +4824,11 @@
           "postedAt": "2026-06-26T05:18:00.960Z",
           "firstSeen": "2026-12-06T19:09:03.606Z",
           "lastSeen": "2026-12-06T19:11:01.268Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "772f3cdd-4343-4f8d-9140-b40f3b64449a",
@@ -3886,7 +4840,11 @@
           "postedAt": "2026-09-22T10:46:47.338Z",
           "firstSeen": "2026-12-06T19:09:03.606Z",
           "lastSeen": "2026-12-06T19:11:01.268Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         }
       ],
       "provenance": "Wikipedia CC BY-SA 4.0 (https://en.wikipedia.org/wiki/Paytm) + lever ATS",
@@ -3947,7 +4905,11 @@
           "postedAt": "2025-09-15T06:02:29.833Z",
           "firstSeen": "2026-12-06T19:11:01.268Z",
           "lastSeen": "2026-12-06T19:11:01.268Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "1969c4c1-fbcc-455a-850b-092d1d83eb2b",
@@ -3959,7 +4921,11 @@
           "postedAt": "2026-09-25T06:37:59.209Z",
           "firstSeen": "2026-12-06T19:11:01.268Z",
           "lastSeen": "2026-12-06T19:11:01.268Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "22c4a7a0-43be-439e-9473-2f8074b3e8d5",
@@ -3971,7 +4937,11 @@
           "postedAt": "2026-05-21T13:58:00.579Z",
           "firstSeen": "2026-12-06T19:11:01.268Z",
           "lastSeen": "2026-12-06T19:11:01.268Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "7fe37a31-7f4e-4c35-a79f-456142583666",
@@ -3983,7 +4953,11 @@
           "postedAt": "2026-11-18T13:40:14.959Z",
           "firstSeen": "2026-12-06T19:11:01.268Z",
           "lastSeen": "2026-12-06T19:11:01.268Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "3ee032da-ddff-4eb3-8bf6-14818b935920",
@@ -3995,7 +4969,11 @@
           "postedAt": "2026-11-12T07:05:33.661Z",
           "firstSeen": "2026-12-06T19:11:01.268Z",
           "lastSeen": "2026-12-06T19:11:01.268Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "651ffa7c-cbef-4822-b4f8-68e403b5ac2a",
@@ -4007,7 +4985,11 @@
           "postedAt": "2026-11-18T14:27:24.734Z",
           "firstSeen": "2026-12-06T19:11:01.268Z",
           "lastSeen": "2026-12-06T19:11:01.268Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "2d525344-3e5b-4a47-9af1-7629f0ffd34a",
@@ -4019,7 +5001,11 @@
           "postedAt": "2026-11-18T15:13:54.167Z",
           "firstSeen": "2026-12-06T19:11:01.268Z",
           "lastSeen": "2026-12-06T19:11:01.268Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "081a3505-e60b-46ed-bbf8-a6a0be5a933e",
@@ -4031,7 +5017,11 @@
           "postedAt": "2026-11-18T14:22:18.135Z",
           "firstSeen": "2026-12-06T19:11:01.268Z",
           "lastSeen": "2026-12-06T19:11:01.268Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "47e8e25f-1cef-44cd-b2fa-ad84ed5685f8",
@@ -4043,7 +5033,11 @@
           "postedAt": "2026-11-24T10:46:47.498Z",
           "firstSeen": "2026-12-06T19:11:01.268Z",
           "lastSeen": "2026-12-06T19:11:01.268Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "2779eb08-9997-4962-815b-c7d441759764",
@@ -4055,7 +5049,11 @@
           "postedAt": "2026-11-24T10:42:46.911Z",
           "firstSeen": "2026-12-06T19:11:01.268Z",
           "lastSeen": "2026-12-06T19:11:01.268Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "b7f20190-5e8c-4cbc-901a-44a05bfec9be",
@@ -4067,7 +5065,11 @@
           "postedAt": "2025-02-27T04:42:41.910Z",
           "firstSeen": "2026-12-06T19:11:01.268Z",
           "lastSeen": "2026-12-06T19:11:01.268Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "lead",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "9e5eca47-258b-4b3e-83a6-938ae51792fc",
@@ -4079,7 +5081,11 @@
           "postedAt": "2026-07-09T11:09:29.684Z",
           "firstSeen": "2026-12-06T19:11:01.268Z",
           "lastSeen": "2026-12-06T19:11:01.268Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "ccbd7b1c-35e5-4eee-a7cb-5704eed09897",
@@ -4091,7 +5097,11 @@
           "postedAt": "2026-11-13T08:57:13.837Z",
           "firstSeen": "2026-12-06T19:11:01.268Z",
           "lastSeen": "2026-12-06T19:11:01.268Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "a546643a-d392-43f2-9b29-db7adbedc318",
@@ -4103,7 +5113,11 @@
           "postedAt": "2026-12-01T11:41:26.069Z",
           "firstSeen": "2026-12-06T19:11:01.268Z",
           "lastSeen": "2026-12-06T19:11:01.268Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "1229feac-d439-4997-bbe3-4bbc15f5b3bc",
@@ -4115,7 +5129,11 @@
           "postedAt": "2026-10-14T08:51:50.196Z",
           "firstSeen": "2026-12-06T19:11:01.268Z",
           "lastSeen": "2026-12-06T19:11:01.268Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "489fe662-5d28-4305-953e-91ee21e8538c",
@@ -4127,7 +5145,11 @@
           "postedAt": "2023-11-10T04:17:11.159Z",
           "firstSeen": "2026-12-06T19:11:01.268Z",
           "lastSeen": "2026-12-06T19:11:01.268Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "ai-ml",
+          "experienceLevel": "senior",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "9c642a77-5b07-40a2-a7f0-0c396b2b97c5",
@@ -4139,7 +5161,11 @@
           "postedAt": "2025-09-11T09:40:42.019Z",
           "firstSeen": "2026-12-06T19:11:01.268Z",
           "lastSeen": "2026-12-06T19:11:01.268Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "ai-ml",
+          "experienceLevel": "senior",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "3a60c7e0-bf65-4695-bddc-9f21e68d235d",
@@ -4151,7 +5177,11 @@
           "postedAt": "2026-05-21T09:15:39.228Z",
           "firstSeen": "2026-12-06T19:11:01.268Z",
           "lastSeen": "2026-12-06T19:11:01.268Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "82bbfe26-92b4-4c45-a909-563b5a9db6be",
@@ -4163,7 +5193,11 @@
           "postedAt": "2026-11-04T11:41:58.131Z",
           "firstSeen": "2026-12-06T19:11:01.268Z",
           "lastSeen": "2026-12-06T19:11:01.268Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "64821526-2485-4a76-9198-610ee3938bb1",
@@ -4175,7 +5209,11 @@
           "postedAt": "2026-08-04T10:52:49.502Z",
           "firstSeen": "2026-12-06T19:11:01.268Z",
           "lastSeen": "2026-12-06T19:11:01.268Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "lead",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "4974b35d-01a9-45b0-b181-f87d43d6d609",
@@ -4187,7 +5225,11 @@
           "postedAt": "2026-07-03T12:28:10.443Z",
           "firstSeen": "2026-12-06T19:11:01.268Z",
           "lastSeen": "2026-12-06T19:11:01.268Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "lead",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "cb16706c-296f-4567-a41f-86206a54ee29",
@@ -4199,7 +5241,11 @@
           "postedAt": "2024-04-29T11:24:23.416Z",
           "firstSeen": "2026-12-06T19:11:01.268Z",
           "lastSeen": "2026-12-06T19:11:01.268Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "backend",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "c428c9f1-d06c-47a3-aa61-7bd445401816",
@@ -4211,7 +5257,11 @@
           "postedAt": "2026-02-12T12:02:18.863Z",
           "firstSeen": "2026-12-06T19:11:01.268Z",
           "lastSeen": "2026-12-06T19:11:01.268Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "backend",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "93e6d880-d65e-4764-b280-8ea2eb85b7c7",
@@ -4223,7 +5273,11 @@
           "postedAt": "2026-11-24T05:22:49.073Z",
           "firstSeen": "2026-12-06T19:11:01.268Z",
           "lastSeen": "2026-12-06T19:11:01.268Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "d7924eb1-301e-4098-ab7b-f3a4c92c210a",
@@ -4235,7 +5289,11 @@
           "postedAt": "2026-06-29T09:53:27.097Z",
           "firstSeen": "2026-12-06T19:11:01.268Z",
           "lastSeen": "2026-12-06T19:11:01.268Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "product",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         }
       ],
       "provenance": "Wikipedia CC BY-SA 4.0 (https://en.wikipedia.org/wiki/Meesho) + lever ATS",
@@ -4296,7 +5354,11 @@
           "postedAt": "2026-09-01T13:15:13-04:00",
           "firstSeen": "2026-12-06T19:11:01.268Z",
           "lastSeen": "2026-12-06T19:11:01.268Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "8743562002",
@@ -4308,7 +5370,11 @@
           "postedAt": "2026-11-04T16:42:04-05:00",
           "firstSeen": "2026-12-06T19:11:01.268Z",
           "lastSeen": "2026-12-06T19:11:01.268Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "8932446002",
@@ -4320,7 +5386,11 @@
           "postedAt": "2026-11-13T10:33:31-05:00",
           "firstSeen": "2026-12-06T19:11:01.268Z",
           "lastSeen": "2026-12-06T19:11:01.268Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "7679725002",
@@ -4332,7 +5402,11 @@
           "postedAt": "2026-09-01T13:15:13-04:00",
           "firstSeen": "2026-12-06T19:11:01.268Z",
           "lastSeen": "2026-12-06T19:11:01.268Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "8324608002",
@@ -4344,7 +5418,11 @@
           "postedAt": "2026-09-01T13:15:13-04:00",
           "firstSeen": "2026-12-06T19:11:01.268Z",
           "lastSeen": "2026-12-06T19:11:01.268Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "8857583002",
@@ -4356,7 +5434,11 @@
           "postedAt": "2026-11-04T16:41:47-05:00",
           "firstSeen": "2026-12-06T19:11:01.268Z",
           "lastSeen": "2026-12-06T19:11:01.268Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "8769630002",
@@ -4368,7 +5450,11 @@
           "postedAt": "2026-11-04T16:42:04-05:00",
           "firstSeen": "2026-12-06T19:11:01.268Z",
           "lastSeen": "2026-12-06T19:11:01.268Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "senior",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "8941875002",
@@ -4380,7 +5466,11 @@
           "postedAt": "2026-11-19T18:04:54-05:00",
           "firstSeen": "2026-12-06T19:11:01.268Z",
           "lastSeen": "2026-12-06T19:11:01.268Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "senior",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "8622899002",
@@ -4392,7 +5482,11 @@
           "postedAt": "2026-11-20T16:38:32-05:00",
           "firstSeen": "2026-12-06T19:11:01.268Z",
           "lastSeen": "2026-12-06T19:11:01.268Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "senior",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "8929133002",
@@ -4404,7 +5498,11 @@
           "postedAt": "2026-11-12T13:36:46-05:00",
           "firstSeen": "2026-12-06T19:11:01.268Z",
           "lastSeen": "2026-12-06T19:11:01.268Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "senior",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "8941729002",
@@ -4416,7 +5514,11 @@
           "postedAt": "2026-11-20T13:27:39-05:00",
           "firstSeen": "2026-12-06T19:11:01.268Z",
           "lastSeen": "2026-12-06T19:11:01.268Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "senior",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "8883093002",
@@ -4428,7 +5530,11 @@
           "postedAt": "2026-11-04T16:41:48-05:00",
           "firstSeen": "2026-12-06T19:11:01.268Z",
           "lastSeen": "2026-12-06T19:11:01.268Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "senior",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "8923932002",
@@ -4440,7 +5546,11 @@
           "postedAt": "2026-11-12T12:21:33-05:00",
           "firstSeen": "2026-12-06T19:11:01.268Z",
           "lastSeen": "2026-12-06T19:11:01.268Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "senior",
+          "extractedSkills": [],
+          "isRemote": true
         },
         {
           "externalId": "8814777002",
@@ -4452,7 +5562,11 @@
           "postedAt": "2026-11-04T16:41:47-05:00",
           "firstSeen": "2026-12-06T19:11:01.268Z",
           "lastSeen": "2026-12-06T19:11:01.268Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "lead",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "8192672002",
@@ -4464,7 +5578,11 @@
           "postedAt": "2026-12-03T05:34:44-05:00",
           "firstSeen": "2026-12-06T19:11:01.268Z",
           "lastSeen": "2026-12-06T19:11:01.268Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "fullstack",
+          "experienceLevel": "lead",
+          "extractedSkills": [],
+          "isRemote": false
         }
       ],
       "provenance": "Wikipedia CC BY-SA 4.0 (https://en.wikipedia.org/wiki/Druva) + greenhouse ATS",
@@ -4525,7 +5643,11 @@
           "postedAt": "2026-12-01T01:29:27-05:00",
           "firstSeen": "2026-12-06T19:09:03.606Z",
           "lastSeen": "2026-12-06T19:11:01.268Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "8169105",
@@ -4537,7 +5659,11 @@
           "postedAt": "2026-12-01T01:29:27-05:00",
           "firstSeen": "2026-12-06T19:09:03.606Z",
           "lastSeen": "2026-12-06T19:11:01.268Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "8113314",
@@ -4549,7 +5675,13 @@
           "postedAt": "2026-12-01T01:29:27-05:00",
           "firstSeen": "2026-12-06T19:09:03.606Z",
           "lastSeen": "2026-12-06T19:11:01.268Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "ai-ml",
+          "experienceLevel": "mid",
+          "extractedSkills": [
+            "AI"
+          ],
+          "isRemote": false
         },
         {
           "externalId": "7253268",
@@ -4561,7 +5693,11 @@
           "postedAt": "2026-12-01T01:29:27-05:00",
           "firstSeen": "2026-12-06T19:09:03.606Z",
           "lastSeen": "2026-12-06T19:11:01.268Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "ai-ml",
+          "experienceLevel": "senior",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "8156285",
@@ -4573,7 +5709,11 @@
           "postedAt": "2026-12-01T01:29:27-05:00",
           "firstSeen": "2026-12-06T19:09:03.606Z",
           "lastSeen": "2026-12-06T19:11:01.268Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "ai-ml",
+          "experienceLevel": "senior",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "8113312",
@@ -4585,7 +5725,11 @@
           "postedAt": "2026-12-01T01:29:27-05:00",
           "firstSeen": "2026-12-06T19:09:03.606Z",
           "lastSeen": "2026-12-06T19:11:01.268Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "ai-ml",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "8023176",
@@ -4597,7 +5741,11 @@
           "postedAt": "2026-12-01T01:29:27-05:00",
           "firstSeen": "2026-12-06T19:09:03.606Z",
           "lastSeen": "2026-12-06T19:11:01.268Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "8377592",
@@ -4609,7 +5757,11 @@
           "postedAt": "2026-12-01T01:29:27-05:00",
           "firstSeen": "2026-12-06T19:09:03.606Z",
           "lastSeen": "2026-12-06T19:11:01.268Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "7582059",
@@ -4621,7 +5773,11 @@
           "postedAt": "2026-12-01T01:29:27-05:00",
           "firstSeen": "2026-12-06T19:09:03.606Z",
           "lastSeen": "2026-12-06T19:11:01.268Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "lead",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "7747712",
@@ -4633,7 +5789,11 @@
           "postedAt": "2026-12-01T01:29:27-05:00",
           "firstSeen": "2026-12-06T19:09:03.606Z",
           "lastSeen": "2026-12-06T19:11:01.268Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "lead",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "8179385",
@@ -4645,7 +5805,11 @@
           "postedAt": "2026-12-01T01:29:27-05:00",
           "firstSeen": "2026-12-06T19:09:03.606Z",
           "lastSeen": "2026-12-06T19:11:01.268Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "lead",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "8348692",
@@ -4657,7 +5821,11 @@
           "postedAt": "2026-12-01T01:29:27-05:00",
           "firstSeen": "2026-12-06T19:09:03.606Z",
           "lastSeen": "2026-12-06T19:11:01.268Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "lead",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "8336816",
@@ -4669,7 +5837,13 @@
           "postedAt": "2026-12-01T01:29:27-05:00",
           "firstSeen": "2026-12-06T19:09:03.606Z",
           "lastSeen": "2026-12-06T19:11:01.268Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "ai-ml",
+          "experienceLevel": "senior",
+          "extractedSkills": [
+            "AI"
+          ],
+          "isRemote": false
         },
         {
           "externalId": "8027959",
@@ -4681,7 +5855,11 @@
           "postedAt": "2026-12-01T01:29:27-05:00",
           "firstSeen": "2026-12-06T19:09:03.606Z",
           "lastSeen": "2026-12-06T19:11:01.268Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "senior",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "8416702",
@@ -4693,7 +5871,11 @@
           "postedAt": "2026-12-04T03:44:19-05:00",
           "firstSeen": "2026-12-06T19:09:03.606Z",
           "lastSeen": "2026-12-06T19:11:01.268Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "senior",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "8141436",
@@ -4705,7 +5887,11 @@
           "postedAt": "2026-12-01T01:29:27-05:00",
           "firstSeen": "2026-12-06T19:09:03.606Z",
           "lastSeen": "2026-12-06T19:11:01.268Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "senior",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "8432989",
@@ -4717,7 +5903,11 @@
           "postedAt": "2026-12-01T06:03:18-05:00",
           "firstSeen": "2026-12-06T19:09:03.606Z",
           "lastSeen": "2026-12-06T19:11:01.268Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "senior",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "7979960",
@@ -4729,7 +5919,11 @@
           "postedAt": "2026-12-01T01:29:27-05:00",
           "firstSeen": "2026-12-06T19:09:03.606Z",
           "lastSeen": "2026-12-06T19:11:01.268Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "senior",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "8273823",
@@ -4741,7 +5935,11 @@
           "postedAt": "2026-12-01T01:29:27-05:00",
           "firstSeen": "2026-12-06T19:09:03.606Z",
           "lastSeen": "2026-12-06T19:11:01.268Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "senior",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "8095849",
@@ -4753,7 +5951,11 @@
           "postedAt": "2026-12-01T01:29:27-05:00",
           "firstSeen": "2026-12-06T19:09:03.606Z",
           "lastSeen": "2026-12-06T19:11:01.268Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "senior",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "8076355",
@@ -4765,7 +5967,11 @@
           "postedAt": "2026-12-01T01:29:27-05:00",
           "firstSeen": "2026-12-06T19:09:03.606Z",
           "lastSeen": "2026-12-06T19:11:01.268Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "senior",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "8258672",
@@ -4777,7 +5983,11 @@
           "postedAt": "2026-12-01T01:29:27-05:00",
           "firstSeen": "2026-12-06T19:09:03.606Z",
           "lastSeen": "2026-12-06T19:11:01.268Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "senior",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "8114927",
@@ -4789,7 +5999,11 @@
           "postedAt": "2026-12-01T01:29:27-05:00",
           "firstSeen": "2026-12-06T19:09:03.606Z",
           "lastSeen": "2026-12-06T19:11:01.268Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "ai-ml",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "6898755",
@@ -4801,7 +6015,11 @@
           "postedAt": "2026-12-01T01:29:27-05:00",
           "firstSeen": "2026-12-06T19:09:03.606Z",
           "lastSeen": "2026-12-06T19:11:01.268Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "ai-ml",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         },
         {
           "externalId": "8222901",
@@ -4813,7 +6031,11 @@
           "postedAt": "2026-12-01T01:29:27-05:00",
           "firstSeen": "2026-12-06T19:09:03.606Z",
           "lastSeen": "2026-12-06T19:11:01.268Z",
-          "status": "open"
+          "status": "open",
+          "normalizedFamily": "general",
+          "experienceLevel": "mid",
+          "extractedSkills": [],
+          "isRemote": false
         }
       ],
       "provenance": "Wikipedia CC BY-SA 4.0 (https://en.wikipedia.org/wiki/InMobi) + greenhouse ATS",
@@ -17798,5 +19020,9 @@
         }
       ]
     }
-  ]
+  ],
+  "skillWeights": {
+    "ai": 3.628,
+    "ml": 5.014
+  }
 }
