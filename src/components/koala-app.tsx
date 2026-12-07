@@ -65,11 +65,9 @@ export function KoalaApp() {
   const [startups, setStartups] = useState<StaticStartup[]>([]);
   const [dbGeneratedAt, setDbGeneratedAt] = useState<string>("");
   const [loadingDb, setLoadingDb] = useState(true);
+  const [matchTab, setMatchTab] = useState<"jobs" | "hr">("jobs");
   const [sectorFilter, setSectorFilter] = useState("");
   const [cityFilter, setCityFilter] = useState("");
-  const [stageFilter, setStageFilter] = useState("");
-  const [emailStatusFilter, setEmailStatusFilter] = useState("");
-  const [onlyHiring, setOnlyHiring] = useState(false);
   const [searchQ, setSearchQ] = useState("");
   const [selectedRole, setSelectedRole] = useState<OpenRole | null>(null);
   const [newFactKind, setNewFactKind] = useState<FactKind>("skill");
@@ -144,34 +142,15 @@ export function KoalaApp() {
         if (!item.passedFit) return false;
         if (sectorFilter && item.startup.sector !== sectorFilter) return false;
         if (cityFilter && item.startup.city !== cityFilter) return false;
-        if (stageFilter) {
-          if (stageFilter === "YC") {
-            if (!item.startup.stage.startsWith("YC")) return false;
-          } else if (item.startup.stage !== stageFilter) {
-            return false;
-          }
-        }
-        if (emailStatusFilter && item.founder.email.status !== emailStatusFilter) return false;
-        if (onlyHiring && (item.startup.openRoles || []).length === 0) return false;
         if (searchQ) {
-          const roleTitles = (item.startup.openRoles || []).map((r) => r.title).join(" ");
+          const roleTitles = (item.matchingRoles || []).map((r) => r.title).join(" ");
           const hay = `${item.startup.name} ${item.founder.name} ${item.startup.sector} ${item.startup.city} ${roleTitles}`.toLowerCase();
           if (!hay.includes(searchQ.toLowerCase())) return false;
         }
         return true;
       })
       .sort((a, b) => b.score - a.score);
-  }, [
-    startups,
-    state.profile,
-    state.facts,
-    sectorFilter,
-    cityFilter,
-    stageFilter,
-    emailStatusFilter,
-    onlyHiring,
-    searchQ,
-  ]);
+  }, [startups, state.profile, state.facts, sectorFilter, cityFilter, searchQ]);
 
   const selectedEntry = useMemo(
     () => rankedPeople.find((p) => p.founder.id === state.selectedFounderId) || null,
@@ -189,37 +168,39 @@ export function KoalaApp() {
     setState((prev) => ({ ...prev, facts: extracted, step: 2 }));
   };
 
+  const handleOpenDraftFor = (
+    entry: (typeof rankedPeople)[number],
+    explicitRole?: OpenRole | null
+  ) => {
+    const composed = composeTemplateInBrowser(
+      state.profile,
+      state.facts,
+      entry.startup,
+      entry.founder,
+      explicitRole || entry.matchedRole
+    );
+    setState((prev) => ({
+      ...prev,
+      selectedFounderId: entry.founder.id,
+      step: 5,
+      drafts: {
+        ...prev.drafts,
+        [entry.founder.id]: {
+          founderId: entry.founder.id,
+          ...composed,
+          updatedAt: new Date().toISOString(),
+        },
+      },
+      tracker: {
+        ...prev.tracker,
+        [entry.founder.id]: prev.tracker[entry.founder.id] || "Not yet",
+      },
+    }));
+  };
+
   const handleOpenDraft = (explicitRole?: OpenRole | null) => {
     if (!selectedEntry) return;
-    const existing = state.drafts[selectedEntry.founder.id];
-    if (!existing || explicitRole) {
-      const composed = composeTemplateInBrowser(
-        state.profile,
-        state.facts,
-        selectedEntry.startup,
-        selectedEntry.founder,
-        explicitRole
-      );
-      setState((prev) => ({
-        ...prev,
-        step: 5,
-        drafts: {
-          ...prev.drafts,
-          [selectedEntry.founder.id]: {
-            founderId: selectedEntry.founder.id,
-            ...composed,
-            updatedAt: new Date().toISOString(),
-          },
-        },
-        tracker: {
-          ...prev.tracker,
-          [selectedEntry.founder.id]:
-            prev.tracker[selectedEntry.founder.id] || "Not yet",
-        },
-      }));
-    } else {
-      setStep(5);
-    }
+    handleOpenDraftFor(selectedEntry, explicitRole);
   };
 
   const handleDraftChange = (subject: string, body: string) => {
@@ -491,109 +472,81 @@ export function KoalaApp() {
         </section>
       )}
 
-      {/* STEP 3: PEOPLE */}
+      {/* STEP 3: MATCHES (Reference-style 3-column card grid + Jobs & Founders / HR Contacts tabs) */}
       {state.step === 3 && (
         <section className="space-y-4">
-          <div className="nb-card p-3 space-y-2.5 text-xs">
-            <div className="flex flex-wrap gap-2">
-              <input
-                className="nb-input flex-1 min-w-[200px]"
-                placeholder="Search company, founder, open role, city..."
-                value={searchQ}
-                onChange={(e) => setSearchQ(e.target.value)}
-              />
-              <select
-                className="nb-input font-bold"
-                value={sectorFilter}
-                onChange={(e) => setSectorFilter(e.target.value)}
-              >
-                <option value="">All Sectors</option>
-                <option value="Fintech">Fintech</option>
-                <option value="AI/ML">AI/ML</option>
-                <option value="SaaS">SaaS</option>
-                <option value="DevTools">DevTools</option>
-                <option value="Consumer">Consumer</option>
-                <option value="HealthTech">HealthTech</option>
-                <option value="EdTech">EdTech</option>
-                <option value="Climate">Climate</option>
-                <option value="Logistics">Logistics</option>
-              </select>
-              <select
-                className="nb-input font-bold"
-                value={cityFilter}
-                onChange={(e) => setCityFilter(e.target.value)}
-              >
-                <option value="">All Cities</option>
-                <option value="Bengaluru">Bengaluru</option>
-                <option value="Mumbai">Mumbai</option>
-                <option value="Gurugram">Gurugram</option>
-                <option value="Noida">Noida</option>
-                <option value="Delhi NCR">Delhi NCR</option>
-                <option value="Hyderabad">Hyderabad</option>
-                <option value="Pune">Pune</option>
-                <option value="Chennai">Chennai</option>
-              </select>
-              <select
-                className="nb-input font-bold"
-                value={stageFilter}
-                onChange={(e) => setStageFilter(e.target.value)}
-              >
-                <option value="">All Stages</option>
-                <option value="YC">YC Batch</option>
-                <option value="Series A">Series A</option>
-                <option value="Series B">Series B</option>
-                <option value="Growth">Growth</option>
-              </select>
-              <select
-                className="nb-input font-bold"
-                value={emailStatusFilter}
-                onChange={(e) => setEmailStatusFilter(e.target.value)}
-              >
-                <option value="">All Email Status</option>
-                <option value="published">Published (HR Sheet)</option>
-                <option value="verified">Verified</option>
-                <option value="likely">Likely</option>
-                <option value="guessed">Guessed</option>
-                <option value="unknown">Unknown</option>
-              </select>
-            </div>
-            <div className="flex flex-wrap items-center justify-between gap-2 pt-1 border-t border-black/20">
-              <div className="flex items-center gap-3">
-                <label className="flex items-center gap-1.5 font-bold cursor-pointer">
-                  <input
-                    type="checkbox"
-                    checked={onlyHiring}
-                    onChange={(e) => setOnlyHiring(e.target.checked)}
-                  />
-                  Hiring now only (has open ATS roles)
-                </label>
-                {(sectorFilter || cityFilter || stageFilter || emailStatusFilter || onlyHiring || searchQ) && (
-                  <button
-                    onClick={() => {
-                      setSectorFilter("");
-                      setCityFilter("");
-                      setStageFilter("");
-                      setEmailStatusFilter("");
-                      setOnlyHiring(false);
-                      setSearchQ("");
-                    }}
-                    className="underline font-bold"
-                  >
-                    Clear filters
-                  </button>
-                )}
+          {/* Top Mode & Resume Bar */}
+          <div className="nb-card p-4 space-y-3">
+            <div className="flex flex-wrap items-center justify-between gap-3">
+              <div className="flex items-center gap-2 text-xs">
+                <span className="font-bold text-neutral-600">Match my resume against</span>
+                <button
+                  onClick={() => setMatchTab("jobs")}
+                  className={`nb-btn px-3 py-1.5 text-xs ${
+                    matchTab === "jobs" ? "bg-[#fde047]" : "bg-white"
+                  }`}
+                >
+                  Jobs &amp; Founders
+                </button>
+                <button
+                  onClick={() => setMatchTab("hr")}
+                  className={`nb-btn px-3 py-1.5 text-xs ${
+                    matchTab === "hr" ? "bg-[#fde047]" : "bg-white"
+                  }`}
+                >
+                  HR Contacts
+                </button>
               </div>
-              <span className="font-mono font-bold">
-                Showing {rankedPeople.length} matches
-                {dbGeneratedAt ? ` · as of ${dbGeneratedAt.slice(0, 10)}` : ""}
+              <button
+                onClick={() => setStep(1)}
+                className="nb-btn bg-white px-3 py-1.5 text-xs"
+              >
+                Use a different resume
+              </button>
+            </div>
+
+            <div className="flex flex-wrap items-center justify-between gap-2 pt-2 border-t border-black/15 text-xs">
+              <div className="flex flex-wrap gap-2">
+                <input
+                  className="nb-input py-1 text-xs min-w-[190px]"
+                  placeholder="Search role, company, city..."
+                  value={searchQ}
+                  onChange={(e) => setSearchQ(e.target.value)}
+                />
+                <select
+                  className="nb-input py-1 text-xs font-bold"
+                  value={cityFilter}
+                  onChange={(e) => setCityFilter(e.target.value)}
+                >
+                  <option value="">Any location</option>
+                  <option value="Bengaluru">Bengaluru</option>
+                  <option value="Mumbai">Mumbai</option>
+                  <option value="Gurugram">Gurugram</option>
+                  <option value="Noida">Noida</option>
+                  <option value="Pune">Pune</option>
+                </select>
+                <select
+                  className="nb-input py-1 text-xs font-bold"
+                  value={sectorFilter}
+                  onChange={(e) => setSectorFilter(e.target.value)}
+                >
+                  <option value="">Any sector</option>
+                  <option value="AI/ML">AI/ML</option>
+                  <option value="Fintech">Fintech</option>
+                  <option value="SaaS">SaaS</option>
+                  <option value="Consumer">Consumer</option>
+                  <option value="EdTech">EdTech</option>
+                  <option value="HealthTech">HealthTech</option>
+                </select>
+              </div>
+              <span className="font-mono font-bold text-neutral-700">
+                {rankedPeople.length} matching companies · as of {dbGeneratedAt ? dbGeneratedAt.slice(0, 10) : "today"}
               </span>
             </div>
           </div>
 
           {loadingDb ? (
-            <div className="nb-card p-6 text-sm font-bold">
-              Loading static dataset...
-            </div>
+            <div className="nb-card p-6 text-sm font-bold">Loading matches...</div>
           ) : rankedPeople.length === 0 ? (
             <div className="nb-card p-8 text-center space-y-3">
               <div className="text-lg font-black">No matching openings right now</div>
@@ -607,108 +560,191 @@ export function KoalaApp() {
                 ← Edit skills or target role
               </button>
             </div>
-          ) : (
-            <div className="space-y-3">
-              {rankedPeople.slice(0, 40).map((item, idx) => (
-                <div
-                  key={item.founder.id}
-                  onClick={() => {
-                    setSelectedRole(null);
-                    setState((p) => ({
-                      ...p,
-                      selectedFounderId: item.founder.id,
-                      step: 4,
-                    }));
-                  }}
-                  className="nb-card cursor-pointer p-4 hover:bg-[#fef9c3]"
-                >
-                  <div className="flex items-start justify-between gap-3">
-                    <div>
-                      <div className="flex flex-wrap items-center gap-2">
-                        <span className="bg-black px-1.5 py-0.5 text-xs font-black text-white">
-                          #{idx + 1}
+          ) : matchTab === "jobs" ? (
+            /* 3-column Job + Founder Match Cards */
+            <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
+              {rankedPeople.map((item) => {
+                const role = item.matchedRole!;
+                const contactLabel = item.founder.roleType === "founder" ? "Founder" : "HR";
+                const displayEmail =
+                  state.localHrUnmask?.[item.startup.domain]?.email ||
+                  item.founder.email.address;
+                return (
+                  <div
+                    key={item.founder.id}
+                    className="nb-card flex flex-col justify-between p-4 bg-white"
+                  >
+                    <div className="space-y-2.5">
+                      <div className="flex items-start justify-between gap-2">
+                        <span className="text-xs font-bold text-neutral-600">
+                          {item.startup.name}
                         </span>
-                        <h3 className="text-lg font-black">{item.startup.name}</h3>
-                        <span className="text-sm font-semibold text-neutral-600">
-                          {item.founder.name} · {item.founder.role}
+                        <span className="nb-badge bg-[#4ade80] shrink-0">
+                          {item.score}% match
                         </span>
                       </div>
-                      <p className="mt-1 text-xs text-neutral-700">
-                        {item.startup.description}
-                      </p>
+
+                      <h3 className="text-base font-black leading-snug">
+                        {role.title}
+                      </h3>
+
+                      <div className="text-xs text-neutral-600">
+                        {role.location || item.startup.city} · {item.startup.sector} · {role.source}
+                      </div>
+
+                      <div className="flex flex-wrap gap-1.5">
+                        <span className="nb-badge bg-[#4ade80]">Your skills fit</span>
+                        {item.reasons.slice(0, 2).map((r, i) => (
+                          <span key={i} className="nb-badge bg-[#fde047]">
+                            {r.label}
+                          </span>
+                        ))}
+                      </div>
+
+                      <div className="border-t border-black/15 pt-2 text-[11px] font-mono text-neutral-700 truncate">
+                        <strong>{contactLabel}:</strong> {item.founder.name} · {displayEmail}
+                      </div>
                     </div>
-                    <div className="text-right shrink-0">
-                      <div className="text-xl font-black">{item.score}%</div>
-                      <span
-                        className={`nb-badge ${STATUS_BADGE[item.founder.email.status]}`}
+
+                    <div className="mt-4 flex items-center justify-between gap-2 pt-2 border-t border-black/15">
+                      <div className="flex gap-1.5">
+                        <button
+                          onClick={() => handleOpenDraftFor(item, role)}
+                          className="nb-btn bg-[#fde047] px-2.5 py-1 text-xs"
+                        >
+                          Draft Email
+                        </button>
+                        <a
+                          href={role.url}
+                          target="_blank"
+                          rel="noreferrer"
+                          className="nb-btn bg-white px-2.5 py-1 text-xs"
+                        >
+                          Apply ↗
+                        </a>
+                      </div>
+                      <button
+                        onClick={() => {
+                          setSelectedRole(role);
+                          setState((p) => ({
+                            ...p,
+                            selectedFounderId: item.founder.id,
+                            step: 4,
+                          }));
+                        }}
+                        className="text-xs font-bold underline"
                       >
-                        {item.founder.email.status}
-                      </span>
+                        Details →
+                      </button>
                     </div>
                   </div>
-                  <div className="mt-2 flex flex-wrap gap-1.5">
-                    {item.reasons.map((r, i) => (
-                      <span
-                        key={i}
-                        className="border border-black bg-[#fde047] px-2 py-0.5 text-xs font-bold"
-                      >
-                        {r.label}
-                      </span>
-                    ))}
-                    <span className="border border-black bg-neutral-100 px-2 py-0.5 text-xs">
-                      {item.startup.sector} · {item.startup.stage} · {item.startup.city}
-                    </span>
-                  </div>
-                </div>
-              ))}
+                );
+              })}
+            </div>
+          ) : (
+            /* 3-column HR Contacts Match Cards */
+            <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
+              {rankedPeople
+                .filter((item) => item.founder.roleType === "hr")
+                .map((item) => {
+                  const displayEmail =
+                    state.localHrUnmask?.[item.startup.domain]?.email ||
+                    item.founder.email.address;
+                  return (
+                    <div
+                      key={item.founder.id}
+                      className="nb-card flex flex-col justify-between p-4 bg-white"
+                    >
+                      <div className="space-y-2">
+                        <div className="flex items-start justify-between gap-2">
+                          <span className="text-xs font-bold text-neutral-600">
+                            {item.startup.name} · {item.startup.city}
+                          </span>
+                          <span className="nb-badge bg-[#4ade80] shrink-0">
+                            {item.score}% match
+                          </span>
+                        </div>
+
+                        <h3 className="text-base font-black leading-snug">
+                          {item.founder.name}
+                        </h3>
+                        <p className="text-xs text-neutral-700 line-clamp-2">
+                          {item.founder.role}
+                        </p>
+
+                        <div className="font-mono text-xs font-bold bg-neutral-100 border border-black px-2 py-1 truncate">
+                          {displayEmail}
+                        </div>
+
+                        <div className="text-xs text-neutral-600">
+                          {item.matchingRoles.length} matching role{item.matchingRoles.length === 1 ? "" : "s"} · Top: <strong>{item.matchedRole?.title}</strong>
+                        </div>
+                      </div>
+
+                      <div className="mt-4 flex items-center justify-between gap-2 pt-2 border-t border-black/15">
+                        <button
+                          onClick={() => handleOpenDraftFor(item, item.matchedRole)}
+                          className="nb-btn bg-[#fde047] px-3 py-1 text-xs"
+                        >
+                          Draft Email
+                        </button>
+                        <button
+                          onClick={() => {
+                            setSelectedRole(item.matchedRole);
+                            setState((p) => ({
+                              ...p,
+                              selectedFounderId: item.founder.id,
+                              step: 4,
+                            }));
+                          }}
+                          className="text-xs font-bold underline"
+                        >
+                          All Roles →
+                        </button>
+                      </div>
+                    </div>
+                  );
+                })}
             </div>
           )}
         </section>
       )}
 
-      {/* STEP 4: PROFILE */}
+      {/* STEP 4: CONTACT AND ROLE (Clean, zero-clutter details view) */}
       {state.step === 4 && selectedEntry && (
-        <section className="nb-card p-6 space-y-4">
-          <div className="flex items-start justify-between">
+        <section className="nb-card p-6 space-y-5">
+          <div className="flex flex-wrap items-start justify-between gap-3">
             <div>
-              <h1 className="text-2xl font-black">{selectedEntry.founder.name}</h1>
-              <p className="text-sm font-bold text-neutral-700">
-                {selectedEntry.founder.role} @ {selectedEntry.startup.name}
+              <div className="text-xs font-bold uppercase text-neutral-600">
+                {selectedEntry.startup.name} · {selectedEntry.startup.sector} · {selectedEntry.startup.city}
+              </div>
+              <h1 className="text-2xl font-black mt-0.5">{selectedEntry.founder.name}</h1>
+              <p className="text-sm font-semibold text-neutral-700">
+                {selectedEntry.founder.role}
               </p>
             </div>
-            <span
-              className={`nb-badge ${STATUS_BADGE[selectedEntry.founder.email.status]}`}
-            >
-              {selectedEntry.founder.email.status}
+            <span className="nb-badge bg-[#4ade80]">
+              {selectedEntry.score}% match
             </span>
           </div>
-          <p className="text-sm">{selectedEntry.founder.bio}</p>
-          <div className="border-t-2 border-black pt-3 text-xs space-y-1">
+
+          {/* Clean Contact Email Box (no technical DNS/SMTP clutter) */}
+          <div className="flex flex-wrap items-center justify-between gap-3 border-2 border-black bg-neutral-50 p-3 text-xs">
             <div>
-              <strong>Company:</strong> {selectedEntry.startup.description}
-            </div>
-            <div>
-              <strong>Sector / City:</strong> {selectedEntry.startup.sector} ·{" "}
-              {selectedEntry.startup.city}
-            </div>
-            <div>
-              <strong>HR Contact Email (plain text, Draft only — nothing is sent to HR):</strong>{" "}
-              <span className="font-mono font-bold">
+              <div className="text-[11px] font-bold uppercase text-neutral-600">
+                Contact Email (Draft only — nothing is sent)
+              </div>
+              <div className="font-mono text-sm font-black mt-0.5">
                 {state.localHrUnmask?.[selectedEntry.startup.domain]?.email ||
                   selectedEntry.founder.email.address}
-              </span>{" "}
-              <span className="text-neutral-600">
-                ({selectedEntry.founder.email.confidence}% · {selectedEntry.founder.email.method})
-              </span>
+              </div>
             </div>
-            <div className="pt-1">
-              <label className="text-[11px] font-bold block mb-1">
-                Unmask full HR emails locally (import your HR sheet CSV — stays on this device only):
-              </label>
+            <label className="nb-btn bg-white px-2.5 py-1.5 text-[11px] cursor-pointer">
+              Import HR CSV to unmask locally
               <input
                 type="file"
                 accept=".csv"
-                className="nb-input text-[11px] py-1"
+                className="hidden"
                 onChange={async (e) => {
                   const f = e.target.files?.[0];
                   if (!f) return;
@@ -735,139 +771,64 @@ export function KoalaApp() {
                   setState((p) => ({ ...p, localHrUnmask: map }));
                 }}
               />
-            </div>
-            {selectedEntry.founder.email.trace && (
-              <div className="mt-2 border-2 border-black bg-neutral-50 p-3 space-y-2">
-                <div className="font-black uppercase text-[11px]">
-                  How Koala discovered &amp; verified this email (₹0 offline pipeline)
-                </div>
-                <div className="flex flex-wrap gap-1.5 text-[11px] font-mono">
-                  <span className="border border-black bg-white px-1.5 py-0.5">
-                    MX: {selectedEntry.founder.email.trace.mailProvider}
-                  </span>
-                  <span className={`border border-black px-1.5 py-0.5 ${selectedEntry.founder.email.trace.hasSpf ? "bg-[#4ade80]" : "bg-neutral-200"}`}>
-                    SPF: {selectedEntry.founder.email.trace.hasSpf ? "PASS" : "NONE"}
-                  </span>
-                  <span className={`border border-black px-1.5 py-0.5 ${selectedEntry.founder.email.trace.hasDmarc ? "bg-[#4ade80]" : "bg-neutral-200"}`}>
-                    DMARC: {selectedEntry.founder.email.trace.hasDmarc ? "PASS" : "NONE"}
-                  </span>
-                  <span className={`border border-black px-1.5 py-0.5 ${selectedEntry.founder.email.trace.gravatarMatch ? "bg-[#4ade80] font-bold" : "bg-white"}`}>
-                    Gravatar HTTPS: {selectedEntry.founder.email.trace.gravatarMatch ? "VERIFIED (HTTP 200)" : "No avatar"}
-                  </span>
-                  <span className="border border-black bg-neutral-200 px-1.5 py-0.5">
-                    SMTP Port 25: {selectedEntry.founder.email.trace.smtpProbe}
-                  </span>
-                </div>
-                <div className="space-y-1">
-                  {selectedEntry.founder.email.trace.candidates.map((c) => (
-                    <div key={c.address} className="flex items-center justify-between text-[11px] font-mono border-t border-black/15 pt-1">
-                      <span>
-                        <strong>{c.address}</strong>{" "}
-                        <span className="text-neutral-500">({c.pattern})</span>
-                      </span>
-                      <span className={`nb-badge ${STATUS_BADGE[c.status] || "bg-neutral-200"}`}>
-                        {c.status} {c.confidence}%
-                      </span>
-                    </div>
-                  ))}
-                </div>
-              </div>
-            )}
-            <div className="text-neutral-500">
-              <strong>Source:</strong> {selectedEntry.startup.provenance}
-            </div>
-            {dbGeneratedAt && (
-              <div className="text-neutral-500">
-                <strong>Data as of:</strong> {dbGeneratedAt.slice(0, 10)}
-              </div>
-            )}
+            </label>
           </div>
 
-          {(selectedEntry.startup.openRoles || []).length > 0 && (
-            <div className="border-t-2 border-black pt-3 space-y-3">
-              <div className="flex items-center justify-between">
-                <h2 className="text-xs font-black uppercase">
-                  Open roles now ({selectedEntry.startup.openRoles!.length}) — click a role for details
-                </h2>
-                <span className="text-[11px] font-mono text-neutral-600">
-                  ATS: {selectedEntry.startup.atsBoard?.provider} · as of{" "}
-                  {dbGeneratedAt ? dbGeneratedAt.slice(0, 10) : "latest run"}
-                </span>
-              </div>
-              <div className="max-h-52 overflow-y-auto space-y-1.5">
-                {selectedEntry.startup.openRoles!.slice(0, 15).map((role) => {
-                  const isSel =
-                    selectedRole?.externalId === role.externalId &&
-                    selectedRole?.source === role.source;
-                  return (
-                    <div
-                      key={`${role.source}:${role.externalId}`}
-                      onClick={() => setSelectedRole(role)}
-                      className={`flex cursor-pointer items-center justify-between border-2 border-black px-2.5 py-2 text-xs ${
-                        isSel ? "bg-[#fde047]" : "bg-neutral-50 hover:bg-[#fef9c3]"
-                      }`}
-                    >
-                      <div>
-                        <span className="font-black">{role.title}</span>
-                        <span className="ml-2 text-neutral-700">
-                          {role.team} · {role.location}
-                        </span>
-                      </div>
-                      <span className="text-[10px] font-mono text-neutral-600">
-                        seen {role.lastSeen.slice(0, 10)}
-                      </span>
-                    </div>
-                  );
-                })}
-              </div>
-
-              {selectedRole && (
-                <div className="nb-card bg-[#fef9c3] p-4 space-y-3 text-xs">
-                  <div className="flex items-start justify-between gap-2">
-                    <div>
-                      <div className="text-base font-black">{selectedRole.title}</div>
-                      <div className="font-semibold text-neutral-700">
-                        {selectedEntry.startup.name} · {selectedRole.team} · {selectedRole.location}
-                      </div>
-                    </div>
-                    <span className="nb-badge bg-white">{selectedRole.source}</span>
-                  </div>
-                  <div className="font-mono text-[11px] text-neutral-700 space-y-0.5">
-                    <div>
-                      Posted: {selectedRole.postedAt ? selectedRole.postedAt.slice(0, 10) : "N/A"} · Last verified: {selectedRole.lastSeen.slice(0, 10)}
-                    </div>
-                    <div>
-                      Contact ({selectedEntry.founder.role}):{" "}
-                      <strong>{selectedEntry.founder.name}</strong> &lt;{selectedEntry.founder.email.address}&gt; ({selectedEntry.founder.email.status})
-                    </div>
-                  </div>
-                  <div className="flex flex-wrap gap-2">
-                    <a
-                      href={selectedRole.url}
-                      target="_blank"
-                      rel="noreferrer"
-                      className="nb-btn bg-white px-3 py-1.5 text-xs"
-                    >
-                      View Original Listing ↗
-                    </a>
-                    <button
-                      onClick={() => handleOpenDraft(selectedRole)}
-                      className="nb-btn bg-[#4ade80] px-3 py-1.5 text-xs"
-                    >
-                      Draft Personalised Email for this Role →
-                    </button>
-                  </div>
-                </div>
-              )}
+          {/* Matching Open Roles */}
+          <div className="space-y-2.5">
+            <div className="flex items-center justify-between">
+              <h2 className="text-xs font-black uppercase">
+                Matching Open Roles ({selectedEntry.matchingRoles.length})
+              </h2>
+              <span className="text-[11px] font-mono text-neutral-500">
+                Data as of {dbGeneratedAt ? dbGeneratedAt.slice(0, 10) : "latest run"}
+              </span>
             </div>
-          )}
 
-          <button
-            onClick={() => handleOpenDraft(selectedRole)}
-            className="nb-btn w-full bg-[#4ade80] py-2.5 text-sm"
-          >
-            Draft Personalised Email →
-          </button>
+            <div className="space-y-2">
+              {selectedEntry.matchingRoles.map((role) => {
+                const isSel =
+                  selectedRole?.externalId === role.externalId &&
+                  selectedRole?.source === role.source;
+                return (
+                  <div
+                    key={`${role.source}:${role.externalId}`}
+                    onClick={() => setSelectedRole(role)}
+                    className={`flex flex-wrap cursor-pointer items-center justify-between gap-2 border-2 border-black px-3 py-2.5 text-xs ${
+                      isSel ? "bg-[#fde047]" : "bg-white hover:bg-[#fef9c3]"
+                    }`}
+                  >
+                    <div>
+                      <div className="font-black text-sm">{role.title}</div>
+                      <div className="text-neutral-600">
+                        {role.team} · {role.location}
+                      </div>
+                    </div>
+                    <div className="flex items-center gap-2">
+                      <a
+                        href={role.url}
+                        target="_blank"
+                        rel="noreferrer"
+                        onClick={(e) => e.stopPropagation()}
+                        className="nb-btn bg-white px-2.5 py-1 text-xs"
+                      >
+                        Apply ↗
+                      </a>
+                      <button
+                        onClick={(e) => {
+                          e.stopPropagation();
+                          handleOpenDraft(role);
+                        }}
+                        className="nb-btn bg-[#4ade80] px-2.5 py-1 text-xs"
+                      >
+                        Draft Email →
+                      </button>
+                    </div>
+                  </div>
+                );
+              })}
+            </div>
+          </div>
         </section>
       )}
 

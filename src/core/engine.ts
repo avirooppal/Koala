@@ -46,30 +46,52 @@ const BANNED_OPENERS = [
   "to whom it may concern",
 ];
 
+const GENERIC_ROLE_STOPWORDS = new Set([
+  "engineer", "engineering", "manager", "management", "lead", "leader",
+  "senior", "junior", "staff", "principal", "associate", "director", "head",
+  "intern", "internship", "team", "developer", "development", "specialist",
+  "analyst", "consultant", "officer", "executive", "partner", "member",
+  "who", "and", "the", "for", "with", "that", "from", "into", "end",
+]);
+
 const SKILL_SYNONYMS: Record<string, string[]> = {
-  javascript: ["js", "javascript", "ecmascript", "frontend", "react", "node"],
+  javascript: ["js", "javascript", "frontend", "react", "node"],
   typescript: ["ts", "typescript", "javascript", "frontend", "fullstack"],
-  python: ["py", "python", "django", "fastapi", "backend", "ml", "ai", "data"],
+  python: ["python", "django", "fastapi", "backend", "ml", "ai", "data"],
   "machine learning": ["ml", "ai", "machine learning", "data science", "llm", "rag", "pytorch"],
-  "ai/ml": ["ai", "ml", "machine learning", "llm", "rag", "data", "nlp"],
+  "ai/ml": ["ai", "ml", "machine learning", "llm", "rag", "nlp", "genai"],
+  ai: ["ai", "ml", "llm", "rag", "genai", "machine learning", "nlp"],
+  rag: ["rag", "llm", "ai", "genai", "nlp"],
+  llm: ["llm", "ai", "genai", "rag", "ml"],
   kubernetes: ["k8s", "kubernetes", "devops", "sre", "infra", "cloud"],
   "node.js": ["node", "nodejs", "node.js", "backend", "javascript"],
-  react: ["react", "reactjs", "frontend", "ui", "web"],
+  react: ["react", "reactjs", "frontend", "web"],
   "next.js": ["nextjs", "next.js", "react", "frontend"],
-  backend: ["backend", "server", "api", "sde", "software engineer", "platform", "systems", "engineer"],
-  frontend: ["frontend", "ui", "web", "react", "sde", "software engineer", "engineer"],
-  "software engineer": ["software", "engineer", "sde", "developer", "backend", "frontend", "fullstack", "engineering"],
+  backend: ["backend", "server", "api", "sde", "platform", "systems", "distributed"],
+  frontend: ["frontend", "ui", "web", "react", "css"],
+  fullstack: ["fullstack", "full stack", "full-stack", "web", "sde"],
+  "software engineer": ["software", "sde", "backend", "frontend", "fullstack"],
   "product manager": ["product", "pm", "growth", "strategy"],
-  "data scientist": ["data", "analytics", "ml", "scientist", "analyst"],
+  "data scientist": ["data", "analytics", "ml", "scientist"],
   fintech: ["fintech", "payments", "credit", "banking", "finance"],
+  go: ["golang", "go ", "backend", "systems"],
 };
 
 function expandTerm(term: string): string[] {
   const lower = term.toLowerCase().trim();
   if (!lower) return [];
   const syns = SKILL_SYNONYMS[lower] || [];
-  const words = lower.split(/[\s/,&-]+/).filter((w) => w.length > 2);
-  return Array.from(new Set([lower, ...syns, ...words]));
+  const words = lower
+    .split(/[\s/,&-]+/)
+    .filter((w) => w.length >= 2 && !GENERIC_ROLE_STOPWORDS.has(w));
+  return Array.from(
+    new Set([...syns, ...words].filter((w) => !GENERIC_ROLE_STOPWORDS.has(w)))
+  );
+}
+
+function hasWholeWord(haystack: string, needle: string): boolean {
+  const escaped = needle.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+  return new RegExp(`(^|[^a-z0-9])${escaped}([^a-z0-9]|$)`, "i").test(haystack);
 }
 
 /**
@@ -231,10 +253,13 @@ export function scoreMatchInBrowser(
   const openRoles = (startup.openRoles || []).filter((r) => r.status === "open");
   const reasons: Array<{ label: string; kind: string; weight: number }> = [];
 
-  // Score every open role strictly against CV facts + target role (with synonyms)
+  // Score every open role strictly against CV skills + target role (no generic stop-word false positives!)
   const matchingRoles: Array<{ role: OpenRole; score: number; roleReasons: Array<{ label: string; kind: string; weight: number }> }> = [];
 
-  const skillFacts = userFacts.filter((f) => f.kind === "skill" || f.kind === "company" || f.kind === "project");
+  // Only short skill/interest facts (<= 30 chars) so we never dump full sentences into chips
+  const skillFacts = userFacts.filter(
+    (f) => (f.kind === "skill" || f.kind === "interest") && f.value.length <= 32
+  );
   const locationFacts = userFacts.filter((f) => f.kind === "location");
   const targetTerms = expandTerm(profile.targetRole || "");
 
@@ -242,33 +267,32 @@ export function scoreMatchInBrowser(
     const hay = `${role.title} ${role.team} ${role.location} ${role.snippet || ""}`.toLowerCase();
     let rScore = 0;
     const rReasons: Array<{ label: string; kind: string; weight: number }> = [];
+    const usedLabels = new Set<string>();
 
-    // 1. Target role overlap (+25)
-    if (profile.targetRole) {
-      const hit = targetTerms.find((t) => hay.includes(t));
+    // 1. Target role domain overlap (+35)
+    if (profile.targetRole && targetTerms.length > 0) {
+      const hit = targetTerms.find((t) => hasWholeWord(hay, t));
       if (hit) {
-        rScore += 25;
-        rReasons.push({
-          label: `Role "${role.title}" ↔ Target "${profile.targetRole}"`,
-          kind: "open_role",
-          weight: 25,
-        });
+        rScore += 35;
+        const label = `Fits: ${profile.targetRole}`;
+        usedLabels.add(label);
+        rReasons.push({ label, kind: "open_role", weight: 35 });
       }
     }
 
-    // 2. CV skill / synonym overlap (+15 each, up to +45)
+    // 2. CV skill / synonym overlap (+20 each, up to +45)
     let skillPts = 0;
     for (const sf of skillFacts) {
       if (skillPts >= 45) break;
       const expanded = expandTerm(sf.value);
-      const hit = expanded.find((t) => t.length >= 2 && hay.includes(t));
+      const hit = expanded.find((t) => hasWholeWord(hay, t));
       if (hit) {
-        skillPts += 15;
-        rReasons.push({
-          label: `CV "${sf.value}" ↔ Posting "${role.title}"`,
-          kind: "skill",
-          weight: 15,
-        });
+        skillPts += 20;
+        const label = sf.value;
+        if (!usedLabels.has(label)) {
+          usedLabels.add(label);
+          rReasons.push({ label, kind: "skill", weight: 20 });
+        }
       }
     }
     rScore += skillPts;
@@ -278,19 +302,15 @@ export function scoreMatchInBrowser(
       for (const lf of locationFacts) {
         if (hay.includes(lf.value.toLowerCase()) || startup.city.toLowerCase().includes(lf.value.toLowerCase())) {
           rScore += 10;
-          rReasons.push({
-            label: `Location "${lf.value}" ↔ ${role.location || startup.city}`,
-            kind: "location",
-            weight: 10,
-          });
+          rReasons.push({ label: lf.value, kind: "location", weight: 10 });
           break;
         }
       }
     }
 
-    // Fit threshold: >= 20 (requires at least one real CV-to-posting overlap)
+    // Fit threshold: >= 20 (requires at least one real domain/skill overlap)
     if (rScore >= 20) {
-      matchingRoles.push({ role, score: Math.min(100, rScore), roleReasons: rReasons });
+      matchingRoles.push({ role, score: Math.min(98, rScore + 15), roleReasons: rReasons });
     }
   }
 
