@@ -1,0 +1,25 @@
+[koala:hr-sheet] Parsed 2050 valid HR contact rows from Google Sheet.
+[koala:hr-sheet] Deduplicated into 330 unique company domains.
+[koala:hr-sheet] Enriched 2 existing startups with direct HR emails from sheet.
+[koala:hr-sheet] Probing public ATS boards (Greenhouse/Lever/Ashby) for 220 HR-sheet companies...
+  [ATS + HR MATCH] Light (lightfinance.com) -> ashby:light (7 roles) | HR: Hitesh Dhoriya <hitesh.dhoriya@lightfinance.com>
+  [ATS + HR MATCH] Pocket FM (pocketfm.com) -> lever:pocketfm (14 roles) | HR: Ritika Vats <ritika.vats@pocketfm.com>
+  [ATS + HR MATCH] Zeno Health (zeno.health) -> ashby:zeno (2 roles) | HR: Santosh Pandit <santosh.pandit@zeno.health>
+  [ATS + HR MATCH] Leap (leapscholar.com) -> ashby:leap (20 roles) | HR: Shivam Bhardwaj <shivam.bhardwaj@leapscholar.com>
+  [ATS + HR MATCH] Clear (cleartax.in) -> greenhouse:clear (25 roles) | HR: Bhumika Dahibhate <bhumika.dahibhate@clear.in>
+  [ATS + HR MATCH] Scaler (scaler.com) -> ashby:scaler (2 roles) | HR: Nischal Shetty <nischal.shetty@scaler.com>
+  [ATS + HR MATCH] FPL Technologies (fplabs.tech) -> ashby:fpl (4 roles) | HR: Subhendu Mahunta <subhendu@fplabs.tech>
+  [ATS + HR MATCH] Glance (glance.com) -> greenhouse:glance (21 roles) | HR: Marita Dsantos <marita.dsantos@glance.com>
+  [ATS + HR MATCH] Pilgrim (discoverpilgrim.com) -> ashby:pilgrim (15 roles) | HR: Niyati Kale <niyati.kale@discoverpilgrim.com>
+  [ATS + HR MATCH] Bloom (staybloom.com) -> lever:bloom (12 roles) | HR: Rohit Chalwadi <rohit.chalwadi@staybloom.com>
+  [ATS + HR MATCH] Zolo (zolostays.com) -> greenhouse:zolo (1 roles) | HR: Yash Khandelwal <yash.k@zolostays.com>
+  [ATS + HR MATCH] STAGE (stage.in) -> greenhouse:stage (25 roles) | HR: Akriti Kaushik <akriti@stage.in>
+  [ATS + HR MATCH] FPL Technologies (onescore.app) -> ashby:fpl (4 roles) | HR: Megha Hp <megha.hp@onescore.app>
+
+[koala:hr-sheet] Summary:
+  HR Sheet rows: 2050 across 330 domains
+  Existing startups enriched with HR emails: 2
+  New HR-sheet companies with live ATS open roles: 13 (+152 roles)
+  Total active startups in koala-db.json: 57
+  Total published HR emails: 42
+  Total resolved ATS boards: 25 | Total open roles: 356

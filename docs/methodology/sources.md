@@ -8,3 +8,4 @@
 | Lever Public Postings API | `https://api.lever.co/v0/postings/{slug}?mode=json` | Public read-only JSON endpoint | 2026-12-07 | Yes | Keyless public job listings; `robots.txt` respected. |
 | Ashby Public Job Board API | `https://api.ashbyhq.com/posting-api/job-board/{slug}` | Public read-only JSON endpoint | 2026-12-07 | Yes | Keyless public job listings; `robots.txt` respected. |
 | LinkedIn | `https://www.linkedin.com` | Prohibits automated scraping | 2026-12-07 | **No** | Never scraped or fetched. |
+| User-Provided HR Contact Sheet | `https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240` | User-supplied public Google Sheet CSV | 2026-12-07 | Yes | Joined with live public Greenhouse/Lever/Ashby ATS boards; 42 direct HR emails matched to active hiring startups. |

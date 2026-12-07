@@ -10,3 +10,4 @@ coverage/
 playwright-report/
 test-results/
 database/
+pipeline/hr-sheet.csv

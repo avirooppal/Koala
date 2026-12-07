@@ -1,20 +1,15 @@
 {
-  "version": "3.0.0",
-  "generatedAt": "2026-12-06T19:54:45.059Z",
+  "version": "4.0.0",
+  "generatedAt": "2026-12-07T05:16:42.065Z",
   "stats": {
-    "catalogIndianYcStartups": 163,
-    "startups": 44,
-    "founders": 83,
-    "boardsResolved": 12,
-    "openRoles": 204,
-    "addedFromYcWithAts": 7,
-    "enrichedExistingWithAts": 0,
-    "foundersChecked": 83,
-    "gravatarVerified": 4,
-    "domainsWithSpf": 42,
-    "domainsWithDmarc": 44,
-    "securityTxtHits": 4,
-    "smtpPort25Open": false
+    "hrSheetRows": 2050,
+    "hrSheetDomains": 330,
+    "startups": 57,
+    "contacts": 125,
+    "publishedHrEmails": 42,
+    "boardsResolved": 25,
+    "openRoles": 356,
+    "hrSheetAtsHits": 13
   },
   "startups": [
     {
@@ -4419,6 +4414,56 @@
       "supportingSnippet": "Physics Wallah Limited (PW) is an Indian educational technology company headquartered in Noida. It was started by Alakh Pandey as a YouTube channel in 2016 and was aimed at teaching physics for the JEE, NEET, and CBSE bo",
       "founders": [
         {
+          "id": "hr-harsh-mishra-pw-live",
+          "name": "Harsh Mishra",
+          "role": "Associate Manager - HRBP",
+          "roleType": "hr",
+          "bio": "Culture Connoisseur: HRBP Crafting Vibrant Workplaces!",
+          "provenance": "HR Contact Sheet (https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240)",
+          "sourceUrl": "https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240",
+          "retrievedAt": "2026-12-07T05:16:42.065Z",
+          "supportingSnippet": "Harsh Mishra — Associate Manager - HRBP (harsh.mishra@pw.live)",
+          "facts": [
+            {
+              "id": "ff-hr-harsh-mishra-pw-live-sector",
+              "kind": "interest",
+              "value": "EdTech",
+              "source": "https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240"
+            }
+          ],
+          "email": {
+            "address": "harsh.mishra@pw.live",
+            "status": "published",
+            "confidence": 95,
+            "method": "hr_contact_sheet"
+          }
+        },
+        {
+          "id": "hr-vikrant-dhoundiyal-pw-live",
+          "name": "Vikrant Dhoundiyal",
+          "role": "Associate Manager Human Resources",
+          "roleType": "hr",
+          "bio": "'I don’t know who you are, but I will find you and recruit you ''",
+          "provenance": "HR Contact Sheet (https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240)",
+          "sourceUrl": "https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240",
+          "retrievedAt": "2026-12-07T05:16:42.065Z",
+          "supportingSnippet": "Vikrant Dhoundiyal — Associate Manager Human Resources (vikrant.dhoundiyal@pw.live)",
+          "facts": [
+            {
+              "id": "ff-hr-vikrant-dhoundiyal-pw-live-sector",
+              "kind": "interest",
+              "value": "EdTech",
+              "source": "https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240"
+            }
+          ],
+          "email": {
+            "address": "vikrant.dhoundiyal@pw.live",
+            "status": "published",
+            "confidence": 95,
+            "method": "hr_contact_sheet"
+          }
+        },
+        {
           "id": "f-q117793044-pw-live",
           "name": "Alakh Pandey",
           "role": "Founder",
@@ -6259,6 +6304,31 @@
       "retrievedAt": "2026-12-06T19:11:01.268Z",
       "supportingSnippet": "Pixxel (pik·sl) is a Indian private space technology company building a constellation of hyperspectral imaging satellites into a sun-synchronous orbit.",
       "founders": [
+        {
+          "id": "hr-eyafuso-pixxel-space",
+          "name": "Eiji Yafuso",
+          "role": "Chief Science Officer/Chief Operations Officer",
+          "roleType": "hr",
+          "bio": "Chief Operations & Science Officer at Pixxel Space Technologies",
+          "provenance": "HR Contact Sheet (https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240)",
+          "sourceUrl": "https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240",
+          "retrievedAt": "2026-12-07T05:16:42.065Z",
+          "supportingSnippet": "Eiji Yafuso — Chief Science Officer/Chief Operations Officer (eyafuso@pixxel.space)",
+          "facts": [
+            {
+              "id": "ff-hr-eyafuso-pixxel-space-sector",
+              "kind": "interest",
+              "value": "AI/ML",
+              "source": "https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240"
+            }
+          ],
+          "email": {
+            "address": "eyafuso@pixxel.space",
+            "status": "published",
+            "confidence": 95,
+            "method": "hr_contact_sheet"
+          }
+        },
         {
           "id": "f-awais-ahmed-pixxel-space",
           "name": "Awais Ahmed",
@@ -10290,6 +10360,3130 @@
                 }
               ]
             }
+          }
+        }
+      ]
+    },
+    {
+      "id": "st-lightfinance-com",
+      "name": "Light",
+      "domain": "lightfinance.com",
+      "website": "http://www.lightfinance.com",
+      "description": "Light — Consumer company (Bhavnagar) with 7 live open roles and verified HR contact(s).",
+      "sector": "Consumer",
+      "stage": "Growth",
+      "fundingPublic": "Founded 2009",
+      "city": "Bhavnagar",
+      "techStack": [],
+      "catalogStatus": "active",
+      "atsBoard": {
+        "provider": "ashby",
+        "boardId": "light"
+      },
+      "openRoles": [
+        {
+          "externalId": "a13190b1-4817-42d0-8b3e-85a2ae376d6e",
+          "source": "ashby",
+          "title": "Software Engineer",
+          "team": "Engineering",
+          "location": "Austin",
+          "url": "https://jobs.ashbyhq.com/light/a13190b1-4817-42d0-8b3e-85a2ae376d6e",
+          "postedAt": "2026-11-05T23:31:12.151+00:00",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "b86d419f-628b-413e-9eef-9caa6a095f38",
+          "source": "ashby",
+          "title": "Technical Partner Manager",
+          "team": "Partner",
+          "location": "Austin",
+          "url": "https://jobs.ashbyhq.com/light/b86d419f-628b-413e-9eef-9caa6a095f38",
+          "postedAt": "2026-09-18T20:19:43.047+00:00",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "8ffe0b2d-a5b6-4bd5-bb17-927d4f0a87ef",
+          "source": "ashby",
+          "title": "Partner Growth",
+          "team": "Partner",
+          "location": "Austin",
+          "url": "https://jobs.ashbyhq.com/light/8ffe0b2d-a5b6-4bd5-bb17-927d4f0a87ef",
+          "postedAt": "2026-09-01T13:46:57.667+00:00",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "19a5b030-50f0-4053-a227-595860e96eed",
+          "source": "ashby",
+          "title": "Channel Partnerships",
+          "team": "GTM",
+          "location": "Austin",
+          "url": "https://jobs.ashbyhq.com/light/19a5b030-50f0-4053-a227-595860e96eed",
+          "postedAt": "2026-10-06T15:49:55.399+00:00",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "e31ae276-cd5a-4dc0-9dbf-6b15428b9cbd",
+          "source": "ashby",
+          "title": "Product Designer",
+          "team": "Design",
+          "location": "Austin",
+          "url": "https://jobs.ashbyhq.com/light/e31ae276-cd5a-4dc0-9dbf-6b15428b9cbd",
+          "postedAt": "2026-11-20T20:15:55.105+00:00",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "7128356c-f87a-453c-8154-8ae1c9201a13",
+          "source": "ashby",
+          "title": "Sales, Enterprise",
+          "team": "Sales",
+          "location": "Austin",
+          "url": "https://jobs.ashbyhq.com/light/7128356c-f87a-453c-8154-8ae1c9201a13",
+          "postedAt": "2026-09-18T20:18:53.318+00:00",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "fd7672ce-59f9-49d3-bb74-ea65100af93a",
+          "source": "ashby",
+          "title": "Sales, Home Electrification",
+          "team": "Sales",
+          "location": "Austin",
+          "url": "https://jobs.ashbyhq.com/light/fd7672ce-59f9-49d3-bb74-ea65100af93a",
+          "postedAt": "2026-09-18T20:19:03.724+00:00",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        }
+      ],
+      "provenance": "HR Contact Sheet (https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240) + ashby public ATS",
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240",
+      "retrievedAt": "2026-12-07T05:16:42.065Z",
+      "supportingSnippet": "Light (lightfinance.com) — ashby:light (7 open roles)",
+      "founders": [
+        {
+          "id": "hr-hitesh-dhoriya-lightfinance-com",
+          "name": "Hitesh Dhoriya",
+          "role": "Senior executive trainer",
+          "roleType": "hr",
+          "bio": "Senior executive trainer",
+          "provenance": "HR Contact Sheet (https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240)",
+          "sourceUrl": "https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240",
+          "retrievedAt": "2026-12-07T05:16:42.065Z",
+          "supportingSnippet": "Hitesh Dhoriya — Senior executive trainer (hitesh.dhoriya@lightfinance.com)",
+          "facts": [
+            {
+              "id": "ff-hr-hitesh-dhoriya-lightfinance-com-sector",
+              "kind": "interest",
+              "value": "Consumer",
+              "source": "https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240"
+            }
+          ],
+          "email": {
+            "address": "hitesh.dhoriya@lightfinance.com",
+            "status": "published",
+            "confidence": 95,
+            "method": "hr_contact_sheet"
+          }
+        },
+        {
+          "id": "hr-daljit-bhati-lightfinance-com",
+          "name": "Daljit Bhati",
+          "role": "Regional Human Resources Manager",
+          "roleType": "hr",
+          "bio": "RHR",
+          "provenance": "HR Contact Sheet (https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240)",
+          "sourceUrl": "https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240",
+          "retrievedAt": "2026-12-07T05:16:42.065Z",
+          "supportingSnippet": "Daljit Bhati — Regional Human Resources Manager (daljit.bhati@lightfinance.com)",
+          "facts": [
+            {
+              "id": "ff-hr-daljit-bhati-lightfinance-com-sector",
+              "kind": "interest",
+              "value": "Consumer",
+              "source": "https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240"
+            }
+          ],
+          "email": {
+            "address": "daljit.bhati@lightfinance.com",
+            "status": "published",
+            "confidence": 95,
+            "method": "hr_contact_sheet"
+          }
+        },
+        {
+          "id": "hr-manish-rathod-lightfinance-com",
+          "name": "Manish Rathod",
+          "role": "Senior Executive - Regional Trainer",
+          "roleType": "hr",
+          "bio": "Sr Executive Training",
+          "provenance": "HR Contact Sheet (https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240)",
+          "sourceUrl": "https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240",
+          "retrievedAt": "2026-12-07T05:16:42.065Z",
+          "supportingSnippet": "Manish Rathod — Senior Executive - Regional Trainer (manish.rathod@lightfinance.com)",
+          "facts": [
+            {
+              "id": "ff-hr-manish-rathod-lightfinance-com-sector",
+              "kind": "interest",
+              "value": "Consumer",
+              "source": "https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240"
+            }
+          ],
+          "email": {
+            "address": "manish.rathod@lightfinance.com",
+            "status": "published",
+            "confidence": 95,
+            "method": "hr_contact_sheet"
+          }
+        }
+      ]
+    },
+    {
+      "id": "st-pocketfm-com",
+      "name": "Pocket FM",
+      "domain": "pocketfm.com",
+      "website": "http://www.pocketfm.com",
+      "description": "Pocket FM — Consumer company (Bengaluru) with 14 live open roles and verified HR contact(s).",
+      "sector": "Consumer",
+      "stage": "Series A/B",
+      "fundingPublic": "Founded 2018",
+      "city": "Bengaluru",
+      "techStack": [],
+      "catalogStatus": "active",
+      "atsBoard": {
+        "provider": "lever",
+        "boardId": "pocketfm"
+      },
+      "openRoles": [
+        {
+          "externalId": "27b94a9c-7bb1-40c9-afdd-febf6ce07ba4",
+          "source": "lever",
+          "title": "Audio Engineer",
+          "team": "Overall",
+          "location": "Tokyo",
+          "url": "https://jobs.lever.co/pocketfm/27b94a9c-7bb1-40c9-afdd-febf6ce07ba4",
+          "postedAt": "2026-09-17T21:30:36.911Z",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "5035aacc-6c5d-4218-8f15-b2e92d0dbca3",
+          "source": "lever",
+          "title": "Content Lead",
+          "team": "Overall",
+          "location": "Jakarta",
+          "url": "https://jobs.lever.co/pocketfm/5035aacc-6c5d-4218-8f15-b2e92d0dbca3",
+          "postedAt": "2026-11-11T17:35:05.073Z",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "2436065b-281d-4347-8366-9a60b99dc5a5",
+          "source": "lever",
+          "title": "Director - Analytics",
+          "team": "Overall",
+          "location": "Bangalore",
+          "url": "https://jobs.lever.co/pocketfm/2436065b-281d-4347-8366-9a60b99dc5a5",
+          "postedAt": "2026-08-19T22:44:28.535Z",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "b3a0c5ff-6ece-424d-86e2-a7596c89757c",
+          "source": "lever",
+          "title": "Freelance Video Quality Reviewer – (LATAM)",
+          "team": "Overall",
+          "location": "Mexico",
+          "url": "https://jobs.lever.co/pocketfm/b3a0c5ff-6ece-424d-86e2-a7596c89757c",
+          "postedAt": "2026-09-07T20:28:36.969Z",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "75f88e94-dcd7-4660-b16b-3dd91909d64f",
+          "source": "lever",
+          "title": "Japanese Localization Writer / QC",
+          "team": "Overall",
+          "location": "Tokyo",
+          "url": "https://jobs.lever.co/pocketfm/75f88e94-dcd7-4660-b16b-3dd91909d64f",
+          "postedAt": "2026-10-08T21:45:28.930Z",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "9de8a84c-533e-48af-8c0a-be1d443c50dd",
+          "source": "lever",
+          "title": "Junior Writer: Spanish Proofreading & AI Localization (Latam)",
+          "team": "Overall",
+          "location": "Mexico",
+          "url": "https://jobs.lever.co/pocketfm/9de8a84c-533e-48af-8c0a-be1d443c50dd",
+          "postedAt": "2026-10-05T17:30:09.522Z",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "5b82d0d8-4ca5-4d87-ad95-eb5b8e5fb9c8",
+          "source": "lever",
+          "title": "Manager - Business Finance",
+          "team": "Business Finance",
+          "location": "Bangalore",
+          "url": "https://jobs.lever.co/pocketfm/5b82d0d8-4ca5-4d87-ad95-eb5b8e5fb9c8",
+          "postedAt": "2026-08-20T08:16:38.007Z",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "3098c4e6-ac62-4d80-8dd9-fd6dd551d8db",
+          "source": "lever",
+          "title": "Promo Lead",
+          "team": "Overall",
+          "location": "Tokyo",
+          "url": "https://jobs.lever.co/pocketfm/3098c4e6-ac62-4d80-8dd9-fd6dd551d8db",
+          "postedAt": "2026-09-21T22:10:39.994Z",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "0abe1e3e-2ed2-4d19-ad98-038392968139",
+          "source": "lever",
+          "title": "Promo Writer",
+          "team": "Overall",
+          "location": "Mexico",
+          "url": "https://jobs.lever.co/pocketfm/0abe1e3e-2ed2-4d19-ad98-038392968139",
+          "postedAt": "2026-09-28T19:38:56.212Z",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "34dee5b4-d5cc-492d-aa62-78523592b32c",
+          "source": "lever",
+          "title": "Proof Listener",
+          "team": "Overall",
+          "location": "Tokyo",
+          "url": "https://jobs.lever.co/pocketfm/34dee5b4-d5cc-492d-aa62-78523592b32c",
+          "postedAt": "2026-09-22T00:41:23.997Z",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "aacc3da8-433c-4e33-85e3-1cb1c960acf0",
+          "source": "lever",
+          "title": "Scriptwriter (Localization)",
+          "team": "Overall",
+          "location": "Tokyo",
+          "url": "https://jobs.lever.co/pocketfm/aacc3da8-433c-4e33-85e3-1cb1c960acf0",
+          "postedAt": "2026-10-07T18:51:43.361Z",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "42840862-9392-43df-b97e-d11d55f8f017",
+          "source": "lever",
+          "title": "Senior Writer",
+          "team": "Overall",
+          "location": "Mexico",
+          "url": "https://jobs.lever.co/pocketfm/42840862-9392-43df-b97e-d11d55f8f017",
+          "postedAt": "2026-09-27T17:39:38.509Z",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "29398024-8c5c-47e0-bfc8-d481be961e3b",
+          "source": "lever",
+          "title": "Video Editor - Spanish Content",
+          "team": "Overall",
+          "location": "Mexico",
+          "url": "https://jobs.lever.co/pocketfm/29398024-8c5c-47e0-bfc8-d481be961e3b",
+          "postedAt": "2026-10-22T17:13:37.072Z",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "8b55a480-f790-4d52-96ad-bf88e690a231",
+          "source": "lever",
+          "title": "Video Quality Control Reviewer Freelancer",
+          "team": "Overall",
+          "location": "Brazil",
+          "url": "https://jobs.lever.co/pocketfm/8b55a480-f790-4d52-96ad-bf88e690a231",
+          "postedAt": "2026-11-04T13:25:23.046Z",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        }
+      ],
+      "provenance": "HR Contact Sheet (https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240) + lever public ATS",
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240",
+      "retrievedAt": "2026-12-07T05:16:42.065Z",
+      "supportingSnippet": "Pocket FM (pocketfm.com) — lever:pocketfm (14 open roles)",
+      "founders": [
+        {
+          "id": "hr-ritika-vats-pocketfm-com",
+          "name": "Ritika Vats",
+          "role": "HRBP lead",
+          "roleType": "hr",
+          "bio": "Building People & culture function at Pocket FM",
+          "provenance": "HR Contact Sheet (https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240)",
+          "sourceUrl": "https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240",
+          "retrievedAt": "2026-12-07T05:16:42.065Z",
+          "supportingSnippet": "Ritika Vats — HRBP lead (ritika.vats@pocketfm.com)",
+          "facts": [
+            {
+              "id": "ff-hr-ritika-vats-pocketfm-com-sector",
+              "kind": "interest",
+              "value": "Consumer",
+              "source": "https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240"
+            }
+          ],
+          "email": {
+            "address": "ritika.vats@pocketfm.com",
+            "status": "published",
+            "confidence": 95,
+            "method": "hr_contact_sheet"
+          }
+        },
+        {
+          "id": "hr-dipa-chakraborty-pocketfm-com",
+          "name": "Dipa Chakraborty",
+          "role": "Head of People Operations",
+          "roleType": "hr",
+          "bio": "Head of People Operations | Global Payroll | HR Operations | Employee Experience | Compliance Leader| Strategic HR Planning",
+          "provenance": "HR Contact Sheet (https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240)",
+          "sourceUrl": "https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240",
+          "retrievedAt": "2026-12-07T05:16:42.065Z",
+          "supportingSnippet": "Dipa Chakraborty — Head of People Operations (dipa.chakraborty@pocketfm.com)",
+          "facts": [
+            {
+              "id": "ff-hr-dipa-chakraborty-pocketfm-com-sector",
+              "kind": "interest",
+              "value": "Consumer",
+              "source": "https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240"
+            }
+          ],
+          "email": {
+            "address": "dipa.chakraborty@pocketfm.com",
+            "status": "published",
+            "confidence": 95,
+            "method": "hr_contact_sheet"
+          }
+        },
+        {
+          "id": "hr-manjunath-g-pocketfm-com",
+          "name": "Manjunath Girish",
+          "role": "Human Resources Business Partner",
+          "roleType": "hr",
+          "bio": "Human Resources Business Partner at Pocket FM I Ex- Disney Star",
+          "provenance": "HR Contact Sheet (https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240)",
+          "sourceUrl": "https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240",
+          "retrievedAt": "2026-12-07T05:16:42.065Z",
+          "supportingSnippet": "Manjunath Girish — Human Resources Business Partner (manjunath.g@pocketfm.com)",
+          "facts": [
+            {
+              "id": "ff-hr-manjunath-g-pocketfm-com-sector",
+              "kind": "interest",
+              "value": "Consumer",
+              "source": "https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240"
+            }
+          ],
+          "email": {
+            "address": "manjunath.g@pocketfm.com",
+            "status": "published",
+            "confidence": 95,
+            "method": "hr_contact_sheet"
+          }
+        }
+      ]
+    },
+    {
+      "id": "st-zeno-health",
+      "name": "Zeno Health",
+      "domain": "zeno.health",
+      "website": "http://www.zeno.health",
+      "description": "Zeno Health — HealthTech company (Mumbai) with 2 live open roles and verified HR contact(s).",
+      "sector": "HealthTech",
+      "stage": "Growth",
+      "fundingPublic": "Founded 2017",
+      "city": "Mumbai",
+      "techStack": [],
+      "catalogStatus": "active",
+      "atsBoard": {
+        "provider": "ashby",
+        "boardId": "zeno"
+      },
+      "openRoles": [
+        {
+          "externalId": "ed12d328-fd80-47f1-a898-f67335f0efbc",
+          "source": "ashby",
+          "title": "Senior Manager Legal & Partnerships, Germany",
+          "team": "Growth & Marketing ",
+          "location": "Germany",
+          "url": "https://jobs.ashbyhq.com/zeno/ed12d328-fd80-47f1-a898-f67335f0efbc",
+          "postedAt": "2026-05-27T10:55:22.421+00:00",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "74e3d457-8209-486a-acc2-e4bebbd603d1",
+          "source": "ashby",
+          "title": "Senior Manager Legal & Partnerships, Germany (DE)",
+          "team": "Growth & Marketing ",
+          "location": "Germany",
+          "url": "https://jobs.ashbyhq.com/zeno/74e3d457-8209-486a-acc2-e4bebbd603d1",
+          "postedAt": "2026-05-27T11:07:12.991+00:00",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        }
+      ],
+      "provenance": "HR Contact Sheet (https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240) + ashby public ATS",
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240",
+      "retrievedAt": "2026-12-07T05:16:42.065Z",
+      "supportingSnippet": "Zeno Health (zeno.health) — ashby:zeno (2 open roles)",
+      "founders": [
+        {
+          "id": "hr-santosh-pandit-zeno-health",
+          "name": "Santosh Pandit",
+          "role": "Assistant Manager- Learning Development",
+          "roleType": "hr",
+          "bio": "Assistant Manager- Learning Development",
+          "provenance": "HR Contact Sheet (https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240)",
+          "sourceUrl": "https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240",
+          "retrievedAt": "2026-12-07T05:16:42.065Z",
+          "supportingSnippet": "Santosh Pandit — Assistant Manager- Learning Development (santosh.pandit@zeno.health)",
+          "facts": [
+            {
+              "id": "ff-hr-santosh-pandit-zeno-health-sector",
+              "kind": "interest",
+              "value": "HealthTech",
+              "source": "https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240"
+            }
+          ],
+          "email": {
+            "address": "santosh.pandit@zeno.health",
+            "status": "published",
+            "confidence": 95,
+            "method": "hr_contact_sheet"
+          }
+        },
+        {
+          "id": "hr-rizwana-shaikh-zeno-health",
+          "name": "Rizwana Shaikh",
+          "role": "Assistant Manager - Talent Acquisition",
+          "roleType": "hr",
+          "bio": "HR & Recruitment Specialist | Zeno Health | Ex-UpGrad & WhiteHat Jr | Passionate About Talent & Growth",
+          "provenance": "HR Contact Sheet (https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240)",
+          "sourceUrl": "https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240",
+          "retrievedAt": "2026-12-07T05:16:42.065Z",
+          "supportingSnippet": "Rizwana Shaikh — Assistant Manager - Talent Acquisition (rizwana.shaikh@zeno.health)",
+          "facts": [
+            {
+              "id": "ff-hr-rizwana-shaikh-zeno-health-sector",
+              "kind": "interest",
+              "value": "HealthTech",
+              "source": "https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240"
+            }
+          ],
+          "email": {
+            "address": "rizwana.shaikh@zeno.health",
+            "status": "published",
+            "confidence": 95,
+            "method": "hr_contact_sheet"
+          }
+        },
+        {
+          "id": "hr-rounak-kar-zeno-health",
+          "name": "Rounak Kar",
+          "role": "Senior Associate - CIO Aquisition",
+          "roleType": "hr",
+          "bio": "Senior Associate - CIO Aquisition",
+          "provenance": "HR Contact Sheet (https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240)",
+          "sourceUrl": "https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240",
+          "retrievedAt": "2026-12-07T05:16:42.065Z",
+          "supportingSnippet": "Rounak Kar — Senior Associate - CIO Aquisition (rounak.kar@zeno.health)",
+          "facts": [
+            {
+              "id": "ff-hr-rounak-kar-zeno-health-sector",
+              "kind": "interest",
+              "value": "HealthTech",
+              "source": "https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240"
+            }
+          ],
+          "email": {
+            "address": "rounak.kar@zeno.health",
+            "status": "published",
+            "confidence": 95,
+            "method": "hr_contact_sheet"
+          }
+        }
+      ]
+    },
+    {
+      "id": "st-leapscholar-com",
+      "name": "Leap",
+      "domain": "leapscholar.com",
+      "website": "http://www.leapscholar.com",
+      "description": "Leap — Consumer company (Bengaluru) with 20 live open roles and verified HR contact(s).",
+      "sector": "Consumer",
+      "stage": "Series A/B",
+      "fundingPublic": "Founded 2019",
+      "city": "Bengaluru",
+      "techStack": [],
+      "catalogStatus": "active",
+      "atsBoard": {
+        "provider": "ashby",
+        "boardId": "leap"
+      },
+      "openRoles": [
+        {
+          "externalId": "9baa1841-f61b-4d5f-9876-649a6e8e14ab",
+          "source": "ashby",
+          "title": "Senior Technical Implementation Manager",
+          "team": "Client Operations & Success",
+          "location": "US (Remote)",
+          "url": "https://jobs.ashbyhq.com/leap/9baa1841-f61b-4d5f-9876-649a6e8e14ab",
+          "postedAt": "2026-12-03T01:27:47.203+00:00",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "6c8938b2-c5d2-4ef0-b60c-fb0bac27708b",
+          "source": "ashby",
+          "title": "RVP, Enterprise Sales Executive",
+          "team": "Sales",
+          "location": "US (Remote)",
+          "url": "https://jobs.ashbyhq.com/leap/6c8938b2-c5d2-4ef0-b60c-fb0bac27708b",
+          "postedAt": "2026-10-21T02:59:02.744+00:00",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "0989a2e4-b0f3-4284-babf-a4dcdb437a7e",
+          "source": "ashby",
+          "title": "Strategic Client Success Manager (Eastern Time Zone)",
+          "team": "Client Operations & Success",
+          "location": "US (Remote)",
+          "url": "https://jobs.ashbyhq.com/leap/0989a2e4-b0f3-4284-babf-a4dcdb437a7e",
+          "postedAt": "2026-06-01T19:59:13.281+00:00",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "5bdffab1-d26a-4256-9789-1466ffc1fa2b",
+          "source": "ashby",
+          "title": "Director, Member Growth Operations",
+          "team": "Clinical Operations",
+          "location": "New York City",
+          "url": "https://jobs.ashbyhq.com/leap/5bdffab1-d26a-4256-9789-1466ffc1fa2b",
+          "postedAt": "2026-08-28T20:33:11.663+00:00",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "bb7fde3a-f2a4-47ed-be4d-a5663f2c29ec",
+          "source": "ashby",
+          "title": "Clinical Strategy & Operations Manager",
+          "team": "Clinical Operations",
+          "location": "New York City",
+          "url": "https://jobs.ashbyhq.com/leap/bb7fde3a-f2a4-47ed-be4d-a5663f2c29ec",
+          "postedAt": "2026-08-28T20:36:25.786+00:00",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "4d1502d3-72ba-4bcf-bf19-f9f13059f85a",
+          "source": "ashby",
+          "title": "Medical Director, Clinical Partnerships",
+          "team": "Clinical Strategy and Affairs",
+          "location": "US (Remote)",
+          "url": "https://jobs.ashbyhq.com/leap/4d1502d3-72ba-4bcf-bf19-f9f13059f85a",
+          "postedAt": "2026-09-14T05:24:12.411+00:00",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "6ab06775-cc14-4754-a545-96fcbc02eb4a",
+          "source": "ashby",
+          "title": "SVP, Health Plans",
+          "team": "Sales",
+          "location": "US (Remote)",
+          "url": "https://jobs.ashbyhq.com/leap/6ab06775-cc14-4754-a545-96fcbc02eb4a",
+          "postedAt": "2026-09-18T19:34:50.643+00:00",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "02d448e8-6b0c-4fa2-8b48-5b9f070e9b7e",
+          "source": "ashby",
+          "title": "Technical Product Manager, Data Platform",
+          "team": "Product Management",
+          "location": "US (Remote)",
+          "url": "https://jobs.ashbyhq.com/leap/02d448e8-6b0c-4fa2-8b48-5b9f070e9b7e",
+          "postedAt": "2026-10-16T03:39:50.725+00:00",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "e5eb1aaf-c9bd-4e18-8bb6-44b28c920364",
+          "source": "ashby",
+          "title": "RCM Analyst",
+          "team": "Finance",
+          "location": "Remote, US (excluding AK, CA, CO, NY, WA)",
+          "url": "https://jobs.ashbyhq.com/leap/e5eb1aaf-c9bd-4e18-8bb6-44b28c920364",
+          "postedAt": "2026-10-17T06:33:26.895+00:00",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "8bed5447-9848-4888-bc2b-f6fc7dcdecc8",
+          "source": "ashby",
+          "title": "Head of Data Science & Analytics",
+          "team": "Engineering & Analytics",
+          "location": "US (Remote)",
+          "url": "https://jobs.ashbyhq.com/leap/8bed5447-9848-4888-bc2b-f6fc7dcdecc8",
+          "postedAt": "2026-10-16T04:05:12.416+00:00",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "9d30a587-f44b-42fe-bd7b-ccab387a1c92",
+          "source": "ashby",
+          "title": "Senior Solutions Architect",
+          "team": "Growth Strategy and Operations",
+          "location": "US (Remote)",
+          "url": "https://jobs.ashbyhq.com/leap/9d30a587-f44b-42fe-bd7b-ccab387a1c92",
+          "postedAt": "2026-09-29T18:12:14.266+00:00",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "12304ca3-9230-4432-8f8a-d0fdbb82c427",
+          "source": "ashby",
+          "title": "Senior Software Engineer",
+          "team": "Engineering & Analytics",
+          "location": "US (Remote)",
+          "url": "https://jobs.ashbyhq.com/leap/12304ca3-9230-4432-8f8a-d0fdbb82c427",
+          "postedAt": "2026-09-30T00:44:33.286+00:00",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "83a4db00-3983-443e-acdb-56dfacd8c6cc",
+          "source": "ashby",
+          "title": "Lead Clinical Pharmacist, Oncology Programs",
+          "team": "Clinical Strategy and Affairs",
+          "location": "US (Remote)",
+          "url": "https://jobs.ashbyhq.com/leap/83a4db00-3983-443e-acdb-56dfacd8c6cc",
+          "postedAt": "2026-10-08T22:31:18.919+00:00",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "de66912f-d10f-47f7-a745-73c825e27301",
+          "source": "ashby",
+          "title": "Manager, Client Strategy & Operations",
+          "team": "Client Operations & Success",
+          "location": "US (Remote)",
+          "url": "https://jobs.ashbyhq.com/leap/de66912f-d10f-47f7-a745-73c825e27301",
+          "postedAt": "2026-11-17T07:19:12.560+00:00",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "3b897c63-803b-4580-892c-21f70fa59de0",
+          "source": "ashby",
+          "title": "Commercial Strategy & Analytics Manager",
+          "team": "Growth Strategy and Operations",
+          "location": "New York City",
+          "url": "https://jobs.ashbyhq.com/leap/3b897c63-803b-4580-892c-21f70fa59de0",
+          "postedAt": "2026-10-20T03:29:28.253+00:00",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "931f30cf-993a-4829-8f24-998e897375ae",
+          "source": "ashby",
+          "title": "Lead Recruiter",
+          "team": "People",
+          "location": "US (Remote)",
+          "url": "https://jobs.ashbyhq.com/leap/931f30cf-993a-4829-8f24-998e897375ae",
+          "postedAt": "2026-12-05T23:53:07.513+00:00",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "8e9fb56c-e601-41cb-988c-37f45d2f4b03",
+          "source": "ashby",
+          "title": "Partner Success Manager, Manufacturer & Specialty Partnerships",
+          "team": "Life Sciences",
+          "location": "US (Remote)",
+          "url": "https://jobs.ashbyhq.com/leap/8e9fb56c-e601-41cb-988c-37f45d2f4b03",
+          "postedAt": "2026-10-28T07:09:36.266+00:00",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "2c6f0e83-5fbc-4d9d-b0fc-9f7e6f9cc94c",
+          "source": "ashby",
+          "title": "Care Guide Team Lead",
+          "team": "Clinical Operations",
+          "location": "US (Remote)",
+          "url": "https://jobs.ashbyhq.com/leap/2c6f0e83-5fbc-4d9d-b0fc-9f7e6f9cc94c",
+          "postedAt": "2026-11-05T19:10:31.954+00:00",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "6f9c295d-8133-4928-9c86-08ad3c7bc164",
+          "source": "ashby",
+          "title": "People Operations Lead",
+          "team": "People",
+          "location": "US (Remote)",
+          "url": "https://jobs.ashbyhq.com/leap/6f9c295d-8133-4928-9c86-08ad3c7bc164",
+          "postedAt": "2026-12-06T01:12:30.714+00:00",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "1d953ad6-c173-4a07-9f43-4cae003d4a05",
+          "source": "ashby",
+          "title": "Recruiting Coordinator",
+          "team": "People",
+          "location": "Remote, US (Excluding CA, WA)",
+          "url": "https://jobs.ashbyhq.com/leap/1d953ad6-c173-4a07-9f43-4cae003d4a05",
+          "postedAt": "2026-12-06T18:37:15.735+00:00",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        }
+      ],
+      "provenance": "HR Contact Sheet (https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240) + ashby public ATS",
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240",
+      "retrievedAt": "2026-12-07T05:16:42.065Z",
+      "supportingSnippet": "Leap (leapscholar.com) — ashby:leap (20 open roles)",
+      "founders": [
+        {
+          "id": "hr-shivam-bhardwaj-leapscholar-com",
+          "name": "Shivam Bhardwaj",
+          "role": "Performance Marketing Manager",
+          "roleType": "hr",
+          "bio": "Performance & Growth || Leap Scholar",
+          "provenance": "HR Contact Sheet (https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240)",
+          "sourceUrl": "https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240",
+          "retrievedAt": "2026-12-07T05:16:42.065Z",
+          "supportingSnippet": "Shivam Bhardwaj — Performance Marketing Manager (shivam.bhardwaj@leapscholar.com)",
+          "facts": [
+            {
+              "id": "ff-hr-shivam-bhardwaj-leapscholar-com-sector",
+              "kind": "interest",
+              "value": "Consumer",
+              "source": "https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240"
+            }
+          ],
+          "email": {
+            "address": "shivam.bhardwaj@leapscholar.com",
+            "status": "published",
+            "confidence": 95,
+            "method": "hr_contact_sheet"
+          }
+        },
+        {
+          "id": "hr-monika-bhandari-leapfinance-com",
+          "name": "Monika Bhandari",
+          "role": "Manager - Talent Acquisition",
+          "roleType": "hr",
+          "bio": "monika.bhandari@leapfinance.com",
+          "provenance": "HR Contact Sheet (https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240)",
+          "sourceUrl": "https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240",
+          "retrievedAt": "2026-12-07T05:16:42.065Z",
+          "supportingSnippet": "Monika Bhandari — Manager - Talent Acquisition (monika.bhandari@leapfinance.com)",
+          "facts": [
+            {
+              "id": "ff-hr-monika-bhandari-leapfinance-com-sector",
+              "kind": "interest",
+              "value": "Consumer",
+              "source": "https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240"
+            }
+          ],
+          "email": {
+            "address": "monika.bhandari@leapfinance.com",
+            "status": "published",
+            "confidence": 95,
+            "method": "hr_contact_sheet"
+          }
+        },
+        {
+          "id": "hr-naveen-v-leapscholar-com",
+          "name": "Naveen V",
+          "role": "Training Manager",
+          "roleType": "hr",
+          "bio": "Talks about #Edteach, #Business, #Strategy and #process making.",
+          "provenance": "HR Contact Sheet (https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240)",
+          "sourceUrl": "https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240",
+          "retrievedAt": "2026-12-07T05:16:42.065Z",
+          "supportingSnippet": "Naveen V — Training Manager (naveen.v@leapscholar.com)",
+          "facts": [
+            {
+              "id": "ff-hr-naveen-v-leapscholar-com-sector",
+              "kind": "interest",
+              "value": "Consumer",
+              "source": "https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240"
+            }
+          ],
+          "email": {
+            "address": "naveen.v@leapscholar.com",
+            "status": "published",
+            "confidence": 95,
+            "method": "hr_contact_sheet"
+          }
+        }
+      ]
+    },
+    {
+      "id": "st-cleartax-in",
+      "name": "Clear",
+      "domain": "cleartax.in",
+      "website": "http://www.cleartax.in",
+      "description": "Clear — Consumer company (Bengaluru) with 25 live open roles and verified HR contact(s).",
+      "sector": "Consumer",
+      "stage": "Growth",
+      "fundingPublic": "Founded 2011",
+      "city": "Bengaluru",
+      "techStack": [],
+      "catalogStatus": "active",
+      "atsBoard": {
+        "provider": "greenhouse",
+        "boardId": "clear"
+      },
+      "openRoles": [
+        {
+          "externalId": "8351368",
+          "source": "greenhouse",
+          "title": "Business Development Representative (C1 - B2B)",
+          "team": "General",
+          "location": "New York, New York, United States",
+          "url": "https://job-boards.greenhouse.io/clear/jobs/8351368",
+          "postedAt": "2026-11-03T18:38:00-05:00",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "8381596",
+          "source": "greenhouse",
+          "title": "Corporate Counsel, Privacy",
+          "team": "General",
+          "location": "New York, New York, United States",
+          "url": "https://job-boards.greenhouse.io/clear/jobs/8381596",
+          "postedAt": "2026-11-11T18:17:06-05:00",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "8405637",
+          "source": "greenhouse",
+          "title": "Director, Business Development - Healthcare",
+          "team": "General",
+          "location": "New York, New York, United States",
+          "url": "https://job-boards.greenhouse.io/clear/jobs/8405637",
+          "postedAt": "2026-11-23T01:02:51-05:00",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "8385720",
+          "source": "greenhouse",
+          "title": "Director, Content Marketing (CLEAR1 - B2B)",
+          "team": "General",
+          "location": "New York, New York, United States",
+          "url": "https://job-boards.greenhouse.io/clear/jobs/8385720",
+          "postedAt": "2026-11-30T08:25:27-05:00",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "8100202",
+          "source": "greenhouse",
+          "title": "Director, Engineering (Web & Mobile)",
+          "team": "General",
+          "location": "New York, NY, United States ",
+          "url": "https://job-boards.greenhouse.io/clear/jobs/8100202",
+          "postedAt": "2026-10-29T10:52:55-04:00",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "8385718",
+          "source": "greenhouse",
+          "title": "Director, Field and Partner Marketing (CLEAR1 - B2B)",
+          "team": "General",
+          "location": "New York, New York, United States",
+          "url": "https://job-boards.greenhouse.io/clear/jobs/8385718",
+          "postedAt": "2026-11-13T23:29:55-05:00",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "8403265",
+          "source": "greenhouse",
+          "title": "Director, Field Recruiting",
+          "team": "General",
+          "location": "New York, New York, United States",
+          "url": "https://job-boards.greenhouse.io/clear/jobs/8403265",
+          "postedAt": "2026-11-19T14:13:30-05:00",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "8442203",
+          "source": "greenhouse",
+          "title": "Director, Field Sales",
+          "team": "General",
+          "location": "New York, New York, United States",
+          "url": "https://job-boards.greenhouse.io/clear/jobs/8442203",
+          "postedAt": "2026-12-03T10:14:07-05:00",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "8442205",
+          "source": "greenhouse",
+          "title": "Director, Frontline Sales Performance",
+          "team": "General",
+          "location": "New York, New York, United States",
+          "url": "https://job-boards.greenhouse.io/clear/jobs/8442205",
+          "postedAt": "2026-12-03T10:14:27-05:00",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "8402857",
+          "source": "greenhouse",
+          "title": "Director, GovTech Business Development - State & Local (CLEAR1 - B2B)",
+          "team": "General",
+          "location": "Washington, DC, United States",
+          "url": "https://job-boards.greenhouse.io/clear/jobs/8402857",
+          "postedAt": "2026-11-19T12:16:42-05:00",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "8357840",
+          "source": "greenhouse",
+          "title": "Director, GovTech Sales - State & Local (CLEAR1 - B2B)",
+          "team": "General",
+          "location": "Washington, DC, United States",
+          "url": "https://job-boards.greenhouse.io/clear/jobs/8357840",
+          "postedAt": "2026-11-05T22:10:27-05:00",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "8287262",
+          "source": "greenhouse",
+          "title": "Director of Engineering, Members",
+          "team": "General",
+          "location": "New York, NY, United States ",
+          "url": "https://job-boards.greenhouse.io/clear/jobs/8287262",
+          "postedAt": "2026-11-20T10:16:48-05:00",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "8319346",
+          "source": "greenhouse",
+          "title": "Director of Product, Mobile",
+          "team": "General",
+          "location": "New York, New York, United States",
+          "url": "https://job-boards.greenhouse.io/clear/jobs/8319346",
+          "postedAt": "2026-10-29T11:51:57-04:00",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "8381400",
+          "source": "greenhouse",
+          "title": "Director, Performance Marketing",
+          "team": "General",
+          "location": "New York, New York, United States",
+          "url": "https://job-boards.greenhouse.io/clear/jobs/8381400",
+          "postedAt": "2026-11-11T17:17:30-05:00",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "8442206",
+          "source": "greenhouse",
+          "title": "Director, Sales Performance & Field Strategy",
+          "team": "General",
+          "location": "New York, New York, United States",
+          "url": "https://job-boards.greenhouse.io/clear/jobs/8442206",
+          "postedAt": "2026-12-03T10:15:06-05:00",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "8365329",
+          "source": "greenhouse",
+          "title": "Director, Security Compliance",
+          "team": "General",
+          "location": "New York, NY, United States",
+          "url": "https://job-boards.greenhouse.io/clear/jobs/8365329",
+          "postedAt": "2026-11-10T09:06:20-05:00",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "8199797",
+          "source": "greenhouse",
+          "title": "Director, Technical Recruiting",
+          "team": "General",
+          "location": "New York, New York, United States",
+          "url": "https://job-boards.greenhouse.io/clear/jobs/8199797",
+          "postedAt": "2026-09-15T17:56:39-04:00",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "8421615",
+          "source": "greenhouse",
+          "title": "Implementation Manager - Commercial",
+          "team": "General",
+          "location": "New York, New York, United States",
+          "url": "https://job-boards.greenhouse.io/clear/jobs/8421615",
+          "postedAt": "2026-11-27T18:24:21-05:00",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "8303226",
+          "source": "greenhouse",
+          "title": "Manager, Compensation & Equity",
+          "team": "General",
+          "location": "New York, New York, United States",
+          "url": "https://job-boards.greenhouse.io/clear/jobs/8303226",
+          "postedAt": "2026-10-29T19:42:10-04:00",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "8385712",
+          "source": "greenhouse",
+          "title": "Manager, Marketing Operations (CLEAR1 - B2B)",
+          "team": "General",
+          "location": "New York, New York, United States",
+          "url": "https://job-boards.greenhouse.io/clear/jobs/8385712",
+          "postedAt": "2026-11-13T23:36:47-05:00",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "8281356",
+          "source": "greenhouse",
+          "title": "Manager, Member Care",
+          "team": "General",
+          "location": "Orlando, Florida, United States",
+          "url": "https://job-boards.greenhouse.io/clear/jobs/8281356",
+          "postedAt": "2026-11-23T17:31:37-05:00",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "8282804",
+          "source": "greenhouse",
+          "title": "Manager, Member Care",
+          "team": "General",
+          "location": "Las Vegas, Nevada, United States",
+          "url": "https://job-boards.greenhouse.io/clear/jobs/8282804",
+          "postedAt": "2026-11-23T17:31:37-05:00",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "8262132",
+          "source": "greenhouse",
+          "title": "Manager,  Product Design",
+          "team": "General",
+          "location": "New York, New York, United States",
+          "url": "https://job-boards.greenhouse.io/clear/jobs/8262132",
+          "postedAt": "2026-10-08T17:44:29-04:00",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "8350145",
+          "source": "greenhouse",
+          "title": "Product Marketing Manager (B2C)",
+          "team": "General",
+          "location": "New York, New York, United States",
+          "url": "https://job-boards.greenhouse.io/clear/jobs/8350145",
+          "postedAt": "2026-11-03T12:23:00-05:00",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "8351369",
+          "source": "greenhouse",
+          "title": "Sales Development Representative (C1 - B2B)",
+          "team": "General",
+          "location": "New York, New York, United States",
+          "url": "https://job-boards.greenhouse.io/clear/jobs/8351369",
+          "postedAt": "2026-11-03T18:38:35-05:00",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        }
+      ],
+      "provenance": "HR Contact Sheet (https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240) + greenhouse public ATS",
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240",
+      "retrievedAt": "2026-12-07T05:16:42.065Z",
+      "supportingSnippet": "Clear (cleartax.in) — greenhouse:clear (25 open roles)",
+      "founders": [
+        {
+          "id": "hr-bhumika-dahibhate-clear-in",
+          "name": "Bhumika Dahibhate",
+          "role": "Senior Recruiter",
+          "roleType": "hr",
+          "bio": "Hiring Hustlers at Clear (ClearTax) |  Sourcer | Recruiter | Employer Branding",
+          "provenance": "HR Contact Sheet (https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240)",
+          "sourceUrl": "https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240",
+          "retrievedAt": "2026-12-07T05:16:42.065Z",
+          "supportingSnippet": "Bhumika Dahibhate — Senior Recruiter (bhumika.dahibhate@clear.in)",
+          "facts": [
+            {
+              "id": "ff-hr-bhumika-dahibhate-clear-in-sector",
+              "kind": "interest",
+              "value": "Consumer",
+              "source": "https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240"
+            }
+          ],
+          "email": {
+            "address": "bhumika.dahibhate@clear.in",
+            "status": "published",
+            "confidence": 95,
+            "method": "hr_contact_sheet"
+          }
+        },
+        {
+          "id": "hr-jatin-gulabani-clear-in",
+          "name": "Jatin Gulabani",
+          "role": "Director - HR COE",
+          "roleType": "hr",
+          "bio": "Building Clear",
+          "provenance": "HR Contact Sheet (https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240)",
+          "sourceUrl": "https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240",
+          "retrievedAt": "2026-12-07T05:16:42.065Z",
+          "supportingSnippet": "Jatin Gulabani — Director - HR COE (jatin.gulabani@clear.in)",
+          "facts": [
+            {
+              "id": "ff-hr-jatin-gulabani-clear-in-sector",
+              "kind": "interest",
+              "value": "Consumer",
+              "source": "https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240"
+            }
+          ],
+          "email": {
+            "address": "jatin.gulabani@clear.in",
+            "status": "published",
+            "confidence": 95,
+            "method": "hr_contact_sheet"
+          }
+        },
+        {
+          "id": "hr-kathlen-dinis-cleartax-in",
+          "name": "Kathlen Dinis",
+          "role": "Chief Executive Officer",
+          "roleType": "hr",
+          "bio": "Chief Executive Officer at Clear",
+          "provenance": "HR Contact Sheet (https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240)",
+          "sourceUrl": "https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240",
+          "retrievedAt": "2026-12-07T05:16:42.065Z",
+          "supportingSnippet": "Kathlen Dinis — Chief Executive Officer (kathlen.dinis@cleartax.in)",
+          "facts": [
+            {
+              "id": "ff-hr-kathlen-dinis-cleartax-in-sector",
+              "kind": "interest",
+              "value": "Consumer",
+              "source": "https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240"
+            }
+          ],
+          "email": {
+            "address": "kathlen.dinis@cleartax.in",
+            "status": "published",
+            "confidence": 95,
+            "method": "hr_contact_sheet"
+          }
+        }
+      ]
+    },
+    {
+      "id": "st-scaler-com",
+      "name": "Scaler",
+      "domain": "scaler.com",
+      "website": "http://www.scaler.com",
+      "description": "Scaler — Consumer company (Bengaluru) with 2 live open roles and verified HR contact(s).",
+      "sector": "Consumer",
+      "stage": "Series A/B",
+      "fundingPublic": "Founded 2019",
+      "city": "Bengaluru",
+      "techStack": [],
+      "catalogStatus": "active",
+      "atsBoard": {
+        "provider": "ashby",
+        "boardId": "scaler"
+      },
+      "openRoles": [
+        {
+          "externalId": "d33178e8-116e-476f-b767-41f36b008287",
+          "source": "ashby",
+          "title": "GTM Engineer",
+          "team": "Operations",
+          "location": "New York (Hybrid)",
+          "url": "https://jobs.ashbyhq.com/scaler/d33178e8-116e-476f-b767-41f36b008287",
+          "postedAt": "2026-11-30T14:34:51.942+00:00",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "4f203f49-909c-4a28-b615-d94ff50d8eb5",
+          "source": "ashby",
+          "title": "General Manager, Scaler Energy",
+          "team": "Operations",
+          "location": "New York",
+          "url": "https://jobs.ashbyhq.com/scaler/4f203f49-909c-4a28-b615-d94ff50d8eb5",
+          "postedAt": "2026-12-04T14:16:07.429+00:00",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        }
+      ],
+      "provenance": "HR Contact Sheet (https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240) + ashby public ATS",
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240",
+      "retrievedAt": "2026-12-07T05:16:42.065Z",
+      "supportingSnippet": "Scaler (scaler.com) — ashby:scaler (2 open roles)",
+      "founders": [
+        {
+          "id": "hr-nischal-shetty-scaler-com",
+          "name": "Nischal Shetty",
+          "role": "Instructor + Learning Outcomes Manager",
+          "roleType": "hr",
+          "bio": "Teaches at Scaler",
+          "provenance": "HR Contact Sheet (https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240)",
+          "sourceUrl": "https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240",
+          "retrievedAt": "2026-12-07T05:16:42.065Z",
+          "supportingSnippet": "Nischal Shetty — Instructor + Learning Outcomes Manager (nischal.shetty@scaler.com)",
+          "facts": [
+            {
+              "id": "ff-hr-nischal-shetty-scaler-com-sector",
+              "kind": "interest",
+              "value": "Consumer",
+              "source": "https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240"
+            }
+          ],
+          "email": {
+            "address": "nischal.shetty@scaler.com",
+            "status": "published",
+            "confidence": 95,
+            "method": "hr_contact_sheet"
+          }
+        },
+        {
+          "id": "hr-raina-scaler-com",
+          "name": "Raina Sharma",
+          "role": "Senior Manager Talent Acquisition (Founder's Office)",
+          "roleType": "hr",
+          "bio": "Senior Manager Talent Acquisition (Founder's Office)",
+          "provenance": "HR Contact Sheet (https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240)",
+          "sourceUrl": "https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240",
+          "retrievedAt": "2026-12-07T05:16:42.065Z",
+          "supportingSnippet": "Raina Sharma — Senior Manager Talent Acquisition (Founder's Office) (raina@scaler.com)",
+          "facts": [
+            {
+              "id": "ff-hr-raina-scaler-com-sector",
+              "kind": "interest",
+              "value": "Consumer",
+              "source": "https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240"
+            }
+          ],
+          "email": {
+            "address": "raina@scaler.com",
+            "status": "published",
+            "confidence": 95,
+            "method": "hr_contact_sheet"
+          }
+        },
+        {
+          "id": "hr-akshayraje-scaler-com",
+          "name": "Akshay Raje",
+          "role": "Head, People & Culture",
+          "roleType": "hr",
+          "bio": "Head, People & Culture",
+          "provenance": "HR Contact Sheet (https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240)",
+          "sourceUrl": "https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240",
+          "retrievedAt": "2026-12-07T05:16:42.065Z",
+          "supportingSnippet": "Akshay Raje — Head, People & Culture (akshayraje@scaler.com)",
+          "facts": [
+            {
+              "id": "ff-hr-akshayraje-scaler-com-sector",
+              "kind": "interest",
+              "value": "Consumer",
+              "source": "https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240"
+            }
+          ],
+          "email": {
+            "address": "akshayraje@scaler.com",
+            "status": "published",
+            "confidence": 95,
+            "method": "hr_contact_sheet"
+          }
+        }
+      ]
+    },
+    {
+      "id": "st-fplabs-tech",
+      "name": "FPL Technologies",
+      "domain": "fplabs.tech",
+      "website": "https://fplabs.tech",
+      "description": "FPL Technologies — Fintech company (Pune) with 4 live open roles and verified HR contact(s).",
+      "sector": "Fintech",
+      "stage": "Series A/B",
+      "fundingPublic": "Founded 2019",
+      "city": "Pune",
+      "techStack": [],
+      "catalogStatus": "active",
+      "atsBoard": {
+        "provider": "ashby",
+        "boardId": "fpl"
+      },
+      "openRoles": [
+        {
+          "externalId": "9849a1e1-8097-4e57-9172-b151729cd69a",
+          "source": "ashby",
+          "title": "Create your own role",
+          "team": "Member of Technical Staff",
+          "location": "Palo Alto",
+          "url": "https://jobs.ashbyhq.com/fpl/9849a1e1-8097-4e57-9172-b151729cd69a",
+          "postedAt": "2026-11-17T13:19:23.183+00:00",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "e6656d2a-1fb2-4132-b16d-671672a2b87f",
+          "source": "ashby",
+          "title": "Research Engineer/Scientist, Human-Computer Interaction",
+          "team": "Member of Technical Staff",
+          "location": "Palo Alto",
+          "url": "https://jobs.ashbyhq.com/fpl/e6656d2a-1fb2-4132-b16d-671672a2b87f",
+          "postedAt": "2026-11-18T22:37:55.857+00:00",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "74f03df9-a788-483c-a4f5-3679010c376c",
+          "source": "ashby",
+          "title": "Research Engineer/Scientist, Infrastructure",
+          "team": "Member of Technical Staff",
+          "location": "Palo Alto",
+          "url": "https://jobs.ashbyhq.com/fpl/74f03df9-a788-483c-a4f5-3679010c376c",
+          "postedAt": "2026-11-16T11:24:43.735+00:00",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "236f15f2-4234-4aaa-b99b-bf94f8c9f711",
+          "source": "ashby",
+          "title": "Head of Product",
+          "team": "Member of Technical Staff",
+          "location": "Palo Alto",
+          "url": "https://jobs.ashbyhq.com/fpl/236f15f2-4234-4aaa-b99b-bf94f8c9f711",
+          "postedAt": "2026-12-06T09:54:14.034+00:00",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        }
+      ],
+      "provenance": "HR Contact Sheet (https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240) + ashby public ATS",
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240",
+      "retrievedAt": "2026-12-07T05:16:42.065Z",
+      "supportingSnippet": "FPL Technologies (fplabs.tech) — ashby:fpl (4 open roles)",
+      "founders": [
+        {
+          "id": "hr-subhendu-fplabs-tech",
+          "name": "Subhendu Mahunta",
+          "role": "Head- Financial Crime Prevention , Trust & Safety and Consumer Legal",
+          "roleType": "hr",
+          "bio": "🇮🇳 Military Veteran | Start-Up Expert | Athlete - Building Financial Crime Prevention(FCP), Trust & Safety and Consumer Legal @FPL Technologies-‘One’ Credit Card-OneScore",
+          "provenance": "HR Contact Sheet (https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240)",
+          "sourceUrl": "https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240",
+          "retrievedAt": "2026-12-07T05:16:42.065Z",
+          "supportingSnippet": "Subhendu Mahunta — Head- Financial Crime Prevention , Trust & Safety and Consumer Legal (subhendu@fplabs.tech)",
+          "facts": [
+            {
+              "id": "ff-hr-subhendu-fplabs-tech-sector",
+              "kind": "interest",
+              "value": "Fintech",
+              "source": "https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240"
+            }
+          ],
+          "email": {
+            "address": "subhendu@fplabs.tech",
+            "status": "published",
+            "confidence": 95,
+            "method": "hr_contact_sheet"
+          }
+        },
+        {
+          "id": "hr-kajal-lohia-fplabs-tech",
+          "name": "Kajal Lohia",
+          "role": "Manager HR Operations (One Card)",
+          "roleType": "hr",
+          "bio": "Leading #HR Operations | #Compensation and Benefits Expert | #HR Project Manager | Strategies & Planning",
+          "provenance": "HR Contact Sheet (https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240)",
+          "sourceUrl": "https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240",
+          "retrievedAt": "2026-12-07T05:16:42.065Z",
+          "supportingSnippet": "Kajal Lohia — Manager HR Operations (One Card) (kajal.lohia@fplabs.tech)",
+          "facts": [
+            {
+              "id": "ff-hr-kajal-lohia-fplabs-tech-sector",
+              "kind": "interest",
+              "value": "Fintech",
+              "source": "https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240"
+            }
+          ],
+          "email": {
+            "address": "kajal.lohia@fplabs.tech",
+            "status": "published",
+            "confidence": 95,
+            "method": "hr_contact_sheet"
+          }
+        },
+        {
+          "id": "hr-hamida-fplabs-tech",
+          "name": "Hamida Ali",
+          "role": "Training and Quality Assurance Manager",
+          "roleType": "hr",
+          "bio": "Training and Quality Assurance Manager",
+          "provenance": "HR Contact Sheet (https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240)",
+          "sourceUrl": "https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240",
+          "retrievedAt": "2026-12-07T05:16:42.065Z",
+          "supportingSnippet": "Hamida Ali — Training and Quality Assurance Manager (hamida@fplabs.tech)",
+          "facts": [
+            {
+              "id": "ff-hr-hamida-fplabs-tech-sector",
+              "kind": "interest",
+              "value": "Fintech",
+              "source": "https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240"
+            }
+          ],
+          "email": {
+            "address": "hamida@fplabs.tech",
+            "status": "published",
+            "confidence": 95,
+            "method": "hr_contact_sheet"
+          }
+        }
+      ]
+    },
+    {
+      "id": "st-glance-com",
+      "name": "Glance",
+      "domain": "glance.com",
+      "website": "http://www.glance.com",
+      "description": "Glance — Consumer company (Bengaluru) with 21 live open roles and verified HR contact(s).",
+      "sector": "Consumer",
+      "stage": "Growth",
+      "fundingPublic": "Founded 2017",
+      "city": "Bengaluru",
+      "techStack": [],
+      "catalogStatus": "active",
+      "atsBoard": {
+        "provider": "greenhouse",
+        "boardId": "glance"
+      },
+      "openRoles": [
+        {
+          "externalId": "7528890",
+          "source": "greenhouse",
+          "title": "Applied Scientist III - Recommendation Systems",
+          "team": "General",
+          "location": "Bangalore",
+          "url": "https://job-boards.greenhouse.io/glance/jobs/7528890",
+          "postedAt": "2026-12-01T01:29:42-05:00",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "7528898",
+          "source": "greenhouse",
+          "title": "Applied Scientist II - Recommendation",
+          "team": "General",
+          "location": "Bangalore",
+          "url": "https://job-boards.greenhouse.io/glance/jobs/7528898",
+          "postedAt": "2026-12-01T01:29:42-05:00",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "8020106",
+          "source": "greenhouse",
+          "title": "Growth Lead (User Acquisition/ Performance / CRM) – Tokyo, Japan",
+          "team": "General",
+          "location": "Tokyo",
+          "url": "https://job-boards.greenhouse.io/glance/jobs/8020106",
+          "postedAt": "2026-12-01T01:29:42-05:00",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "8405273",
+          "source": "greenhouse",
+          "title": "Lead - Content Strategy & Ops",
+          "team": "General",
+          "location": "Tokyo - Japan",
+          "url": "https://job-boards.greenhouse.io/glance/jobs/8405273",
+          "postedAt": "2026-12-01T01:29:42-05:00",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "7903950",
+          "source": "greenhouse",
+          "title": "Lead - Taxation",
+          "team": "General",
+          "location": "Bangalore",
+          "url": "https://job-boards.greenhouse.io/glance/jobs/7903950",
+          "postedAt": "2026-12-01T01:29:42-05:00",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "8020122",
+          "source": "greenhouse",
+          "title": "Manager, Product Marketing - Tokyo, Japan",
+          "team": "General",
+          "location": "Tokyo",
+          "url": "https://job-boards.greenhouse.io/glance/jobs/8020122",
+          "postedAt": "2026-12-01T01:29:42-05:00",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "8127301",
+          "source": "greenhouse",
+          "title": "Program Manager, Partner Launches & Delivery",
+          "team": "General",
+          "location": "New York",
+          "url": "https://job-boards.greenhouse.io/glance/jobs/8127301",
+          "postedAt": "2026-12-01T01:29:42-05:00",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "8054888",
+          "source": "greenhouse",
+          "title": "SDE III - Data Engineering",
+          "team": "General",
+          "location": "Bangalore",
+          "url": "https://job-boards.greenhouse.io/glance/jobs/8054888",
+          "postedAt": "2026-12-01T01:29:42-05:00",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "7213752",
+          "source": "greenhouse",
+          "title": "SDE IV - GPU Engineer",
+          "team": "General",
+          "location": "Bangalore",
+          "url": "https://job-boards.greenhouse.io/glance/jobs/7213752",
+          "postedAt": "2026-12-01T01:29:42-05:00",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "8413106",
+          "source": "greenhouse",
+          "title": "Senior Analyst- Ad Monetization",
+          "team": "General",
+          "location": "Bangalore",
+          "url": "https://job-boards.greenhouse.io/glance/jobs/8413106",
+          "postedAt": "2026-12-01T01:29:42-05:00",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "8176794",
+          "source": "greenhouse",
+          "title": "Senior Associate - FP&A",
+          "team": "General",
+          "location": "Bangalore",
+          "url": "https://job-boards.greenhouse.io/glance/jobs/8176794",
+          "postedAt": "2026-12-01T06:04:32-05:00",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "7491302",
+          "source": "greenhouse",
+          "title": "Senior Manager Applied Science - Recommendations",
+          "team": "General",
+          "location": "Bangalore",
+          "url": "https://job-boards.greenhouse.io/glance/jobs/7491302",
+          "postedAt": "2026-12-01T01:29:42-05:00",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "8020217",
+          "source": "greenhouse",
+          "title": "Senior Manager, Brand & Consumer Marketing - Tokyo, Japan",
+          "team": "General",
+          "location": "japan",
+          "url": "https://job-boards.greenhouse.io/glance/jobs/8020217",
+          "postedAt": "2026-12-01T01:29:42-05:00",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "7992217",
+          "source": "greenhouse",
+          "title": "Senior Manager - Channel Sales & Partnerships",
+          "team": "General",
+          "location": "San Mateo, CA",
+          "url": "https://job-boards.greenhouse.io/glance/jobs/7992217",
+          "postedAt": "2026-12-01T01:29:42-05:00",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "8048188",
+          "source": "greenhouse",
+          "title": "Senior Manager – Integrated Consumer Marketing",
+          "team": "General",
+          "location": "New York, NY",
+          "url": "https://job-boards.greenhouse.io/glance/jobs/8048188",
+          "postedAt": "2026-12-01T01:29:42-05:00",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "7938526",
+          "source": "greenhouse",
+          "title": "Senior Manager, Strategy and Operations - Tokyo - Japan",
+          "team": "General",
+          "location": "Tokyo",
+          "url": "https://job-boards.greenhouse.io/glance/jobs/7938526",
+          "postedAt": "2026-12-01T01:29:42-05:00",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "8337703",
+          "source": "greenhouse",
+          "title": "Senior Product Manager - Glance TV - GTM",
+          "team": "General",
+          "location": "Bangalore",
+          "url": "https://job-boards.greenhouse.io/glance/jobs/8337703",
+          "postedAt": "2026-12-01T01:29:42-05:00",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "8020136",
+          "source": "greenhouse",
+          "title": "Senior Product Manager – Tokyo, Japan",
+          "team": "General",
+          "location": "Tokyo",
+          "url": "https://job-boards.greenhouse.io/glance/jobs/8020136",
+          "postedAt": "2026-12-01T01:29:42-05:00",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "8020128",
+          "source": "greenhouse",
+          "title": "Senior Visual Designer, Glance AI - Tokyo - Japan",
+          "team": "General",
+          "location": "Tokyo",
+          "url": "https://job-boards.greenhouse.io/glance/jobs/8020128",
+          "postedAt": "2026-12-01T02:06:08-05:00",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "7528884",
+          "source": "greenhouse",
+          "title": "Staff Applied Scientist - I",
+          "team": "General",
+          "location": "Bangalore",
+          "url": "https://job-boards.greenhouse.io/glance/jobs/7528884",
+          "postedAt": "2026-12-01T01:29:42-05:00",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "8300089",
+          "source": "greenhouse",
+          "title": "Staff Engineer – Ad Monetization",
+          "team": "General",
+          "location": "Bengaluru",
+          "url": "https://job-boards.greenhouse.io/glance/jobs/8300089",
+          "postedAt": "2026-12-01T01:29:42-05:00",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        }
+      ],
+      "provenance": "HR Contact Sheet (https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240) + greenhouse public ATS",
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240",
+      "retrievedAt": "2026-12-07T05:16:42.065Z",
+      "supportingSnippet": "Glance (glance.com) — greenhouse:glance (21 open roles)",
+      "founders": [
+        {
+          "id": "hr-marita-dsantos-glance-com",
+          "name": "Marita Dsantos",
+          "role": "Human Resources Director",
+          "roleType": "hr",
+          "bio": "Human Resources Director at Glance",
+          "provenance": "HR Contact Sheet (https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240)",
+          "sourceUrl": "https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240",
+          "retrievedAt": "2026-12-07T05:16:42.065Z",
+          "supportingSnippet": "Marita Dsantos — Human Resources Director (marita.dsantos@glance.com)",
+          "facts": [
+            {
+              "id": "ff-hr-marita-dsantos-glance-com-sector",
+              "kind": "interest",
+              "value": "Consumer",
+              "source": "https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240"
+            }
+          ],
+          "email": {
+            "address": "marita.dsantos@glance.com",
+            "status": "published",
+            "confidence": 95,
+            "method": "hr_contact_sheet"
+          }
+        },
+        {
+          "id": "hr-philips-mathew-glance-com",
+          "name": "Philips Mathew",
+          "role": "Senior HR Business Partner",
+          "roleType": "hr",
+          "bio": "HR Business Partnering @Glance",
+          "provenance": "HR Contact Sheet (https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240)",
+          "sourceUrl": "https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240",
+          "retrievedAt": "2026-12-07T05:16:42.065Z",
+          "supportingSnippet": "Philips Mathew — Senior HR Business Partner (philips.mathew@glance.com)",
+          "facts": [
+            {
+              "id": "ff-hr-philips-mathew-glance-com-sector",
+              "kind": "interest",
+              "value": "Consumer",
+              "source": "https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240"
+            }
+          ],
+          "email": {
+            "address": "philips.mathew@glance.com",
+            "status": "published",
+            "confidence": 95,
+            "method": "hr_contact_sheet"
+          }
+        },
+        {
+          "id": "hr-manasa-deshpande-glance-com",
+          "name": "Manasa Deshpande",
+          "role": "Manager - Talent Acquisition",
+          "roleType": "hr",
+          "bio": "In search of great talent to scale InMobi Tribe - Talent Acquisition Manager @Glance I Roposo I InMobi Group",
+          "provenance": "HR Contact Sheet (https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240)",
+          "sourceUrl": "https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240",
+          "retrievedAt": "2026-12-07T05:16:42.065Z",
+          "supportingSnippet": "Manasa Deshpande — Manager - Talent Acquisition (manasa.deshpande@glance.com)",
+          "facts": [
+            {
+              "id": "ff-hr-manasa-deshpande-glance-com-sector",
+              "kind": "interest",
+              "value": "Consumer",
+              "source": "https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240"
+            }
+          ],
+          "email": {
+            "address": "manasa.deshpande@glance.com",
+            "status": "published",
+            "confidence": 95,
+            "method": "hr_contact_sheet"
+          }
+        }
+      ]
+    },
+    {
+      "id": "st-discoverpilgrim-com",
+      "name": "Pilgrim",
+      "domain": "discoverpilgrim.com",
+      "website": "http://www.discoverpilgrim.com",
+      "description": "Pilgrim — HealthTech company (Mumbai) with 15 live open roles and verified HR contact(s).",
+      "sector": "HealthTech",
+      "stage": "Series A/B",
+      "fundingPublic": "Founded 2019",
+      "city": "Mumbai",
+      "techStack": [],
+      "catalogStatus": "active",
+      "atsBoard": {
+        "provider": "ashby",
+        "boardId": "pilgrim"
+      },
+      "openRoles": [
+        {
+          "externalId": "2b62e327-3784-4903-8415-58b5f801e008",
+          "source": "ashby",
+          "title": "Mechanical Engineer",
+          "team": "Engineering",
+          "location": "Los Angeles, CA",
+          "url": "https://jobs.ashbyhq.com/pilgrim/2b62e327-3784-4903-8415-58b5f801e008",
+          "postedAt": "2026-06-25T07:07:00.182+00:00",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "db09bfa2-f5ba-4a91-a684-c7abdbb0cdce",
+          "source": "ashby",
+          "title": "Electrical Engineer",
+          "team": "Engineering",
+          "location": "Los Angeles, CA",
+          "url": "https://jobs.ashbyhq.com/pilgrim/db09bfa2-f5ba-4a91-a684-c7abdbb0cdce",
+          "postedAt": "2026-06-25T07:18:27.055+00:00",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "5f184ea7-fe78-4f71-8823-a26852c09237",
+          "source": "ashby",
+          "title": "Molecular Biologist",
+          "team": "Science",
+          "location": "Redwood City, CA / Los Angeles, CA",
+          "url": "https://jobs.ashbyhq.com/pilgrim/5f184ea7-fe78-4f71-8823-a26852c09237",
+          "postedAt": "2026-09-23T13:02:28.041+00:00",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "28f26f84-ae60-4e09-b28c-11b27b8845fe",
+          "source": "ashby",
+          "title": "Systems Integration Engineer",
+          "team": "Science",
+          "location": "Los Angeles, CA",
+          "url": "https://jobs.ashbyhq.com/pilgrim/28f26f84-ae60-4e09-b28c-11b27b8845fe",
+          "postedAt": "2026-09-23T13:04:11.609+00:00",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "caa54fe4-c6d2-47b8-80f2-6ad061bdd71c",
+          "source": "ashby",
+          "title": "Bioinformatics Engineer",
+          "team": "Science",
+          "location": "Redwood City, CA / Los Angeles, CA",
+          "url": "https://jobs.ashbyhq.com/pilgrim/caa54fe4-c6d2-47b8-80f2-6ad061bdd71c",
+          "postedAt": "2026-09-23T13:02:07.915+00:00",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "a098f362-dd18-49fc-936e-b69eab1d29d1",
+          "source": "ashby",
+          "title": "Research Associate",
+          "team": "Science",
+          "location": "Redwood City, CA / Los Angeles, CA",
+          "url": "https://jobs.ashbyhq.com/pilgrim/a098f362-dd18-49fc-936e-b69eab1d29d1",
+          "postedAt": "2026-09-23T13:02:51.481+00:00",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "2e922bb2-e83d-4d4d-8a56-ce1fdd3c6431",
+          "source": "ashby",
+          "title": "Mechatronics Engineer",
+          "team": "Engineering",
+          "location": "Los Angeles, CA",
+          "url": "https://jobs.ashbyhq.com/pilgrim/2e922bb2-e83d-4d4d-8a56-ce1fdd3c6431",
+          "postedAt": "2026-09-23T12:58:24.062+00:00",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "460a48a8-1656-48f3-8404-b7775cfa1c9f",
+          "source": "ashby",
+          "title": "Prototyping Engineer",
+          "team": "Engineering",
+          "location": "Los Angeles, CA",
+          "url": "https://jobs.ashbyhq.com/pilgrim/460a48a8-1656-48f3-8404-b7775cfa1c9f",
+          "postedAt": "2026-09-23T12:58:40.539+00:00",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "84d94467-6379-4159-bd32-8ee5b1790087",
+          "source": "ashby",
+          "title": "Facilities Director",
+          "team": "Operations",
+          "location": "Los Angeles, CA",
+          "url": "https://jobs.ashbyhq.com/pilgrim/84d94467-6379-4159-bd32-8ee5b1790087",
+          "postedAt": "2026-09-23T12:58:52.454+00:00",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "3b660bdd-67a9-40bc-8781-4a852d3283ff",
+          "source": "ashby",
+          "title": "Supply Chain Manager",
+          "team": "Operations",
+          "location": "Los Angeles, CA",
+          "url": "https://jobs.ashbyhq.com/pilgrim/3b660bdd-67a9-40bc-8781-4a852d3283ff",
+          "postedAt": "2026-09-23T13:01:03.257+00:00",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "8ff789e9-4cac-4782-8e99-a281b6ce180c",
+          "source": "ashby",
+          "title": "Executive Assistant",
+          "team": "Operations",
+          "location": "Los Angeles, CA",
+          "url": "https://jobs.ashbyhq.com/pilgrim/8ff789e9-4cac-4782-8e99-a281b6ce180c",
+          "postedAt": "2026-09-23T13:00:42.494+00:00",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "83bb0389-0bac-44fa-8fce-cd8e1e1b8fe5",
+          "source": "ashby",
+          "title": "Head of Talent",
+          "team": "Operations",
+          "location": "Los Angeles, CA",
+          "url": "https://jobs.ashbyhq.com/pilgrim/83bb0389-0bac-44fa-8fce-cd8e1e1b8fe5",
+          "postedAt": "2026-09-23T13:01:25.774+00:00",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "1f51ba3a-cca3-41ef-8a8f-a56651cc78d5",
+          "source": "ashby",
+          "title": "Government Ops Lead",
+          "team": "Government",
+          "location": "Los Angeles, CA",
+          "url": "https://jobs.ashbyhq.com/pilgrim/1f51ba3a-cca3-41ef-8a8f-a56651cc78d5",
+          "postedAt": "2026-09-23T12:59:32.973+00:00",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "6e014dc9-deb6-4c5b-85ac-015f2e8c0cff",
+          "source": "ashby",
+          "title": "Government Relations Lead",
+          "team": "Government",
+          "location": "Washington, D.C.",
+          "url": "https://jobs.ashbyhq.com/pilgrim/6e014dc9-deb6-4c5b-85ac-015f2e8c0cff",
+          "postedAt": "2026-09-23T13:00:25.274+00:00",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "0f9bd015-a750-4036-85ea-ae2cf7e9eb6d",
+          "source": "ashby",
+          "title": "Pathfinder",
+          "team": "Other",
+          "location": "Los Angeles, CA",
+          "url": "https://jobs.ashbyhq.com/pilgrim/0f9bd015-a750-4036-85ea-ae2cf7e9eb6d",
+          "postedAt": "2026-09-23T13:01:46.306+00:00",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        }
+      ],
+      "provenance": "HR Contact Sheet (https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240) + ashby public ATS",
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240",
+      "retrievedAt": "2026-12-07T05:16:42.065Z",
+      "supportingSnippet": "Pilgrim (discoverpilgrim.com) — ashby:pilgrim (15 open roles)",
+      "founders": [
+        {
+          "id": "hr-niyati-kale-discoverpilgrim-com",
+          "name": "Niyati Kale",
+          "role": "Senior Executive Human Resources",
+          "roleType": "hr",
+          "bio": "Talent Strategist &  Culture Champion | HR at Pilgrim | Engaging Teams, Empowering Careers",
+          "provenance": "HR Contact Sheet (https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240)",
+          "sourceUrl": "https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240",
+          "retrievedAt": "2026-12-07T05:16:42.065Z",
+          "supportingSnippet": "Niyati Kale — Senior Executive Human Resources (niyati.kale@discoverpilgrim.com)",
+          "facts": [
+            {
+              "id": "ff-hr-niyati-kale-discoverpilgrim-com-sector",
+              "kind": "interest",
+              "value": "HealthTech",
+              "source": "https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240"
+            }
+          ],
+          "email": {
+            "address": "niyati.kale@discoverpilgrim.com",
+            "status": "published",
+            "confidence": 95,
+            "method": "hr_contact_sheet"
+          }
+        },
+        {
+          "id": "hr-konark-gaur-discoverpilgrim-com",
+          "name": "Konark Gaur",
+          "role": "Chief Marketing & Commercial Officer",
+          "roleType": "hr",
+          "bio": "Chief Marketing & Commercial Officer @ Pilgrim | Marico | Sebamed | General Mills | Nestle | Growth, Brand, P&L",
+          "provenance": "HR Contact Sheet (https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240)",
+          "sourceUrl": "https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240",
+          "retrievedAt": "2026-12-07T05:16:42.065Z",
+          "supportingSnippet": "Konark Gaur — Chief Marketing & Commercial Officer (konark.gaur@discoverpilgrim.com)",
+          "facts": [
+            {
+              "id": "ff-hr-konark-gaur-discoverpilgrim-com-sector",
+              "kind": "interest",
+              "value": "HealthTech",
+              "source": "https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240"
+            }
+          ],
+          "email": {
+            "address": "konark.gaur@discoverpilgrim.com",
+            "status": "published",
+            "confidence": 95,
+            "method": "hr_contact_sheet"
+          }
+        },
+        {
+          "id": "hr-anusha-iyer-discoverpilgrim-com",
+          "name": "Anusha Iyer",
+          "role": "HR Manager- CoE",
+          "roleType": "hr",
+          "bio": "Manager- CoE (HR) @ Pilgrim | Talent Management | Performance | Rewards | Culture | L&D",
+          "provenance": "HR Contact Sheet (https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240)",
+          "sourceUrl": "https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240",
+          "retrievedAt": "2026-12-07T05:16:42.065Z",
+          "supportingSnippet": "Anusha Iyer — HR Manager- CoE (anusha.iyer@discoverpilgrim.com)",
+          "facts": [
+            {
+              "id": "ff-hr-anusha-iyer-discoverpilgrim-com-sector",
+              "kind": "interest",
+              "value": "HealthTech",
+              "source": "https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240"
+            }
+          ],
+          "email": {
+            "address": "anusha.iyer@discoverpilgrim.com",
+            "status": "published",
+            "confidence": 95,
+            "method": "hr_contact_sheet"
+          }
+        }
+      ]
+    },
+    {
+      "id": "st-staybloom-com",
+      "name": "Bloom",
+      "domain": "staybloom.com",
+      "website": "http://www.staybloom.com",
+      "description": "Bloom — Climate company (Mumbai) with 12 live open roles and verified HR contact(s).",
+      "sector": "Climate",
+      "stage": "Growth",
+      "fundingPublic": "Founded 2011",
+      "city": "Mumbai",
+      "techStack": [],
+      "catalogStatus": "active",
+      "atsBoard": {
+        "provider": "lever",
+        "boardId": "bloom"
+      },
+      "openRoles": [
+        {
+          "externalId": "a206bbd0-cd76-40f9-82ec-b36217c09649",
+          "source": "lever",
+          "title": "Director of Brand & Social | Poppy & Peonies",
+          "team": "Poppy & Peonies",
+          "location": "Remote Role",
+          "url": "https://jobs.lever.co/bloom/a206bbd0-cd76-40f9-82ec-b36217c09649",
+          "postedAt": "2025-10-14T15:21:00.971Z",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "9901ce9c-47ab-44d4-9e97-fe090a5829a1",
+          "source": "lever",
+          "title": "Director of Ecommerce | Poppy & Peonies",
+          "team": "Poppy & Peonies",
+          "location": "Remote Role",
+          "url": "https://jobs.lever.co/bloom/9901ce9c-47ab-44d4-9e97-fe090a5829a1",
+          "postedAt": "2026-05-15T15:46:54.567Z",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "94c95636-c1f4-45ae-b543-a794436e0550",
+          "source": "lever",
+          "title": "Director of Planning | Poppy & Peonies",
+          "team": "Poppy & Peonies",
+          "location": "Remote",
+          "url": "https://jobs.lever.co/bloom/94c95636-c1f4-45ae-b543-a794436e0550",
+          "postedAt": "2026-11-11T16:30:10.558Z",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "054abcad-8fb1-466e-b911-e33f1f503813",
+          "source": "lever",
+          "title": "Ecommerce Manager | Poppy & Peonies",
+          "team": "Poppy & Peonies",
+          "location": "Remote,",
+          "url": "https://jobs.lever.co/bloom/054abcad-8fb1-466e-b911-e33f1f503813",
+          "postedAt": "2026-11-25T16:11:54.193Z",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "9e9a3ccd-5cd0-4728-a811-8405fde1d13a",
+          "source": "lever",
+          "title": "Event Manager | The Forum",
+          "team": "The Forum",
+          "location": "Vancouver",
+          "url": "https://jobs.lever.co/bloom/9e9a3ccd-5cd0-4728-a811-8405fde1d13a",
+          "postedAt": "2026-11-27T17:23:36.984Z",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "92d2d8b8-f069-4632-b438-97da579beb68",
+          "source": "lever",
+          "title": "Print & Textile Designer",
+          "team": "Poppy & Peonies",
+          "location": "Remote Role",
+          "url": "https://jobs.lever.co/bloom/92d2d8b8-f069-4632-b438-97da579beb68",
+          "postedAt": "2026-11-27T19:08:50.459Z",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "756be723-5ccc-411f-9cd5-d0dac1d9955c",
+          "source": "lever",
+          "title": "Senior Merchant | Poppy & Peonies",
+          "team": "Poppy & Peonies",
+          "location": "Remote Role",
+          "url": "https://jobs.lever.co/bloom/756be723-5ccc-411f-9cd5-d0dac1d9955c",
+          "postedAt": "2026-12-02T17:57:04.317Z",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "4c84ca27-5772-4d9d-814f-0e695e0e88ae",
+          "source": "lever",
+          "title": "Social Content Lead | Poppy & Peonies",
+          "team": "Poppy & Peonies",
+          "location": "Remote Role",
+          "url": "https://jobs.lever.co/bloom/4c84ca27-5772-4d9d-814f-0e695e0e88ae",
+          "postedAt": "2026-11-26T15:24:40.225Z",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "72d05d6c-1bd9-4ead-9d74-3f0fbdb5164f",
+          "source": "lever",
+          "title": "SØTT | Chief Tasting Officer",
+          "team": "SØTT",
+          "location": "Reykjavík",
+          "url": "https://jobs.lever.co/bloom/72d05d6c-1bd9-4ead-9d74-3f0fbdb5164f",
+          "postedAt": "2026-12-04T19:11:22.607Z",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "68e5e241-3624-4262-a667-2d9a93a7eec2",
+          "source": "lever",
+          "title": "SØTT | Sweet Sommelier",
+          "team": "SØTT",
+          "location": "Reykjavík",
+          "url": "https://jobs.lever.co/bloom/68e5e241-3624-4262-a667-2d9a93a7eec2",
+          "postedAt": "2026-11-13T21:56:35.684Z",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "fc67790a-1b8a-4c5c-b77b-e103bd693fb7",
+          "source": "lever",
+          "title": "VP of Growth| Poppy & Peonies",
+          "team": "Poppy & Peonies",
+          "location": "Remote Role",
+          "url": "https://jobs.lever.co/bloom/fc67790a-1b8a-4c5c-b77b-e103bd693fb7",
+          "postedAt": "2026-08-24T20:47:42.560Z",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "6edfc1ef-c19e-4de1-8f6c-d256c063bc44",
+          "source": "lever",
+          "title": "VP of Marketing | Poppy & Peonies",
+          "team": "Poppy & Peonies",
+          "location": "Remote Role",
+          "url": "https://jobs.lever.co/bloom/6edfc1ef-c19e-4de1-8f6c-d256c063bc44",
+          "postedAt": "2025-10-14T15:02:41.577Z",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        }
+      ],
+      "provenance": "HR Contact Sheet (https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240) + lever public ATS",
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240",
+      "retrievedAt": "2026-12-07T05:16:42.065Z",
+      "supportingSnippet": "Bloom (staybloom.com) — lever:bloom (12 open roles)",
+      "founders": [
+        {
+          "id": "hr-rohit-chalwadi-staybloom-com",
+          "name": "Rohit Chalwadi",
+          "role": "Assistant Manager - Talent Acquisition",
+          "roleType": "hr",
+          "bio": "Assistant Manager - Talent Acquisition, Bloom Hotels || Ex Devyani International Limited || Ex Big Basket || Ex Flipkart || Ex L&T & TATA",
+          "provenance": "HR Contact Sheet (https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240)",
+          "sourceUrl": "https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240",
+          "retrievedAt": "2026-12-07T05:16:42.065Z",
+          "supportingSnippet": "Rohit Chalwadi — Assistant Manager - Talent Acquisition (rohit.chalwadi@staybloom.com)",
+          "facts": [
+            {
+              "id": "ff-hr-rohit-chalwadi-staybloom-com-sector",
+              "kind": "interest",
+              "value": "Climate",
+              "source": "https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240"
+            }
+          ],
+          "email": {
+            "address": "rohit.chalwadi@staybloom.com",
+            "status": "published",
+            "confidence": 95,
+            "method": "hr_contact_sheet"
+          }
+        },
+        {
+          "id": "hr-bisu-middya-staybloom-com",
+          "name": "Bisu Middya",
+          "role": "Assistant Manager Human Resources",
+          "roleType": "hr",
+          "bio": "Human Resources Assistant Manager || Helping People Providing Hospitality Jobs ll Ex Placement Officer DDGKUY/PBSSD/PMKVY/NGO ll Passion to Learn ll Connect for Hospitality Jobs ll Sourcing Strategies ll",
+          "provenance": "HR Contact Sheet (https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240)",
+          "sourceUrl": "https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240",
+          "retrievedAt": "2026-12-07T05:16:42.065Z",
+          "supportingSnippet": "Bisu Middya — Assistant Manager Human Resources (bisu.middya@staybloom.com)",
+          "facts": [
+            {
+              "id": "ff-hr-bisu-middya-staybloom-com-sector",
+              "kind": "interest",
+              "value": "Climate",
+              "source": "https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240"
+            }
+          ],
+          "email": {
+            "address": "bisu.middya@staybloom.com",
+            "status": "published",
+            "confidence": 95,
+            "method": "hr_contact_sheet"
+          }
+        },
+        {
+          "id": "hr-gabriel-osifo-whiskey-staybloom-com",
+          "name": "Gabriel Osifo-Whiskey",
+          "role": "Talent Lead",
+          "roleType": "hr",
+          "bio": "Human Resource Professional | HR Generalist",
+          "provenance": "HR Contact Sheet (https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240)",
+          "sourceUrl": "https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240",
+          "retrievedAt": "2026-12-07T05:16:42.065Z",
+          "supportingSnippet": "Gabriel Osifo-Whiskey — Talent Lead (gabriel.osifo-whiskey@staybloom.com)",
+          "facts": [
+            {
+              "id": "ff-hr-gabriel-osifo-whiskey-staybloom-com-sector",
+              "kind": "interest",
+              "value": "Climate",
+              "source": "https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240"
+            }
+          ],
+          "email": {
+            "address": "gabriel.osifo-whiskey@staybloom.com",
+            "status": "published",
+            "confidence": 95,
+            "method": "hr_contact_sheet"
+          }
+        }
+      ]
+    },
+    {
+      "id": "st-zolostays-com",
+      "name": "Zolo",
+      "domain": "zolostays.com",
+      "website": "http://www.zolostays.com",
+      "description": "Zolo — Logistics company (Bengaluru) with 1 live open roles and verified HR contact(s).",
+      "sector": "Logistics",
+      "stage": "Growth",
+      "fundingPublic": "Founded 2015",
+      "city": "Bengaluru",
+      "techStack": [],
+      "catalogStatus": "active",
+      "atsBoard": {
+        "provider": "greenhouse",
+        "boardId": "zolo"
+      },
+      "openRoles": [
+        {
+          "externalId": "4532804009",
+          "source": "greenhouse",
+          "title": "Compliance Officer",
+          "team": "General",
+          "location": "Toronto, Ontario, Canada",
+          "url": "https://job-boards.greenhouse.io/zolo/jobs/4532804009",
+          "postedAt": "2026-12-03T14:47:02-05:00",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        }
+      ],
+      "provenance": "HR Contact Sheet (https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240) + greenhouse public ATS",
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240",
+      "retrievedAt": "2026-12-07T05:16:42.065Z",
+      "supportingSnippet": "Zolo (zolostays.com) — greenhouse:zolo (1 open roles)",
+      "founders": [
+        {
+          "id": "hr-yash-k-zolostays-com",
+          "name": "Yash Khandelwal",
+          "role": "Associate Manager - Talent Acquistion",
+          "roleType": "hr",
+          "bio": "Lead Talent Acquistion at Zolostays | Leadership | Stakeholder Management",
+          "provenance": "HR Contact Sheet (https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240)",
+          "sourceUrl": "https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240",
+          "retrievedAt": "2026-12-07T05:16:42.065Z",
+          "supportingSnippet": "Yash Khandelwal — Associate Manager - Talent Acquistion (yash.k@zolostays.com)",
+          "facts": [
+            {
+              "id": "ff-hr-yash-k-zolostays-com-sector",
+              "kind": "interest",
+              "value": "Logistics",
+              "source": "https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240"
+            }
+          ],
+          "email": {
+            "address": "yash.k@zolostays.com",
+            "status": "published",
+            "confidence": 95,
+            "method": "hr_contact_sheet"
+          }
+        },
+        {
+          "id": "hr-amit-zolostays-com",
+          "name": "Amit Dixit",
+          "role": "Chief Technology Officer",
+          "roleType": "hr",
+          "bio": "Chief Technology Officer at Zolo",
+          "provenance": "HR Contact Sheet (https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240)",
+          "sourceUrl": "https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240",
+          "retrievedAt": "2026-12-07T05:16:42.065Z",
+          "supportingSnippet": "Amit Dixit — Chief Technology Officer (amit@zolostays.com)",
+          "facts": [
+            {
+              "id": "ff-hr-amit-zolostays-com-sector",
+              "kind": "interest",
+              "value": "Logistics",
+              "source": "https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240"
+            }
+          ],
+          "email": {
+            "address": "amit@zolostays.com",
+            "status": "published",
+            "confidence": 95,
+            "method": "hr_contact_sheet"
+          }
+        },
+        {
+          "id": "hr-pragati-s-zolostays-com",
+          "name": "Pragati Singh",
+          "role": "Senior Associate Talent Acquisition",
+          "roleType": "hr",
+          "bio": "Senior Associate Talent Acquisition | Zolostays | Ex - Vodafone Idea | Ex- L&T |",
+          "provenance": "HR Contact Sheet (https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240)",
+          "sourceUrl": "https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240",
+          "retrievedAt": "2026-12-07T05:16:42.065Z",
+          "supportingSnippet": "Pragati Singh — Senior Associate Talent Acquisition (pragati.s@zolostays.com)",
+          "facts": [
+            {
+              "id": "ff-hr-pragati-s-zolostays-com-sector",
+              "kind": "interest",
+              "value": "Logistics",
+              "source": "https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240"
+            }
+          ],
+          "email": {
+            "address": "pragati.s@zolostays.com",
+            "status": "published",
+            "confidence": 95,
+            "method": "hr_contact_sheet"
+          }
+        }
+      ]
+    },
+    {
+      "id": "st-stage-in",
+      "name": "STAGE",
+      "domain": "stage.in",
+      "website": "http://www.stage.in",
+      "description": "STAGE — Consumer company (Gurugram) with 25 live open roles and verified HR contact(s).",
+      "sector": "Consumer",
+      "stage": "Series A/B",
+      "fundingPublic": "Founded 2019",
+      "city": "Gurugram",
+      "techStack": [],
+      "catalogStatus": "active",
+      "atsBoard": {
+        "provider": "greenhouse",
+        "boardId": "stage"
+      },
+      "openRoles": [
+        {
+          "externalId": "6248444004",
+          "source": "greenhouse",
+          "title": "Actuarial - Model Development and Production - Associate",
+          "team": "General",
+          "location": "Boston; Des Moines",
+          "url": "https://www.kkr.com/careers/career-opportunities/post?gh_jid=6248444004",
+          "postedAt": "2026-12-04T15:16:45-05:00",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "6251185004",
+          "source": "greenhouse",
+          "title": "Actuarial - Valuation - Associate",
+          "team": "General",
+          "location": "Boston",
+          "url": "https://www.kkr.com/careers/career-opportunities/post?gh_jid=6251185004",
+          "postedAt": "2026-12-02T05:39:52-05:00",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "6262304004",
+          "source": "greenhouse",
+          "title": "AI Engineer - AI, Data & Platforms - Assistant Vice President/Vice President",
+          "team": "General",
+          "location": "Gurugram",
+          "url": "https://www.kkr.com/careers/career-opportunities/post?gh_jid=6262304004",
+          "postedAt": "2026-12-02T05:39:52-05:00",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "6221218004",
+          "source": "greenhouse",
+          "title": "AI Engineer – Technology – VP",
+          "team": "General",
+          "location": "Dublin",
+          "url": "https://www.kkr.com/careers/career-opportunities/post?gh_jid=6221218004",
+          "postedAt": "2026-12-02T05:39:52-05:00",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "4021306004",
+          "source": "greenhouse",
+          "title": "Americas Experienced Talent Community",
+          "team": "General",
+          "location": "Americas",
+          "url": "https://www.kkr.com/careers/career-opportunities/post?gh_jid=4021306004",
+          "postedAt": "2026-12-02T05:39:52-05:00",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "4021324004",
+          "source": "greenhouse",
+          "title": "APAC Experienced Talent Community",
+          "team": "General",
+          "location": "APAC",
+          "url": "https://www.kkr.com/careers/career-opportunities/post?gh_jid=4021324004",
+          "postedAt": "2026-12-02T05:39:52-05:00",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "6266235004",
+          "source": "greenhouse",
+          "title": "Associate, Actuary",
+          "team": "General",
+          "location": "Bermuda",
+          "url": "https://www.kkr.com/careers/career-opportunities/post?gh_jid=6266235004",
+          "postedAt": "2026-12-02T05:39:52-05:00",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "6277539004",
+          "source": "greenhouse",
+          "title": "Associate Actuary, Insurance Risk Modeling",
+          "team": "General",
+          "location": "New York, New York, United States",
+          "url": "https://www.kkr.com/careers/career-opportunities/post?gh_jid=6277539004",
+          "postedAt": "2026-12-02T10:34:33-05:00",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "6277528004",
+          "source": "greenhouse",
+          "title": "Associate Actuary, Insurance Risk Modeling",
+          "team": "General",
+          "location": "Des Moines",
+          "url": "https://www.kkr.com/careers/career-opportunities/post?gh_jid=6277528004",
+          "postedAt": "2026-12-02T10:34:58-05:00",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "5977229004",
+          "source": "greenhouse",
+          "title": "Associate, Insurance Strategy and M&A Team",
+          "team": "General",
+          "location": "New York, New York, United States",
+          "url": "https://www.kkr.com/careers/career-opportunities/post?gh_jid=5977229004",
+          "postedAt": "2026-12-02T05:39:52-05:00",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "6210691004",
+          "source": "greenhouse",
+          "title": "Brand Strategist, Marketing - Vice President",
+          "team": "General",
+          "location": "Boston",
+          "url": "https://www.kkr.com/careers/career-opportunities/post?gh_jid=6210691004",
+          "postedAt": "2026-12-02T05:39:52-05:00",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "6217086004",
+          "source": "greenhouse",
+          "title": "Capstone Human Capital Center - Principal",
+          "team": "General",
+          "location": "New York, New York, United States",
+          "url": "https://www.kkr.com/careers/career-opportunities/post?gh_jid=6217086004",
+          "postedAt": "2026-12-02T05:39:52-05:00",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "6229669004",
+          "source": "greenhouse",
+          "title": "Chief of Staff – Individual Markets - Director",
+          "team": "General",
+          "location": "Des Moines; New York, New York, United States; Wayne",
+          "url": "https://www.kkr.com/careers/career-opportunities/post?gh_jid=6229669004",
+          "postedAt": "2026-12-02T05:39:52-05:00",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "6007433004",
+          "source": "greenhouse",
+          "title": "Client Care Advocate 1",
+          "team": "General",
+          "location": "Multiple Offices ",
+          "url": "https://www.kkr.com/careers/career-opportunities/post?gh_jid=6007433004",
+          "postedAt": "2026-12-02T05:39:52-05:00",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "6240453004",
+          "source": "greenhouse",
+          "title": "Client Reporting - Operations - Senior Analyst",
+          "team": "General",
+          "location": "Dublin",
+          "url": "https://www.kkr.com/careers/career-opportunities/post?gh_jid=6240453004",
+          "postedAt": "2026-12-02T05:39:52-05:00",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "5792739004",
+          "source": "greenhouse",
+          "title": "C&M - US Credit Solutions Group (Private Credit/Direct Lending) - Associate/Analyst",
+          "team": "General",
+          "location": "New York, New York, United States",
+          "url": "https://www.kkr.com/careers/career-opportunities/post?gh_jid=5792739004",
+          "postedAt": "2026-12-02T05:39:52-05:00",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "6231850004",
+          "source": "greenhouse",
+          "title": "Co-Investments & Partnerships - Associate / Principal",
+          "team": "General",
+          "location": "London, England, United Kingdom",
+          "url": "https://www.kkr.com/careers/career-opportunities/post?gh_jid=6231850004",
+          "postedAt": "2026-12-02T05:39:52-05:00",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "6255433004",
+          "source": "greenhouse",
+          "title": "Communications - EMEA Wealth - Assistant Vice President",
+          "team": "General",
+          "location": "London, England, United Kingdom",
+          "url": "https://www.kkr.com/careers/career-opportunities/post?gh_jid=6255433004",
+          "postedAt": "2026-12-02T05:39:52-05:00",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "6123358004",
+          "source": "greenhouse",
+          "title": "Communications - Insurance Lead - Principal",
+          "team": "General",
+          "location": "New York, New York, United States",
+          "url": "https://www.kkr.com/careers/career-opportunities/post?gh_jid=6123358004",
+          "postedAt": "2026-12-02T05:39:52-05:00",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "6271107004",
+          "source": "greenhouse",
+          "title": "Company Secretary – Legal – Senior Analyst",
+          "team": "General",
+          "location": "Dublin",
+          "url": "https://www.kkr.com/careers/career-opportunities/post?gh_jid=6271107004",
+          "postedAt": "2026-12-02T05:39:52-05:00",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "6225110004",
+          "source": "greenhouse",
+          "title": "Compliance - Financial Crimes Officer - Principal",
+          "team": "General",
+          "location": "Boston",
+          "url": "https://www.kkr.com/careers/career-opportunities/post?gh_jid=6225110004",
+          "postedAt": "2026-12-02T05:39:52-05:00",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "6119771004",
+          "source": "greenhouse",
+          "title": "Corporate Services and Real Estate - Global Security and Operational Resilience - Principal",
+          "team": "General",
+          "location": "Boston",
+          "url": "https://www.kkr.com/careers/career-opportunities/post?gh_jid=6119771004",
+          "postedAt": "2026-12-02T05:39:52-05:00",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "6264868004",
+          "source": "greenhouse",
+          "title": "Data Engineer - Assistant Vice President",
+          "team": "General",
+          "location": "Gurugram",
+          "url": "https://www.kkr.com/careers/career-opportunities/post?gh_jid=6264868004",
+          "postedAt": "2026-12-02T05:39:52-05:00",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "6264863004",
+          "source": "greenhouse",
+          "title": "Data Engineer - Principal",
+          "team": "General",
+          "location": "Gurugram",
+          "url": "https://www.kkr.com/careers/career-opportunities/post?gh_jid=6264863004",
+          "postedAt": "2026-12-02T05:39:52-05:00",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "6092632004",
+          "source": "greenhouse",
+          "title": "Data Operations - Distribution Data Enablement Lead",
+          "team": "General",
+          "location": "New York, New York, United States",
+          "url": "https://www.kkr.com/careers/career-opportunities/post?gh_jid=6092632004",
+          "postedAt": "2026-12-02T05:39:52-05:00",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        }
+      ],
+      "provenance": "HR Contact Sheet (https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240) + greenhouse public ATS",
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240",
+      "retrievedAt": "2026-12-07T05:16:42.065Z",
+      "supportingSnippet": "STAGE (stage.in) — greenhouse:stage (25 open roles)",
+      "founders": [
+        {
+          "id": "hr-akriti-stage-in",
+          "name": "Akriti Kaushik",
+          "role": "Senior Executive- People & Culture",
+          "roleType": "hr",
+          "bio": "Human Resource || Senior Executive",
+          "provenance": "HR Contact Sheet (https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240)",
+          "sourceUrl": "https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240",
+          "retrievedAt": "2026-12-07T05:16:42.065Z",
+          "supportingSnippet": "Akriti Kaushik — Senior Executive- People & Culture (akriti@stage.in)",
+          "facts": [
+            {
+              "id": "ff-hr-akriti-stage-in-sector",
+              "kind": "interest",
+              "value": "Consumer",
+              "source": "https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240"
+            }
+          ],
+          "email": {
+            "address": "akriti@stage.in",
+            "status": "published",
+            "confidence": 95,
+            "method": "hr_contact_sheet"
+          }
+        },
+        {
+          "id": "hr-nisha-stage-in",
+          "name": "Nisha Ali",
+          "role": "Sr. Manager - People & Culture",
+          "roleType": "hr",
+          "bio": "People & Culture @ Stage OTT | Ex-Mensa Brands | Ex-Times Internet | Ex-Byjus | Ex-TravelTriangle",
+          "provenance": "HR Contact Sheet (https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240)",
+          "sourceUrl": "https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240",
+          "retrievedAt": "2026-12-07T05:16:42.065Z",
+          "supportingSnippet": "Nisha Ali — Sr. Manager - People & Culture (nisha@stage.in)",
+          "facts": [
+            {
+              "id": "ff-hr-nisha-stage-in-sector",
+              "kind": "interest",
+              "value": "Consumer",
+              "source": "https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240"
+            }
+          ],
+          "email": {
+            "address": "nisha@stage.in",
+            "status": "published",
+            "confidence": 95,
+            "method": "hr_contact_sheet"
+          }
+        },
+        {
+          "id": "hr-danish-stage-in",
+          "name": "Mohd Danish",
+          "role": "Performance Marketing Head - Rajasthan",
+          "roleType": "hr",
+          "bio": "Performance Marketer | $100M+ Ad Spend Managed | Driving Scalable Growth & Profitable ROAS for Nearly a Decade",
+          "provenance": "HR Contact Sheet (https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240)",
+          "sourceUrl": "https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240",
+          "retrievedAt": "2026-12-07T05:16:42.065Z",
+          "supportingSnippet": "Mohd Danish — Performance Marketing Head - Rajasthan (danish@stage.in)",
+          "facts": [
+            {
+              "id": "ff-hr-danish-stage-in-sector",
+              "kind": "interest",
+              "value": "Consumer",
+              "source": "https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240"
+            }
+          ],
+          "email": {
+            "address": "danish@stage.in",
+            "status": "published",
+            "confidence": 95,
+            "method": "hr_contact_sheet"
+          }
+        }
+      ]
+    },
+    {
+      "id": "st-onescore-app",
+      "name": "FPL Technologies",
+      "domain": "onescore.app",
+      "website": "https://onescore.app",
+      "description": "FPL Technologies — Consumer company (Bengaluru) with 4 live open roles and verified HR contact(s).",
+      "sector": "Consumer",
+      "stage": "Series A/B",
+      "fundingPublic": "Founded 2019",
+      "city": "Bengaluru",
+      "techStack": [],
+      "catalogStatus": "active",
+      "atsBoard": {
+        "provider": "ashby",
+        "boardId": "fpl"
+      },
+      "openRoles": [
+        {
+          "externalId": "9849a1e1-8097-4e57-9172-b151729cd69a",
+          "source": "ashby",
+          "title": "Create your own role",
+          "team": "Member of Technical Staff",
+          "location": "Palo Alto",
+          "url": "https://jobs.ashbyhq.com/fpl/9849a1e1-8097-4e57-9172-b151729cd69a",
+          "postedAt": "2026-11-17T13:19:23.183+00:00",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "e6656d2a-1fb2-4132-b16d-671672a2b87f",
+          "source": "ashby",
+          "title": "Research Engineer/Scientist, Human-Computer Interaction",
+          "team": "Member of Technical Staff",
+          "location": "Palo Alto",
+          "url": "https://jobs.ashbyhq.com/fpl/e6656d2a-1fb2-4132-b16d-671672a2b87f",
+          "postedAt": "2026-11-18T22:37:55.857+00:00",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "74f03df9-a788-483c-a4f5-3679010c376c",
+          "source": "ashby",
+          "title": "Research Engineer/Scientist, Infrastructure",
+          "team": "Member of Technical Staff",
+          "location": "Palo Alto",
+          "url": "https://jobs.ashbyhq.com/fpl/74f03df9-a788-483c-a4f5-3679010c376c",
+          "postedAt": "2026-11-16T11:24:43.735+00:00",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        },
+        {
+          "externalId": "236f15f2-4234-4aaa-b99b-bf94f8c9f711",
+          "source": "ashby",
+          "title": "Head of Product",
+          "team": "Member of Technical Staff",
+          "location": "Palo Alto",
+          "url": "https://jobs.ashbyhq.com/fpl/236f15f2-4234-4aaa-b99b-bf94f8c9f711",
+          "postedAt": "2026-12-06T09:54:14.034+00:00",
+          "firstSeen": "2026-12-07T05:16:42.065Z",
+          "lastSeen": "2026-12-07T05:16:42.065Z",
+          "status": "open"
+        }
+      ],
+      "provenance": "HR Contact Sheet (https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240) + ashby public ATS",
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240",
+      "retrievedAt": "2026-12-07T05:16:42.065Z",
+      "supportingSnippet": "FPL Technologies (onescore.app) — ashby:fpl (4 open roles)",
+      "founders": [
+        {
+          "id": "hr-megha-hp-onescore-app",
+          "name": "Megha Hp",
+          "role": "Human Resources Business Partner",
+          "roleType": "hr",
+          "bio": "Human Resources Business Partner",
+          "provenance": "HR Contact Sheet (https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240)",
+          "sourceUrl": "https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240",
+          "retrievedAt": "2026-12-07T05:16:42.065Z",
+          "supportingSnippet": "Megha Hp — Human Resources Business Partner (megha.hp@onescore.app)",
+          "facts": [
+            {
+              "id": "ff-hr-megha-hp-onescore-app-sector",
+              "kind": "interest",
+              "value": "Consumer",
+              "source": "https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240"
+            }
+          ],
+          "email": {
+            "address": "megha.hp@onescore.app",
+            "status": "published",
+            "confidence": 95,
+            "method": "hr_contact_sheet"
+          }
+        },
+        {
+          "id": "hr-akhilesh-wandhare-onescore-app",
+          "name": "Akhilesh Wandhare",
+          "role": "Team lead -HRBP",
+          "roleType": "hr",
+          "bio": "HRBP |FPL Technologies| Mahindra Group | ICICI Bank | IIT KHARAGPUR",
+          "provenance": "HR Contact Sheet (https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240)",
+          "sourceUrl": "https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240",
+          "retrievedAt": "2026-12-07T05:16:42.065Z",
+          "supportingSnippet": "Akhilesh Wandhare — Team lead -HRBP (akhilesh.wandhare@onescore.app)",
+          "facts": [
+            {
+              "id": "ff-hr-akhilesh-wandhare-onescore-app-sector",
+              "kind": "interest",
+              "value": "Consumer",
+              "source": "https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240"
+            }
+          ],
+          "email": {
+            "address": "akhilesh.wandhare@onescore.app",
+            "status": "published",
+            "confidence": 95,
+            "method": "hr_contact_sheet"
+          }
+        },
+        {
+          "id": "hr-sukanya-paul-onescore-app",
+          "name": "Sukanya Paul",
+          "role": "Lead - Talent Acquisition (Lateral and Campus Hiring)",
+          "roleType": "hr",
+          "bio": "Hiring for Engineers, Product Managers and Collections @FPL Technologies (One Card) | NMIMS Mumbai MBA-HR '22 | Dean's List Honoree",
+          "provenance": "HR Contact Sheet (https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240)",
+          "sourceUrl": "https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240",
+          "retrievedAt": "2026-12-07T05:16:42.065Z",
+          "supportingSnippet": "Sukanya Paul — Lead - Talent Acquisition (Lateral and Campus Hiring) (sukanya.paul@onescore.app)",
+          "facts": [
+            {
+              "id": "ff-hr-sukanya-paul-onescore-app-sector",
+              "kind": "interest",
+              "value": "Consumer",
+              "source": "https://docs.google.com/spreadsheets/d/1ItFNdah1jXuDc4iZf9a37L736ZJflSB7US9RiDjpp8k/edit?gid=47994240"
+            }
+          ],
+          "email": {
+            "address": "sukanya.paul@onescore.app",
+            "status": "published",
+            "confidence": 95,
+            "method": "hr_contact_sheet"
           }
         }
       ]

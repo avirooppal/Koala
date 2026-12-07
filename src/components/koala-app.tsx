@@ -45,6 +45,7 @@ const STEP_TITLES = [
 ] as const;
 
 const STATUS_BADGE: Record<string, string> = {
+  published: "bg-[#4ade80] text-black",
   verified: "bg-[#4ade80] text-black",
   likely: "bg-[#fde047] text-black",
   guessed: "bg-[#fb923c] text-black",
@@ -548,6 +549,7 @@ export function KoalaApp() {
                 onChange={(e) => setEmailStatusFilter(e.target.value)}
               >
                 <option value="">All Email Status</option>
+                <option value="published">Published (HR Sheet)</option>
                 <option value="verified">Verified</option>
                 <option value="likely">Likely</option>
                 <option value="guessed">Guessed</option>
@@ -780,8 +782,14 @@ export function KoalaApp() {
                     </div>
                     <span className="nb-badge bg-white">{selectedRole.source}</span>
                   </div>
-                  <div className="font-mono text-[11px] text-neutral-700">
-                    Posted: {selectedRole.postedAt ? selectedRole.postedAt.slice(0, 10) : "N/A"} · Last verified: {selectedRole.lastSeen.slice(0, 10)}
+                  <div className="font-mono text-[11px] text-neutral-700 space-y-0.5">
+                    <div>
+                      Posted: {selectedRole.postedAt ? selectedRole.postedAt.slice(0, 10) : "N/A"} · Last verified: {selectedRole.lastSeen.slice(0, 10)}
+                    </div>
+                    <div>
+                      Contact ({selectedEntry.founder.role}):{" "}
+                      <strong>{selectedEntry.founder.name}</strong> &lt;{selectedEntry.founder.email.address}&gt; ({selectedEntry.founder.email.status})
+                    </div>
                   </div>
                   <div className="flex flex-wrap gap-2">
                     <a
