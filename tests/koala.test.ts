@@ -246,7 +246,7 @@ describe("browser core engine (CV auto-fill, open-role matching, playbook valida
 
     const match = scoreMatchInBrowser(profile, facts, startup, founder);
     expect(match.passedFit).toBe(true);
-    expect(match.reasons.some((r) => r.label.includes("Backend Python Engineer"))).toBe(true);
+    expect(match.reasons.some((r) => r.label === "Python")).toBe(true);
 
     // Non-matching CV must return passedFit: false (never shown)
     const noMatch = scoreMatchInBrowser(
@@ -256,6 +256,15 @@ describe("browser core engine (CV auto-fill, open-role matching, playbook valida
       founder
     );
     expect(noMatch.passedFit).toBe(false);
+
+    // Stop-word check: "Audio Engineer" must NOT match "AI Engineer"
+    const audioMatch = scoreMatchInBrowser(
+      { ...profile, targetRole: "AI Engineer", interests: "AI/ML" },
+      [{ id: "u10", kind: "skill", value: "LLM", source: "CV" }],
+      { ...startup, openRoles: [{ ...startup.openRoles[0], title: "Audio Engineer", team: "Sound" }] },
+      founder
+    );
+    expect(audioMatch.passedFit).toBe(false);
 
     const draft = composeTemplateInBrowser(profile, facts, startup, founder);
     expect(draft.usedFactIds).toContain("role:ashby:role-1");
