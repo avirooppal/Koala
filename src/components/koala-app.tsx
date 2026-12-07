@@ -15,6 +15,7 @@ import {
   composeTemplateInBrowser,
   extractFactsInBrowser,
   parseCvProfileFields,
+  scoreHrCompanyMatch,
   scoreMatchInBrowser,
   validateDraftInBrowser,
 } from "@/core/engine";
@@ -29,6 +30,7 @@ import {
 import {
   Fact,
   FactKind,
+  HrCompany,
   KoalaLocalState,
   OpenRole,
   ResponseStatus,
@@ -63,6 +65,7 @@ export function KoalaApp() {
   const [state, setState] = useState<KoalaLocalState>(DEFAULT_STATE);
   const [hydrated, setHydrated] = useState(false);
   const [startups, setStartups] = useState<StaticStartup[]>([]);
+  const [hrCompanies, setHrCompanies] = useState<HrCompany[]>([]);
   const [dbGeneratedAt, setDbGeneratedAt] = useState<string>("");
   const [loadingDb, setLoadingDb] = useState(true);
   const [matchTab, setMatchTab] = useState<"jobs" | "hr">("jobs");
@@ -121,6 +124,7 @@ export function KoalaApp() {
       .then((r) => r.json())
       .then((d) => {
         setStartups(d.startups || []);
+        setHrCompanies(d.hrCompanies || []);
         setDbGeneratedAt(d.generatedAt || "");
       })
       .finally(() => setLoadingDb(false));
@@ -151,6 +155,22 @@ export function KoalaApp() {
       })
       .sort((a, b) => b.score - a.score);
   }, [startups, state.profile, state.facts, sectorFilter, cityFilter, searchQ]);
+
+  const matchedHrCompanies = useMemo(() => {
+    return hrCompanies
+      .map((c) => scoreHrCompanyMatch(state.profile, state.facts, c))
+      .filter((item) => {
+        if (!item.passedFit) return false;
+        if (sectorFilter && item.company.sector !== sectorFilter) return false;
+        if (cityFilter && item.company.city !== cityFilter) return false;
+        if (searchQ) {
+          const hay = `${item.company.name} ${item.company.sector} ${item.company.city} ${item.company.contacts.map((x) => x.name).join(" ")}`.toLowerCase();
+          if (!hay.includes(searchQ.toLowerCase())) return false;
+        }
+        return true;
+      })
+      .sort((a, b) => b.score - a.score);
+  }, [hrCompanies, state.profile, state.facts, sectorFilter, cityFilter, searchQ]);
 
   const selectedEntry = useMemo(
     () => rankedPeople.find((p) => p.founder.id === state.selectedFounderId) || null,
@@ -198,26 +218,93 @@ export function KoalaApp() {
     }));
   };
 
+  const handleOpenDraftForHr = (
+    company: HrCompany,
+    contact: HrCompany["contacts"][number]
+  ) => {
+    const fakeStartup: StaticStartup = {
+      id: company.id,
+      name: company.name,
+      domain: company.domain,
+      website: company.website,
+      description: company.description,
+      sector: company.sector,
+      stage: company.foundedYear ? `Founded ${company.foundedYear}` : "Growth",
+      fundingPublic: "",
+      city: company.city,
+      techStack: [],
+      openRoles: [],
+      provenance: "HR Contact Sheet",
+      sourceUrl: company.website,
+      retrievedAt: dbGeneratedAt,
+      supportingSnippet: company.description,
+      founders: [],
+    };
+    const fakeFounder = {
+      id: contact.id,
+      name: contact.name,
+      role: contact.title,
+      roleType: "hr",
+      bio: `${contact.title} at ${company.name}`,
+      provenance: "HR Contact Sheet",
+      sourceUrl: company.website,
+      retrievedAt: dbGeneratedAt,
+      supportingSnippet: contact.email,
+      facts: [],
+      email: {
+        address: contact.email,
+        status: "published" as const,
+        confidence: 95,
+        method: "hr_sheet",
+      },
+    };
+    const composed = composeTemplateInBrowser(
+      state.profile,
+      state.facts,
+      fakeStartup,
+      fakeFounder,
+      null
+    );
+    setState((prev) => ({
+      ...prev,
+      selectedFounderId: contact.id,
+      step: 5,
+      drafts: {
+        ...prev.drafts,
+        [contact.id]: {
+          founderId: contact.id,
+          ...composed,
+          updatedAt: new Date().toISOString(),
+        },
+      },
+      tracker: {
+        ...prev.tracker,
+        [contact.id]: prev.tracker[contact.id] || "Not yet",
+      },
+    }));
+  };
+
   const handleOpenDraft = (explicitRole?: OpenRole | null) => {
     if (!selectedEntry) return;
     handleOpenDraftFor(selectedEntry, explicitRole);
   };
 
   const handleDraftChange = (subject: string, body: string) => {
-    if (!selectedEntry) return;
+    const fid = state.selectedFounderId;
+    if (!fid) return;
     const validation = validateDraftInBrowser(
       body,
       state.facts,
-      selectedEntry.startup.name,
-      selectedEntry.founder.name,
-      selectedEntry.startup.openRoles || []
+      selectedEntry?.startup.name || "",
+      selectedEntry?.founder.name || "",
+      selectedEntry?.startup.openRoles || []
     );
     setState((prev) => ({
       ...prev,
       drafts: {
         ...prev.drafts,
-        [selectedEntry.founder.id]: {
-          founderId: selectedEntry.founder.id,
+        [fid]: {
+          founderId: fid,
           subject,
           body,
           ...validation,
@@ -539,172 +626,188 @@ export function KoalaApp() {
                   <option value="HealthTech">HealthTech</option>
                 </select>
               </div>
-              <span className="font-mono font-bold text-neutral-700">
-                {rankedPeople.length} matching companies · as of {dbGeneratedAt ? dbGeneratedAt.slice(0, 10) : "today"}
+              <span className="font-mono font-bold text-[#111111]">
+                {matchTab === "jobs"
+                  ? `${rankedPeople.length} job matches`
+                  : `${matchedHrCompanies.length} matching companies`}{" "}
+                · as of {dbGeneratedAt ? dbGeneratedAt.slice(0, 10) : "today"}
               </span>
             </div>
           </div>
 
           {loadingDb ? (
-            <div className="nb-card p-6 text-sm font-bold">Loading matches...</div>
-          ) : rankedPeople.length === 0 ? (
-            <div className="nb-card p-8 text-center space-y-3">
-              <div className="text-lg font-black">No matching openings right now</div>
-              <p className="text-xs text-neutral-700">
-                Only companies with open roles that fit your CV skills or target role are shown.
-              </p>
-              <button
-                onClick={() => setStep(2)}
-                className="nb-btn bg-[#fde047] px-4 py-2 text-xs"
-              >
-                ← Edit skills or target role
-              </button>
-            </div>
+            <div className="nb-card p-6 text-sm font-bold text-[#111111]">Loading matches...</div>
           ) : matchTab === "jobs" ? (
-            /* 3-column Job + Founder Match Cards */
-            <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
-              {rankedPeople.map((item) => {
-                const role = item.matchedRole!;
-                const contactLabel = item.founder.roleType === "founder" ? "Founder" : "HR";
-                const displayEmail =
-                  state.localHrUnmask?.[item.startup.domain]?.email ||
-                  item.founder.email.address;
-                return (
-                  <div
-                    key={item.founder.id}
-                    className="nb-card flex flex-col justify-between p-4 bg-white"
-                  >
-                    <div className="space-y-2.5">
-                      <div className="flex items-start justify-between gap-2">
-                        <span className="text-xs font-bold text-neutral-600">
-                          {item.startup.name}
-                        </span>
-                        <span className="nb-badge bg-[#4ade80] shrink-0">
-                          {item.score}% match
-                        </span>
-                      </div>
-
-                      <h3 className="text-base font-black leading-snug">
-                        {role.title}
-                      </h3>
-
-                      <div className="text-xs text-neutral-600">
-                        {role.location || item.startup.city} · {item.startup.sector} · {role.source}
-                      </div>
-
-                      <div className="flex flex-wrap gap-1.5">
-                        <span className="nb-badge bg-[#4ade80]">Your skills fit</span>
-                        {item.reasons.slice(0, 2).map((r, i) => (
-                          <span key={i} className="nb-badge bg-[#fde047]">
-                            {r.label}
-                          </span>
-                        ))}
-                      </div>
-
-                      <div className="border-t border-black/15 pt-2 text-[11px] font-mono text-neutral-700 truncate">
-                        <strong>{contactLabel}:</strong> {item.founder.name} · {displayEmail}
-                      </div>
-                    </div>
-
-                    <div className="mt-4 flex items-center justify-between gap-2 pt-2 border-t border-black/15">
-                      <div className="flex gap-1.5">
-                        <button
-                          onClick={() => handleOpenDraftFor(item, role)}
-                          className="nb-btn bg-[#fde047] px-2.5 py-1 text-xs"
-                        >
-                          Draft Email
-                        </button>
-                        <a
-                          href={role.url}
-                          target="_blank"
-                          rel="noreferrer"
-                          className="nb-btn bg-white px-2.5 py-1 text-xs"
-                        >
-                          Apply ↗
-                        </a>
-                      </div>
-                      <button
-                        onClick={() => {
-                          setSelectedRole(role);
-                          setState((p) => ({
-                            ...p,
-                            selectedFounderId: item.founder.id,
-                            step: 4,
-                          }));
-                        }}
-                        className="text-xs font-bold underline"
-                      >
-                        Details →
-                      </button>
-                    </div>
-                  </div>
-                );
-              })}
-            </div>
-          ) : (
-            /* 3-column HR Contacts Match Cards */
-            <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
-              {rankedPeople
-                .filter((item) => item.founder.roleType === "hr")
-                .map((item) => {
-                  const displayEmail =
-                    state.localHrUnmask?.[item.startup.domain]?.email ||
-                    item.founder.email.address;
+            rankedPeople.length === 0 ? (
+              <div className="nb-card p-8 text-center space-y-3 text-[#111111]">
+                <div className="text-lg font-black">No matching openings right now</div>
+                <p className="text-xs text-neutral-700">
+                  Only companies with open roles that fit your CV skills or target role are shown.
+                </p>
+                <button
+                  onClick={() => setStep(2)}
+                  className="nb-btn bg-[#fde047] px-4 py-2 text-xs text-[#111111]"
+                >
+                  ← Edit skills or target role
+                </button>
+              </div>
+            ) : (
+              /* 3-column Job + Founder Match Cards (OpenLeads Founder Email) */
+              <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
+                {rankedPeople.map((item) => {
+                  const role = item.matchedRole!;
                   return (
                     <div
                       key={item.founder.id}
-                      className="nb-card flex flex-col justify-between p-4 bg-white"
+                      className="nb-card flex flex-col justify-between p-4 bg-white text-[#111111]"
                     >
-                      <div className="space-y-2">
+                      <div className="space-y-2.5">
                         <div className="flex items-start justify-between gap-2">
-                          <span className="text-xs font-bold text-neutral-600">
-                            {item.startup.name} · {item.startup.city}
+                          <span className="text-xs font-bold text-neutral-700">
+                            {item.startup.name}
                           </span>
-                          <span className="nb-badge bg-[#4ade80] shrink-0">
+                          <span className="nb-badge bg-[#4ade80] text-[#111111] shrink-0">
                             {item.score}% match
                           </span>
                         </div>
 
-                        <h3 className="text-base font-black leading-snug">
-                          {item.founder.name}
+                        <h3 className="text-base font-black leading-snug text-[#111111]">
+                          {role.title}
                         </h3>
-                        <p className="text-xs text-neutral-700 line-clamp-2">
-                          {item.founder.role}
-                        </p>
 
-                        <div className="font-mono text-xs font-bold bg-neutral-100 border border-black px-2 py-1 truncate">
-                          {displayEmail}
+                        <div className="text-xs text-neutral-700">
+                          {role.location || item.startup.city} · {item.startup.sector} · {role.source}
                         </div>
 
-                        <div className="text-xs text-neutral-600">
-                          {item.matchingRoles.length} matching role{item.matchingRoles.length === 1 ? "" : "s"} · Top: <strong>{item.matchedRole?.title}</strong>
+                        <div className="flex flex-wrap gap-1.5">
+                          <span className="nb-badge bg-[#4ade80] text-[#111111]">Your skills fit</span>
+                          {item.reasons.slice(0, 2).map((r, i) => (
+                            <span key={i} className="nb-badge bg-[#fde047] text-[#111111]">
+                              {r.label}
+                            </span>
+                          ))}
+                        </div>
+
+                        <div className="border-t border-black/20 pt-2 text-[11px] font-mono text-[#111111] space-y-0.5">
+                          <div className="font-bold truncate">
+                            Founder: {item.founder.name} ({item.founder.role})
+                          </div>
+                          <div className="truncate text-neutral-800">
+                            {item.founder.email.address}
+                          </div>
                         </div>
                       </div>
 
                       <div className="mt-4 flex items-center justify-between gap-2 pt-2 border-t border-black/15">
-                        <button
-                          onClick={() => handleOpenDraftFor(item, item.matchedRole)}
-                          className="nb-btn bg-[#fde047] px-3 py-1 text-xs"
-                        >
-                          Draft Email
-                        </button>
+                        <div className="flex gap-1.5">
+                          <button
+                            onClick={() => handleOpenDraftFor(item, role)}
+                            className="nb-btn bg-[#fde047] text-[#111111] px-2.5 py-1 text-xs"
+                          >
+                            Draft Email
+                          </button>
+                          <a
+                            href={role.url}
+                            target="_blank"
+                            rel="noreferrer"
+                            className="nb-btn bg-white text-[#111111] px-2.5 py-1 text-xs"
+                          >
+                            Apply ↗
+                          </a>
+                        </div>
                         <button
                           onClick={() => {
-                            setSelectedRole(item.matchedRole);
+                            setSelectedRole(role);
                             setState((p) => ({
                               ...p,
                               selectedFounderId: item.founder.id,
                               step: 4,
                             }));
                           }}
-                          className="text-xs font-bold underline"
+                          className="text-xs font-bold underline text-[#111111]"
                         >
-                          All Roles →
+                          Details →
                         </button>
                       </div>
                     </div>
                   );
                 })}
+              </div>
+            )
+          ) : matchedHrCompanies.length === 0 ? (
+            <div className="nb-card p-8 text-center space-y-3 text-[#111111]">
+              <div className="text-lg font-black">No matching companies right now</div>
+              <p className="text-xs text-neutral-700">
+                Add interests (e.g. Fintech, AI/ML, SaaS) or city in your profile to match HR contacts.
+              </p>
+              <button
+                onClick={() => setStep(2)}
+                className="nb-btn bg-[#fde047] px-4 py-2 text-xs text-[#111111]"
+              >
+                ← Edit profile facts
+              </button>
+            </div>
+          ) : (
+            /* 3-column Company-Matched HR Lists (all 330 HR companies matched against CV) */
+            <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
+              {matchedHrCompanies.slice(0, 60).map(({ company, score, reasons }) => (
+                <div
+                  key={company.id}
+                  className="nb-card flex flex-col justify-between p-4 bg-white text-[#111111]"
+                >
+                  <div className="space-y-2.5">
+                    <div className="flex items-start justify-between gap-2">
+                      <span className="text-xs font-bold text-neutral-700">
+                        {company.sector} · {company.city}
+                      </span>
+                      <span className="nb-badge bg-[#4ade80] text-[#111111] shrink-0">
+                        {score}% match
+                      </span>
+                    </div>
+
+                    <h3 className="text-base font-black leading-snug text-[#111111]">
+                      {company.name}
+                    </h3>
+                    <p className="text-xs text-neutral-700 line-clamp-2">
+                      {company.description}
+                    </p>
+
+                    <div className="flex flex-wrap gap-1.5">
+                      {reasons.map((r, i) => (
+                        <span key={i} className="nb-badge bg-[#fde047] text-[#111111]">
+                          {r.label}
+                        </span>
+                      ))}
+                    </div>
+
+                    <div className="border-t border-black/20 pt-2 space-y-1.5">
+                      <div className="text-[11px] font-black uppercase text-neutral-700">
+                        HR Contacts ({company.contacts.length})
+                      </div>
+                      {company.contacts.slice(0, 3).map((hr) => (
+                        <div
+                          key={hr.id}
+                          className="flex items-center justify-between gap-2 border border-black bg-neutral-50 px-2 py-1.5 text-[11px]"
+                        >
+                          <div className="min-w-0">
+                            <div className="font-bold text-[#111111] truncate">{hr.name}</div>
+                            <div className="text-neutral-600 truncate">{hr.title}</div>
+                            <div className="font-mono font-bold text-[#111111] truncate">
+                              {hr.email}
+                            </div>
+                          </div>
+                          <button
+                            onClick={() => handleOpenDraftForHr(company, hr)}
+                            className="nb-btn bg-[#fde047] text-[#111111] px-2 py-1 text-[10px] shrink-0"
+                          >
+                            Draft
+                          </button>
+                        </div>
+                      ))}
+                    </div>
+                  </div>
+                </div>
+              ))}
             </div>
           )}
         </section>
@@ -728,50 +831,19 @@ export function KoalaApp() {
             </span>
           </div>
 
-          {/* Clean Contact Email Box (no technical DNS/SMTP clutter) */}
-          <div className="flex flex-wrap items-center justify-between gap-3 border-2 border-black bg-neutral-50 p-3 text-xs">
+          {/* Clean Founder Email Box (unmasked, OpenLeads pattern-resolved) */}
+          <div className="flex flex-wrap items-center justify-between gap-3 border-2 border-black bg-neutral-50 p-3 text-xs text-[#111111]">
             <div>
               <div className="text-[11px] font-bold uppercase text-neutral-600">
-                Contact Email (Draft only — nothing is sent)
+                Founder Email (sourced via OpenLeads · Draft only)
               </div>
-              <div className="font-mono text-sm font-black mt-0.5">
-                {state.localHrUnmask?.[selectedEntry.startup.domain]?.email ||
-                  selectedEntry.founder.email.address}
+              <div className="font-mono text-sm font-black mt-0.5 text-[#111111]">
+                {selectedEntry.founder.email.address}
               </div>
             </div>
-            <label className="nb-btn bg-white px-2.5 py-1.5 text-[11px] cursor-pointer">
-              Import HR CSV to unmask locally
-              <input
-                type="file"
-                accept=".csv"
-                className="hidden"
-                onChange={async (e) => {
-                  const f = e.target.files?.[0];
-                  if (!f) return;
-                  const txt = await f.text();
-                  const lines = txt.split(/\r?\n/).filter(Boolean);
-                  if (lines.length < 2) return;
-                  const hdr = lines[0].split(",").map((s) => s.replace(/^"|"$/g, "").trim());
-                  const iEmail = hdr.indexOf("Email");
-                  const iName = hdr.indexOf("Full Name");
-                  const iShort = hdr.indexOf("Company Website Short");
-                  const map: Record<string, { name: string; email: string }> = {};
-                  for (let i = 1; i < lines.length; i++) {
-                    const cols = lines[i].split(",").map((s) => s.replace(/^"|"$/g, "").trim());
-                    const em = (cols[iEmail] || "").toLowerCase();
-                    const dom = (cols[iShort] || em.split("@")[1] || "")
-                      .toLowerCase()
-                      .replace(/^https?:\/\//, "")
-                      .replace(/^www\./, "")
-                      .split("/")[0];
-                    if (dom && em.includes("@") && !map[dom]) {
-                      map[dom] = { name: cols[iName] || "", email: em };
-                    }
-                  }
-                  setState((p) => ({ ...p, localHrUnmask: map }));
-                }}
-              />
-            </label>
+            <span className="nb-badge bg-[#fde047] text-[#111111]">
+              {selectedEntry.founder.email.confidence}% · {selectedEntry.founder.email.status}
+            </span>
           </div>
 
           {/* Matching Open Roles */}
@@ -833,7 +905,7 @@ export function KoalaApp() {
       )}
 
       {/* STEP 5: EMAIL */}
-      {state.step === 5 && selectedEntry && activeDraft && (
+      {state.step === 5 && activeDraft && (
         <div className="grid gap-6 lg:grid-cols-2">
           <section className="nb-card p-5 space-y-4">
             <div className="flex items-center justify-between">
@@ -916,7 +988,7 @@ export function KoalaApp() {
                   const url = URL.createObjectURL(blob);
                   const a = document.createElement("a");
                   a.href = url;
-                  a.download = `koala-draft-${selectedEntry.startup.domain}.eml`;
+                  a.download = `koala-draft-${selectedEntry?.startup.domain || "contact"}.eml`;
                   a.click();
                   URL.revokeObjectURL(url);
                 }}
@@ -947,7 +1019,7 @@ export function KoalaApp() {
 
           <section className="nb-card p-5 space-y-2">
             <h3 className="text-lg font-black">Backing Facts</h3>
-            {selectedEntry.matchedRole && (
+            {selectedEntry?.matchedRole && (
               <div
                 className={`border-2 border-black p-2 text-xs ${
                   activeDraft.usedFactIds.includes(

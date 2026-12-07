@@ -112,6 +112,24 @@ export type ResponseStatus =
   | "No reply"
   | "Meeting booked";
 
+export interface HrCompany {
+  id: string;
+  name: string;
+  domain: string;
+  website: string;
+  sector: string;
+  city: string;
+  foundedYear: string;
+  description: string;
+  contacts: Array<{
+    id: string;
+    name: string;
+    title: string;
+    email: string;
+    status: string;
+  }>;
+}
+
 export interface KoalaLocalState {
   step: number; // 1..6
   profile: UserProfile;

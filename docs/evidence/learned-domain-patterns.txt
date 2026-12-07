@@ -1,5 +1,5 @@
 # Per-Domain Email Pattern Flywheel Report (OpenLeads-Inspired)
-Generated: 2026-12-07T06:06:23.728Z
+Generated: 2026-12-07T06:32:36.462Z
 Observed real emails scanned: 2050
 Emails matched to a template: 1935
 Unique Indian company domains with learned pattern: 363

@@ -1,6 +1,7 @@
 import {
   Fact,
   FactKind,
+  HrCompany,
   OpenRole,
   StaticFounder,
   StaticStartup,
@@ -463,4 +464,68 @@ export function composeTemplateInBrowser(
   );
 
   return { subject, body, ...validation };
+}
+
+export function scoreHrCompanyMatch(
+  profile: UserProfile,
+  userFacts: Fact[],
+  company: HrCompany
+) {
+  let score = 0;
+  const reasons: Array<{ label: string; kind: string }> = [];
+
+  const uInterests = userFacts.filter((f) => f.kind === "interest");
+  const uLocations = userFacts.filter((f) => f.kind === "location");
+  const uSkills = userFacts.filter((f) => f.kind === "skill");
+
+  const compText = `${company.name} ${company.sector} ${company.description} ${company.city}`.toLowerCase();
+
+  // 1. Sector / interest match (+45)
+  for (const ui of uInterests) {
+    const terms = expandTerm(ui.value);
+    if (
+      company.sector.toLowerCase().includes(ui.value.toLowerCase()) ||
+      terms.some((t) => hasWholeWord(compText, t))
+    ) {
+      score += 45;
+      reasons.push({ label: company.sector, kind: "interest" });
+      break;
+    }
+  }
+
+  // 2. City match (+25)
+  for (const ul of uLocations) {
+    if (company.city.toLowerCase().includes(ul.value.toLowerCase())) {
+      score += 25;
+      reasons.push({ label: company.city, kind: "location" });
+      break;
+    }
+  }
+
+  // 3. Tech/domain keyword match (+15)
+  for (const us of uSkills) {
+    const terms = expandTerm(us.value);
+    if (terms.some((t) => hasWholeWord(compText, t))) {
+      score += 15;
+      reasons.push({ label: us.value, kind: "skill" });
+      break;
+    }
+  }
+
+  // Also match targetRole keywords against sector/description (+15)
+  if (profile.targetRole) {
+    const tTerms = expandTerm(profile.targetRole);
+    if (tTerms.some((t) => hasWholeWord(compText, t))) {
+      score += 15;
+      reasons.push({ label: `Fits: ${profile.targetRole}`, kind: "role" });
+    }
+  }
+
+  const passedFit = score >= 25;
+  return {
+    company,
+    score: passedFit ? Math.min(98, score + 15) : 0,
+    passedFit,
+    reasons: reasons.slice(0, 3),
+  };
 }
