@@ -53,7 +53,7 @@ All crawling runs offline in `pipeline/` using `PoliteHttpClient` (`pipeline/htt
 | **LinkedIn** | Prohibits scraping | **Never scraped or fetched** |
 
 ### Measured Dataset Counts (`public/data/koala-db.json`)
-- **Jobs & Founders Tab**: **21 active hiring Indian startups** (Sarvam AI, Paytm, Meesho, Druva, InMobi, Clear, Pocket FM, Glance, Scaler, Leap, Pilgrim, Light, Zeno Health, Bloom, Zolo, STAGE, Fi, FPL Technologies/OneScore, AngelList India, SeekOut) with **301 enriched open roles** (filtered to India & Remote in-browser) and **21 OpenLeads-resolved Founder emails**.
+- **Jobs & Founders Tab**: **25 active hiring Indian startups** (Razorpay, Sarvam AI, Paytm, Meesho, Druva, InMobi, Clear, Weekday, Bolna AI, Cardboard, Pocket FM, Glance, Scaler, Leap, Pilgrim, Light, Zeno Health, Bloom, Zolo, STAGE, Fi, FPL Technologies/OneScore, AngelList India, SeekOut) with **355 enriched open roles** (including non-obvious slugs like `greenhouse:razorpaysoftwareprivatelimited` and `workable:weekday-1` auto-discovered via our careers-page ATS spider) and OpenLeads-inspired Founder emails.
 - **HR Contacts Tab**: **330 unique Indian companies** with **1,284 HR contacts** matched against user CV facts.
 - **Verification**: 15 random rows (5 startups, 5 founders, 5 open roles) were re-fetched live and passed `15/15` HTTP 200 (`docs/evidence/source-recheck-15.txt`).
 
