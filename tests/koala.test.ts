@@ -245,7 +245,17 @@ describe("browser core engine (CV auto-fill, open-role matching, playbook valida
     const facts = [{ id: "u1", kind: "skill" as const, value: "Python", source: "CV line 1" }];
 
     const match = scoreMatchInBrowser(profile, facts, startup, founder);
-    expect(match.reasons.some((r) => r.kind === "open_role" && r.label.includes("Backend Python Engineer"))).toBe(true);
+    expect(match.passedFit).toBe(true);
+    expect(match.reasons.some((r) => r.label.includes("Backend Python Engineer"))).toBe(true);
+
+    // Non-matching CV must return passedFit: false (never shown)
+    const noMatch = scoreMatchInBrowser(
+      { ...profile, targetRole: "Chef", interests: "Culinary" },
+      [{ id: "u9", kind: "skill", value: "Cooking", source: "CV line 1" }],
+      startup,
+      founder
+    );
+    expect(noMatch.passedFit).toBe(false);
 
     const draft = composeTemplateInBrowser(profile, facts, startup, founder);
     expect(draft.usedFactIds).toContain("role:ashby:role-1");

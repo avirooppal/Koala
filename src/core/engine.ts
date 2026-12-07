@@ -46,6 +46,32 @@ const BANNED_OPENERS = [
   "to whom it may concern",
 ];
 
+const SKILL_SYNONYMS: Record<string, string[]> = {
+  javascript: ["js", "javascript", "ecmascript", "frontend", "react", "node"],
+  typescript: ["ts", "typescript", "javascript", "frontend", "fullstack"],
+  python: ["py", "python", "django", "fastapi", "backend", "ml", "ai", "data"],
+  "machine learning": ["ml", "ai", "machine learning", "data science", "llm", "rag", "pytorch"],
+  "ai/ml": ["ai", "ml", "machine learning", "llm", "rag", "data", "nlp"],
+  kubernetes: ["k8s", "kubernetes", "devops", "sre", "infra", "cloud"],
+  "node.js": ["node", "nodejs", "node.js", "backend", "javascript"],
+  react: ["react", "reactjs", "frontend", "ui", "web"],
+  "next.js": ["nextjs", "next.js", "react", "frontend"],
+  backend: ["backend", "server", "api", "sde", "software engineer", "platform", "systems", "engineer"],
+  frontend: ["frontend", "ui", "web", "react", "sde", "software engineer", "engineer"],
+  "software engineer": ["software", "engineer", "sde", "developer", "backend", "frontend", "fullstack", "engineering"],
+  "product manager": ["product", "pm", "growth", "strategy"],
+  "data scientist": ["data", "analytics", "ml", "scientist", "analyst"],
+  fintech: ["fintech", "payments", "credit", "banking", "finance"],
+};
+
+function expandTerm(term: string): string[] {
+  const lower = term.toLowerCase().trim();
+  if (!lower) return [];
+  const syns = SKILL_SYNONYMS[lower] || [];
+  const words = lower.split(/[\s/,&-]+/).filter((w) => w.length > 2);
+  return Array.from(new Set([lower, ...syns, ...words]));
+}
+
 /**
  * Curated dictionary auto-fill: never guesses unknown values, emits "" when absent.
  */
@@ -202,85 +228,88 @@ export function scoreMatchInBrowser(
   startup: StaticStartup,
   founder: StaticFounder
 ) {
-  let score = 15;
+  const openRoles = (startup.openRoles || []).filter((r) => r.status === "open");
   const reasons: Array<{ label: string; kind: string; weight: number }> = [];
 
-  const uEdu = userFacts.filter((f) => f.kind === "education");
-  const fEdu = (founder.facts || []).filter((f) => f.kind === "education");
-  const uInterests = userFacts.filter((f) => f.kind === "interest");
-  const uLocations = userFacts.filter((f) => f.kind === "location");
+  // Score every open role strictly against CV facts + target role (with synonyms)
+  const matchingRoles: Array<{ role: OpenRole; score: number; roleReasons: Array<{ label: string; kind: string; weight: number }> }> = [];
 
-  // 1. Shared education (+30)
-  for (const ue of uEdu) {
-    for (const fe of fEdu) {
-      if (
-        ue.value.toLowerCase().includes(fe.value.toLowerCase()) ||
-        fe.value.toLowerCase().includes(ue.value.toLowerCase())
-      ) {
-        score += 30;
-        reasons.push({ label: `Both from ${fe.value}`, kind: "education", weight: 30 });
-        break;
+  const skillFacts = userFacts.filter((f) => f.kind === "skill" || f.kind === "company" || f.kind === "project");
+  const locationFacts = userFacts.filter((f) => f.kind === "location");
+  const targetTerms = expandTerm(profile.targetRole || "");
+
+  for (const role of openRoles) {
+    const hay = `${role.title} ${role.team} ${role.location} ${role.snippet || ""}`.toLowerCase();
+    let rScore = 0;
+    const rReasons: Array<{ label: string; kind: string; weight: number }> = [];
+
+    // 1. Target role overlap (+25)
+    if (profile.targetRole) {
+      const hit = targetTerms.find((t) => hay.includes(t));
+      if (hit) {
+        rScore += 25;
+        rReasons.push({
+          label: `Role "${role.title}" ↔ Target "${profile.targetRole}"`,
+          kind: "open_role",
+          weight: 25,
+        });
       }
     }
-  }
 
-  // 2. Sector / interest match (+25)
-  for (const ui of uInterests) {
-    if (
-      startup.sector.toLowerCase().includes(ui.value.toLowerCase()) ||
-      ui.value.toLowerCase().includes(startup.sector.toLowerCase())
-    ) {
-      score += 25;
-      reasons.push({
-        label: `Sector: ${startup.sector} (matches ${ui.value})`,
-        kind: "interest",
-        weight: 25,
-      });
-      break;
+    // 2. CV skill / synonym overlap (+15 each, up to +45)
+    let skillPts = 0;
+    for (const sf of skillFacts) {
+      if (skillPts >= 45) break;
+      const expanded = expandTerm(sf.value);
+      const hit = expanded.find((t) => t.length >= 2 && hay.includes(t));
+      if (hit) {
+        skillPts += 15;
+        rReasons.push({
+          label: `CV "${sf.value}" ↔ Posting "${role.title}"`,
+          kind: "skill",
+          weight: 15,
+        });
+      }
+    }
+    rScore += skillPts;
+
+    // 3. City match bonus (+10, only counts if role already fits on skills/target role)
+    if (rScore > 0) {
+      for (const lf of locationFacts) {
+        if (hay.includes(lf.value.toLowerCase()) || startup.city.toLowerCase().includes(lf.value.toLowerCase())) {
+          rScore += 10;
+          rReasons.push({
+            label: `Location "${lf.value}" ↔ ${role.location || startup.city}`,
+            kind: "location",
+            weight: 10,
+          });
+          break;
+        }
+      }
+    }
+
+    // Fit threshold: >= 20 (requires at least one real CV-to-posting overlap)
+    if (rScore >= 20) {
+      matchingRoles.push({ role, score: Math.min(100, rScore), roleReasons: rReasons });
     }
   }
 
-  // 3. Open role hiring signal (+18)
-  const roleHit = findMatchingOpenRole(profile, userFacts, startup);
-  if (roleHit) {
-    score += 18;
-    reasons.push({
-      label: `Hiring: ${roleHit.role.title} (matches ${roleHit.matchedOn})`,
-      kind: "open_role",
-      weight: 18,
-    });
-  } else if ((startup.openRoles || []).length > 0) {
-    score += 6;
-    reasons.push({
-      label: `Actively hiring (${startup.openRoles!.length} open roles)`,
-      kind: "open_role",
-      weight: 6,
-    });
-  }
+  matchingRoles.sort((a, b) => b.score - a.score);
+  const topRole = matchingRoles[0] || null;
+  const passedFit = topRole !== null;
 
-  // 4. City match (+12)
-  for (const ul of uLocations) {
-    if (startup.city.toLowerCase().includes(ul.value.toLowerCase())) {
-      score += 12;
-      reasons.push({ label: `Based in ${startup.city}`, kind: "location", weight: 12 });
-      break;
-    }
-  }
-
-  if (reasons.length === 0) {
-    reasons.push({
-      label: `${startup.sector} · ${startup.city}`,
-      kind: "stage",
-      weight: 15,
-    });
+  if (topRole) {
+    reasons.push(...topRole.roleReasons.slice(0, 4));
   }
 
   return {
     founder,
     startup,
-    score: Math.min(100, score),
+    score: topRole ? topRole.score : 0,
+    passedFit,
+    matchingRoles: matchingRoles.map((m) => m.role),
     reasons,
-    matchedRole: roleHit?.role || null,
+    matchedRole: topRole?.role || null,
   };
 }
 
@@ -378,15 +407,15 @@ export function composeTemplateInBrowser(
     : findMatchingOpenRole(profile, userFacts, startup);
 
   const contextLine = roleHit
-    ? `Saw ${startup.name} is hiring for ${roleHit.role.title} (${roleHit.role.location}) while scaling ${startup.sector.toLowerCase()} products.`
-    : `Been following ${startup.name} — ${startup.description.split(".")[0]}.`;
+    ? `I saw ${startup.name} is currently hiring for the ${roleHit.role.title} role (${roleHit.role.location}) — ${roleHit.role.url}.`
+    : `I've been following ${startup.name}'s work in ${startup.sector} and wanted to reach out regarding ${profile.targetRole || "engineering"} opportunities.`;
 
   const proofLine =
     skills.length > 0
-      ? `I work with ${skills.join(", ")}${project ? ` and recently ${project.value.replace(/^built\s+/i, "built ")}` : ""}.`
+      ? `My background spans ${skills.join(", ")}${project ? `, and I recently ${project.value.replace(/^built\s+/i, "built ")}` : ""}, which aligns closely with what your team is building in ${startup.sector}.`
       : project
-      ? `Recently ${project.value}.`
-      : `I'm focusing on ${profile.targetRole || "engineering"} roles and can ship fast in a small team.`;
+      ? `Recently I ${project.value.replace(/^built\s+/i, "built ")}, and I'm keen to bring that hands-on execution to ${startup.name}.`
+      : `I'm focusing on ${profile.targetRole || "engineering"} roles where I can contribute directly to shipping production systems.`;
 
   const body = [
     `Hi ${firstName},`,
@@ -395,7 +424,7 @@ export function composeTemplateInBrowser(
     ``,
     proofLine,
     ``,
-    `Would you be open to a quick 15-min chat next week to see if I could help?`,
+    `Would it be useful if I shared my portfolio and a short note on how I could contribute to this role?`,
     ``,
     `Best,`,
     `${profile.name || "Candidate"}`,

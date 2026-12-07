@@ -1,0 +1,29 @@
+[koala:hr-pipeline] Import report:
+  Rows read: 2109
+  Rows kept: 2047 across 330 unique company domains
+  Dropped: 59 missing company/email, 3 duplicate email, 0 free/invalid domain
+  Privacy filter: Personal Email, LinkedIn Link, Phone Number, and Social Links strictly excluded.
+  [OPENINGS FOUND] Light (lightfinance.com) -> ashby:light (7 roles) | HR: Daljit (Regional Human Resources Manager) [d***@lightfinance.com]
+  [OPENINGS FOUND] Pocket FM (pocketfm.com) -> lever:pocketfm (14 roles) | HR: Stephen (Associate Vice President — Head of US Human Resources and Talent Acquisition) [s***@pocketfm.com]
+  [OPENINGS FOUND] Zeno Health (zeno.health) -> ashby:zeno (2 roles) | HR: Rizwana (Assistant Manager - Talent Acquisition) [r***@zeno.health]
+  [OPENINGS FOUND] Clear (cleartax.in) -> greenhouse:clear (25 roles) | HR: Bhumika (Senior Recruiter) [b***@clear.in]
+  [OPENINGS FOUND] Scaler (scaler.com) -> ashby:scaler (2 roles) | HR: Raina (Senior Manager Talent Acquisition (Founder's Office)) [r***@scaler.com]
+  [OPENINGS FOUND] Leap (leapscholar.com) -> ashby:leap (20 roles) | HR: Monika (Manager - Talent Acquisition) [m***@leapfinance.com]
+  [OPENINGS FOUND] Pilgrim (discoverpilgrim.com) -> ashby:pilgrim (15 roles) | HR: Anusha (HR Manager- CoE) [a***@discoverpilgrim.com]
+  [OPENINGS FOUND] Glance (glance.com) -> greenhouse:glance (21 roles) | HR: Manasa (Manager - Talent Acquisition) [m***@glance.com]
+  [OPENINGS FOUND] FPL Technologies (fplabs.tech) -> ashby:fpl (4 roles) | HR: Kajal (Manager HR Operations (One Card)) [k***@fplabs.tech]
+  [OPENINGS FOUND] Bloom (staybloom.com) -> lever:bloom (12 roles) | HR: Rohit (Assistant Manager - Talent Acquisition) [r***@staybloom.com]
+  [OPENINGS FOUND] Zolo (zolostays.com) -> greenhouse:zolo (1 roles) | HR: Pragati (Senior Associate Talent Acquisition) [p***@zolostays.com]
+  [OPENINGS FOUND] STAGE (stage.in) -> greenhouse:stage (25 roles) | HR: Nisha (Sr. Manager - People & Culture) [n***@stage.in]
+  [OPENINGS FOUND] FPL Technologies (onescore.app) -> ashby:fpl (4 roles) | HR: Sukanya (Lead - Talent Acquisition (Lateral and Campus Hiring)) [s***@onescore.app]
+  [OPENINGS FOUND] Fi (fi.money) -> lever:fi (5 roles) | HR: Janaki (Talent Acquisition Lead) [j***@epifi.com]
+  [OPENINGS FOUND] AngelList India (angellistindia.com) -> lever:angellist (25 roles) | HR: Dhruv (CEO) [d***@angel.co]
+  [OPENINGS FOUND] SeekOut (seekout.com) -> greenhouse:seekout (4 roles) | HR: Swatee (HR Business Partner and Talent Acquisition) [s***@seekout.com]
+
+[koala:hr-pipeline] Coverage Summary:
+  Companies processed: 330
+  Public ATS boards detected: 16
+  Careers JSON-LD detected: 0
+  Marked no_public_openings: 314
+  Startups shipped with live openings: 16 (186 open roles)
+  HTTP retries: 5

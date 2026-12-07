@@ -38,8 +38,8 @@ import {
 const STEP_TITLES = [
   "Background",
   "Confirm facts",
-  "People",
-  "Profile",
+  "Matches",
+  "Contact and role",
   "Email",
   "Track",
 ] as const;
@@ -141,6 +141,7 @@ export function KoalaApp() {
     }
     return list
       .filter((item) => {
+        if (!item.passedFit) return false;
         if (sectorFilter && item.startup.sector !== sectorFilter) return false;
         if (cityFilter && item.startup.city !== cityFilter) return false;
         if (stageFilter) {
@@ -593,6 +594,19 @@ export function KoalaApp() {
             <div className="nb-card p-6 text-sm font-bold">
               Loading static dataset...
             </div>
+          ) : rankedPeople.length === 0 ? (
+            <div className="nb-card p-8 text-center space-y-3">
+              <div className="text-lg font-black">No matching openings right now</div>
+              <p className="text-xs text-neutral-700">
+                Only companies with open roles that fit your CV skills or target role are shown.
+              </p>
+              <button
+                onClick={() => setStep(2)}
+                className="nb-btn bg-[#fde047] px-4 py-2 text-xs"
+              >
+                ← Edit skills or target role
+              </button>
+            </div>
           ) : (
             <div className="space-y-3">
               {rankedPeople.slice(0, 40).map((item, idx) => (
@@ -678,13 +692,49 @@ export function KoalaApp() {
               {selectedEntry.startup.city}
             </div>
             <div>
-              <strong>Reference Email (plain text, never auto-sent):</strong>{" "}
+              <strong>HR Contact Email (plain text, Draft only — nothing is sent to HR):</strong>{" "}
               <span className="font-mono font-bold">
-                {selectedEntry.founder.email.address}
+                {state.localHrUnmask?.[selectedEntry.startup.domain]?.email ||
+                  selectedEntry.founder.email.address}
               </span>{" "}
               <span className="text-neutral-600">
                 ({selectedEntry.founder.email.confidence}% · {selectedEntry.founder.email.method})
               </span>
+            </div>
+            <div className="pt-1">
+              <label className="text-[11px] font-bold block mb-1">
+                Unmask full HR emails locally (import your HR sheet CSV — stays on this device only):
+              </label>
+              <input
+                type="file"
+                accept=".csv"
+                className="nb-input text-[11px] py-1"
+                onChange={async (e) => {
+                  const f = e.target.files?.[0];
+                  if (!f) return;
+                  const txt = await f.text();
+                  const lines = txt.split(/\r?\n/).filter(Boolean);
+                  if (lines.length < 2) return;
+                  const hdr = lines[0].split(",").map((s) => s.replace(/^"|"$/g, "").trim());
+                  const iEmail = hdr.indexOf("Email");
+                  const iName = hdr.indexOf("Full Name");
+                  const iShort = hdr.indexOf("Company Website Short");
+                  const map: Record<string, { name: string; email: string }> = {};
+                  for (let i = 1; i < lines.length; i++) {
+                    const cols = lines[i].split(",").map((s) => s.replace(/^"|"$/g, "").trim());
+                    const em = (cols[iEmail] || "").toLowerCase();
+                    const dom = (cols[iShort] || em.split("@")[1] || "")
+                      .toLowerCase()
+                      .replace(/^https?:\/\//, "")
+                      .replace(/^www\./, "")
+                      .split("/")[0];
+                    if (dom && em.includes("@") && !map[dom]) {
+                      map[dom] = { name: cols[iName] || "", email: em };
+                    }
+                  }
+                  setState((p) => ({ ...p, localHrUnmask: map }));
+                }}
+              />
             </div>
             {selectedEntry.founder.email.trace && (
               <div className="mt-2 border-2 border-black bg-neutral-50 p-3 space-y-2">

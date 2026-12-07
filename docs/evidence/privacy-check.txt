@@ -1,0 +1,7 @@
+# Privacy Leak Check Report
+Checked at: 2026-12-07T05:55:12.374Z
+Tracked ./private/ files: 0
+Unmasked emails in public/data/koala-db.json: 0
+LinkedIn links in public/data/koala-db.json: 0
+Phone numbers in public/data/koala-db.json: 0
+Status: PASS

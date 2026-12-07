@@ -26,7 +26,7 @@ export interface UserProfile {
 
 export interface OpenRole {
   externalId: string;
-  source: "greenhouse" | "lever" | "ashby";
+  source: string;
   title: string;
   team: string;
   location: string;
@@ -35,6 +35,7 @@ export interface OpenRole {
   firstSeen: string;
   lastSeen: string;
   status: "open" | "closed";
+  snippet?: string;
 }
 
 export interface StaticFounder {
@@ -118,4 +119,5 @@ export interface KoalaLocalState {
   selectedFounderId: string;
   drafts: Record<string, DraftRecord>;
   tracker: Record<string, ResponseStatus>;
+  localHrUnmask?: Record<string, { name: string; email: string }>;
 }

@@ -1,9 +1,78 @@
 # Robots.txt & Host Compliance Report
 
-Generated: 2026-12-06T19:11:01.268Z
+Generated: 2026-12-07T05:52:13.894Z
 
 | Host | robots.txt URL | HTTP Status | Allowed? | Checked At |
 |---|---|---|---|---|
-| `boards-api.greenhouse.io` | https://boards-api.greenhouse.io/robots.txt | 200 | Yes | 2026-12-06T19:11:03.562Z |
-| `api.lever.co` | https://api.lever.co/robots.txt | 200 | Yes | 2026-12-06T19:11:04.878Z |
-| `api.ashbyhq.com` | https://api.ashbyhq.com/robots.txt | 401 | Yes | 2026-12-06T19:11:06.994Z |
+| `boards-api.greenhouse.io` | https://boards-api.greenhouse.io/robots.txt | 200 | Yes | 2026-12-07T05:52:14.313Z |
+| `boards-api.greenhouse.io` | https://boards-api.greenhouse.io/robots.txt | 200 | Yes | 2026-12-07T05:52:14.374Z |
+| `boards-api.greenhouse.io` | https://boards-api.greenhouse.io/robots.txt | 200 | Yes | 2026-12-07T05:52:14.383Z |
+| `boards-api.greenhouse.io` | https://boards-api.greenhouse.io/robots.txt | 200 | Yes | 2026-12-07T05:52:14.393Z |
+| `boards-api.greenhouse.io` | https://boards-api.greenhouse.io/robots.txt | 200 | Yes | 2026-12-07T05:52:14.415Z |
+| `boards-api.greenhouse.io` | https://boards-api.greenhouse.io/robots.txt | 200 | Yes | 2026-12-07T05:52:14.416Z |
+| `boards-api.greenhouse.io` | https://boards-api.greenhouse.io/robots.txt | 200 | Yes | 2026-12-07T05:52:14.427Z |
+| `api.lever.co` | https://api.lever.co/robots.txt | 200 | Yes | 2026-12-07T05:52:16.050Z |
+| `api.lever.co` | https://api.lever.co/robots.txt | 200 | Yes | 2026-12-07T05:52:16.395Z |
+| `api.lever.co` | https://api.lever.co/robots.txt | 200 | Yes | 2026-12-07T05:52:16.463Z |
+| `api.lever.co` | https://api.lever.co/robots.txt | 200 | Yes | 2026-12-07T05:52:16.499Z |
+| `boards-api.greenhouse.io` | https://boards-api.greenhouse.io/robots.txt | 200 | Yes | 2026-12-07T05:52:16.507Z |
+| `api.lever.co` | https://api.lever.co/robots.txt | 200 | Yes | 2026-12-07T05:52:16.584Z |
+| `api.lever.co` | https://api.lever.co/robots.txt | 200 | Yes | 2026-12-07T05:52:16.836Z |
+| `api.ashbyhq.com` | https://api.ashbyhq.com/robots.txt | 401 | Yes | 2026-12-07T05:52:17.036Z |
+| `api.ashbyhq.com` | https://api.ashbyhq.com/robots.txt | 401 | Yes | 2026-12-07T05:52:17.068Z |
+| `api.ashbyhq.com` | https://api.ashbyhq.com/robots.txt | 401 | Yes | 2026-12-07T05:52:17.184Z |
+| `api.lever.co` | https://api.lever.co/robots.txt | 200 | Yes | 2026-12-07T05:52:17.313Z |
+| `api.smartrecruiters.com` | https://api.smartrecruiters.com/robots.txt | 200 | No | 2026-12-07T05:52:17.503Z |
+| `api.smartrecruiters.com` | https://api.smartrecruiters.com/robots.txt | 200 | No | 2026-12-07T05:52:17.593Z |
+| `api.smartrecruiters.com` | https://api.smartrecruiters.com/robots.txt | 200 | No | 2026-12-07T05:52:17.654Z |
+| `kpmg.com` | https://kpmg.com/robots.txt | 200 | Yes | 2026-12-07T05:52:17.662Z |
+| `www.bhanzu.com` | http://www.bhanzu.com/robots.txt | 200 | Yes | 2026-12-07T05:52:17.928Z |
+| `www.acko.com` | http://www.acko.com/robots.txt | 200 | Yes | 2026-12-07T05:52:18.875Z |
+| `www.thesleepcompany.in` | http://www.thesleepcompany.in/robots.txt | 200 | Yes | 2026-12-07T05:52:19.001Z |
+| `www.physicswallah.org` | http://www.physicswallah.org/robots.txt | 403 | Yes | 2026-12-07T05:52:19.036Z |
+| `www.caratlane.com` | http://www.caratlane.com/robots.txt | 200 | Yes | 2026-12-07T05:52:19.055Z |
+| `www.imarticus.org` | http://www.imarticus.org/robots.txt | 200 | Yes | 2026-12-07T05:52:19.724Z |
+| `www.leadsquared.com` | http://www.leadsquared.com/robots.txt | 403 | Yes | 2026-12-07T05:52:20.116Z |
+| `www.matter.in` | http://www.matter.in/robots.txt | 200 | Yes | 2026-12-07T05:52:20.224Z |
+| `www.wakefit.co` | http://www.wakefit.co/robots.txt | 403 | Yes | 2026-12-07T05:52:20.787Z |
+| `www.incred.com` | http://www.incred.com/robots.txt | 200 | Yes | 2026-12-07T05:52:20.946Z |
+| `www.collegedekho.com` | http://www.collegedekho.com/robots.txt | 200 | Yes | 2026-12-07T05:52:22.933Z |
+| `www.coindcx.com` | http://www.coindcx.com/robots.txt | 403 | Yes | 2026-12-07T05:52:23.400Z |
+| `www.fsstech.com` | http://www.fsstech.com/robots.txt | error | Yes | 2026-12-07T05:52:23.406Z |
+| `www.businessnext.com` | http://www.businessnext.com/robots.txt | 200 | Yes | 2026-12-07T05:52:23.977Z |
+| `www.hurix.com` | http://www.hurix.com/robots.txt | 200 | Yes | 2026-12-07T05:52:24.226Z |
+| `www.kreditbee.in` | http://www.kreditbee.in/robots.txt | 403 | Yes | 2026-12-07T05:52:24.436Z |
+| `www.renewbuy.com` | http://www.renewbuy.com/robots.txt | 502 | Yes | 2026-12-07T05:52:24.626Z |
+| `www.sindhujamicrocredit.com` | http://www.sindhujamicrocredit.com/robots.txt | 404 | Yes | 2026-12-07T05:52:24.642Z |
+| `www.redbus.in` | http://www.redbus.in/robots.txt | 200 | Yes | 2026-12-07T05:52:26.660Z |
+| `www.squadstack.com` | http://www.squadstack.com/robots.txt | 200 | Yes | 2026-12-07T05:52:26.692Z |
+| `www.bluetokaicoffee.com` | http://www.bluetokaicoffee.com/robots.txt | 200 | Yes | 2026-12-07T05:52:27.261Z |
+| `www.thirdwavecoffeeroasters.com` | http://www.thirdwavecoffeeroasters.com/robots.txt | 200 | Yes | 2026-12-07T05:52:27.672Z |
+| `www.sunstone.in` | http://www.sunstone.in/robots.txt | 200 | Yes | 2026-12-07T05:52:29.323Z |
+| `www.dotpe.in` | http://www.dotpe.in/robots.txt | 404 | Yes | 2026-12-07T05:52:29.513Z |
+| `www.capillarytech.com` | http://www.capillarytech.com/robots.txt | 403 | Yes | 2026-12-07T05:52:30.410Z |
+| `www.giva.co` | http://www.giva.co/robots.txt | 200 | Yes | 2026-12-07T05:52:30.983Z |
+| `www.cashfree.com` | http://www.cashfree.com/robots.txt | 200 | Yes | 2026-12-07T05:52:31.009Z |
+| `www.aequs.com` | http://www.aequs.com/robots.txt | 200 | Yes | 2026-12-07T05:52:31.712Z |
+| `www.credgenics.com` | http://www.credgenics.com/robots.txt | 200 | Yes | 2026-12-07T05:52:32.462Z |
+| `www.idfreshfood.com` | http://www.idfreshfood.com/robots.txt | 200 | Yes | 2026-12-07T05:52:32.518Z |
+| `www.adda247.com` | http://www.adda247.com/robots.txt | 200 | Yes | 2026-12-07T05:52:33.380Z |
+| `www.toppr.com` | http://www.toppr.com/robots.txt | error | Yes | 2026-12-07T05:52:34.782Z |
+| `www.everestfleet.com` | http://www.everestfleet.com/robots.txt | 200 | Yes | 2026-12-07T05:52:34.823Z |
+| `www.bankbazaar.com` | http://www.bankbazaar.com/robots.txt | 200 | Yes | 2026-12-07T05:52:34.880Z |
+| `www.atomberg.com` | http://www.atomberg.com/robots.txt | 200 | Yes | 2026-12-07T05:52:35.572Z |
+| `www.healthians.com` | http://www.healthians.com/robots.txt | 200 | No | 2026-12-07T05:52:35.586Z |
+| `www.petpooja.com` | http://www.petpooja.com/robots.txt | 200 | Yes | 2026-12-07T05:52:36.035Z |
+| `www.ebixcash.com` | http://www.ebixcash.com/robots.txt | 502 | Yes | 2026-12-07T05:52:37.260Z |
+| `www.zopper.com` | http://www.zopper.com/robots.txt | 200 | Yes | 2026-12-07T05:52:37.399Z |
+| `www.medikabazaar.com` | http://www.medikabazaar.com/robots.txt | 200 | Yes | 2026-12-07T05:52:37.453Z |
+| `www.subk.co.in` | http://www.subk.co.in/robots.txt | 404 | Yes | 2026-12-07T05:52:38.742Z |
+| `www.redcliffelabs.com` | http://www.redcliffelabs.com/robots.txt | 200 | Yes | 2026-12-07T05:52:39.003Z |
+| `www.fbe1.in` | http://www.fbe1.in/robots.txt | error | Yes | 2026-12-07T05:52:39.257Z |
+| `www.hectorbeverages.com` | http://www.hectorbeverages.com/robots.txt | 200 | Yes | 2026-12-07T05:52:39.468Z |
+| `www.authbridge.com` | http://www.authbridge.com/robots.txt | 200 | Yes | 2026-12-07T05:52:39.543Z |
+| `www.remidio.com` | http://www.remidio.com/robots.txt | 200 | Yes | 2026-12-07T05:52:40.307Z |
+| `www.awign.com` | http://www.awign.com/robots.txt | 200 | Yes | 2026-12-07T05:52:40.390Z |
+| `www.treebo.com` | http://www.treebo.com/robots.txt | 200 | Yes | 2026-12-07T05:52:41.779Z |
+| `www.servify.com` | http://www.servify.com/robots.txt | 200 | Yes | 2026-12-07T05:52:41.958Z |
+| `www.kalelogistics.com` | http://www.kalelogistics.com/robots.txt | 200 | Yes | 2026-12-07T05:52:42.362Z |
